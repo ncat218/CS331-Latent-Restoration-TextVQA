@@ -1,6 +1,8 @@
 # CS331 GitHub Export Manifest
 
-## Trạng thái
+> Đã push source lên https://github.com/ncat218/CS331-Latent-Restoration-TextVQA, nhánh main, sau khi người dùng cho phép. Commit source đầu tiên: 9a6010a. Phần trạng thái staging bên dưới ghi lại thời điểm chuẩn bị trước khi push. Không chạy GPU job hay sửa HPC gốc.
+
+## Trạng thái lúc chuẩn bị staging
 
 Đã tạo staging repository riêng tại CS331-Latent-Restoration-TextVQA, khởi tạo Git local với nhánh main. Chưa tạo commit, chưa cấu hình remote và chưa push. Không thay đổi workspace HPC gốc, không huấn luyện, không chạy inference và không submit GPU job.
 
