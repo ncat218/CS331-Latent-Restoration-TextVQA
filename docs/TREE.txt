@@ -1000,6 +1000,18 @@ GaussianBlur/results/historical/nb05_analysis.md
 GaussianBlur/results/historical/nb06_analysis.md
 GaussianBlur/results/post_report/D01_522775/metadata.json
 GaussianBlur/results/post_report/D01_522775/selection.json
+GaussianBlur/results/post_report/D01_534052/benchmark_v2.py
+GaussianBlur/results/post_report/D01_534052/flops_failures.json
+GaussianBlur/results/post_report/D01_534052/flops_rows.csv
+GaussianBlur/results/post_report/D01_534052/flops_rows.jsonl
+GaussianBlur/results/post_report/D01_534052/flops_summary.json
+GaussianBlur/results/post_report/D01_534052/latency_rows.csv
+GaussianBlur/results/post_report/D01_534052/latency_rows.jsonl
+GaussianBlur/results/post_report/D01_534052/latency_summary.json
+GaussianBlur/results/post_report/D01_534052/metadata.json
+GaussianBlur/results/post_report/D01_534052/report.md
+GaussianBlur/results/post_report/D01_534052/run_v2.slurm
+GaussianBlur/results/post_report/D01_534052/selection.json
 GaussianBlur/scripts/infer.py
 GaussianBlur/slurm/README.md
 GaussianBlur/src/snapshots/kaggle_NB00_NB07/00_setup_and_data_audit.ipynb
@@ -2020,6 +2032,12 @@ demo/historical/run.slurm
 demo/historical/run_3day.slurm
 demo/historical/server.py
 demo/index.html
+demo/replay/data.js
+demo/replay/demo_blur.png
+demo/replay/demo_lr4.png
+demo/replay/index.html
+demo/replay/replay.js
+demo/replay/style.css
 demo/results/historical_smoke.log
 demo/server.py
 demo/start.py
@@ -2047,7 +2065,7 @@ docs/WORKFLOW_A_VERIFICATION.md
 docs/WORKFLOW_B_VERIFICATION.md
 docs/export_collection.json
 docs/extra_collection.json
-docs/report/course_report_content_v2.pdf
+docs/report/CS331_Final_Rev.pdf
 docs/report/overleaf_v3/FIGURE_CHECKLIST.md
 docs/report/overleaf_v3/README.md
 docs/report/overleaf_v3/evidence/CS331_Tong_hop_ket_qua_T01_T06.md
@@ -2096,4 +2114,3 @@ tools/__init__.py
 tools/configuration.py
 tools/prepare_notebook.py
 tools/validate_export.py
-docs/EXPORT_SIZE.json

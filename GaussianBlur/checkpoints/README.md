@@ -1,1 +1,1 @@
-Weights are external. See ../../docs/CHECKPOINT_MANIFEST.md and configure ../../configs/paths.local.json. Do not commit checkpoint binaries.
+Download [no_psu_best.pt](https://github.com/ncat218/CS331-Latent-Restoration-TextVQA/releases/download/checkpoints-v1/no_psu_best.pt) and set `checkpoints.B_NB06` in `configs/paths.local.json`. Verify the [SHA-256](../../docs/CHECKPOINT_MANIFEST.md) before loading.

@@ -1,6 +1,8 @@
 # External checkpoints
 
-Weights are excluded from this submission. Never infer a training step from a job ID. S1b 62,258 counts processed questions, corresponding to 15,565 optimizer updates; NB06 step 300 counts updates.
+Download the original checkpoints from GitHub Releases · [S1b · LR4](https://github.com/ncat218/CS331-Latent-Restoration-TextVQA/releases/download/checkpoints-v1/S1b.pt) and [NB06 · no-PSU](https://github.com/ncat218/CS331-Latent-Restoration-TextVQA/releases/download/checkpoints-v1/no_psu_best.pt). Set `checkpoints.A_S1b` and `checkpoints.B_NB06` respectively in `configs/paths.local.json`. The live demo also needs a separate `A_S1b_blur` checkpoint. Local Replay needs no weights.
+
+Verify file hashes against the table below before loading. Never infer a training step from a job ID. S1b 62,258 counts processed questions, corresponding to 15,565 optimizer updates; NB06 step 300 counts updates.
 
 | ID | Method | Recorded step | SHA-256 | Source/config | Reported evaluation |
 |---|---|---:|---|---|---|

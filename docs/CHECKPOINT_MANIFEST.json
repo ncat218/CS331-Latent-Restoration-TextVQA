@@ -9,9 +9,9 @@
     "experiments": [
       "LR4/results/official_52963"
     ],
-    "download_url": null,
-    "availability": "External weights; not included",
-    "retrieval": "See recorded HPC paths in the linked metadata. Public distribution URL has not been supplied."
+    "download_url": "https://github.com/ncat218/CS331-Latent-Restoration-TextVQA/releases/download/checkpoints-v1/S1b.pt",
+    "availability": "GitHub Releases · checkpoints-v1",
+    "retrieval": "Download the original file and verify its SHA-256 before loading."
   },
   {
     "id": "A_A2",
@@ -66,9 +66,9 @@
     "experiments": [
       "GaussianBlur/experiments/NB14"
     ],
-    "download_url": null,
-    "availability": "Private HPC; not included",
-    "retrieval": "Copy this file using authorized SSH/SCP. No public checkpoint URL is available."
+    "download_url": "https://github.com/ncat218/CS331-Latent-Restoration-TextVQA/releases/download/checkpoints-v1/no_psu_best.pt",
+    "availability": "GitHub Releases · checkpoints-v1",
+    "retrieval": "Download the original file and verify its SHA-256 before loading."
   },
   {
     "id": "B_B1",

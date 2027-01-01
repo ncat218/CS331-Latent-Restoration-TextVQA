@@ -1,3 +1,5 @@
+> Bản lưu tại thời điểm xuất mã. Xem [D01 hoàn tất · 534052](../GaussianBlur/results/post_report/D01_534052/report.md), [Final Rev](../docs/report/CS331_Final_Rev.pdf), [Local Replay](../demo/README.md) và [checkpoint](../docs/CHECKPOINT_MANIFEST.md) để biết cập nhật sau đó.
+
 > Archived author note. External-workspace links below are provenance references; use EXPERIMENT_INDEX.md for this export's runnable source and artifacts.
 
 # CS331 — Xác minh cuối cùng nhánh Blur của Nguyễn Đức Danh

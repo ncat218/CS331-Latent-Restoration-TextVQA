@@ -1,11 +1,11 @@
 {
-  "bytes_excluding_this_size_file": 111642696,
-  "files_excluding_this_size_file": 2097,
+  "bytes_excluding_this_size_file": 119301047,
+  "files_excluding_this_size_file": 2114,
   "branch_bytes": {
-    "LR4": 45469024,
-    "GaussianBlur": 40729731,
-    "demo": 1116384,
-    "docs": 22340528,
+    "LR4": 45469133,
+    "GaussianBlur": 41072636,
+    "demo": 2800870,
+    "docs": 27969812,
     "assets": 1968570
   }
 }

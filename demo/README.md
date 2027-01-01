@@ -1,3 +1,16 @@
+# Local Replay · Final Rev
+
+Open [replay/index.html](replay/index.html) from a local copy. Select Blur or LR4 and press **Phát lại so sánh**. The seven shortcuts reproduce the case selection in the report. Filter by score change or search by question ID, text or image ID.
+
+Q34803 and Q13228 show the original report screenshots cropped in the browser to the input panels. For other questions, choose the matching TextVQA image locally to see the original and, when available, its saved Blur ROI. File names are checked by image ID. No images are uploaded. Predictions and scores are available offline for every row.
+
+[Replay data](replay/data.js) pairs saved predictions with the most frequent normalized reference answer. Scores come directly from the original runs. The overview averages unrounded soft scores separately within each cohort.
+
+- Blur · 1,000 NB14 questions, [transitions](../GaussianBlur/experiments/NB14/results/per_question_transitions.csv) joined to the [manifest](fixtures/evaluation_manifest.json) by question and image ID.
+- LR4 · 3,473 val_inner questions from the [11305 run](../LR4/experiments/s1_11305/run.json), `s1/review.html` arms A0 and S1b. The 5,000-question official validation set is separate.
+
+Replay does not measure latency or run Qwen. The following server is for live inference and also requires the unpublished S1b-blur weights.
+
 # Shared HTTP demo
 
 Python ThreadingHTTPServer with HTML/JavaScript. Historical source is preserved in historical/.

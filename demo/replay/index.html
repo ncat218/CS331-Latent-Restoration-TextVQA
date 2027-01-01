@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blurry TextVQA · Local Replay</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>Blurry TextVQA</strong> <small>LOCAL REPLAY</small> <a href="../../docs/report/CS331_Final_Rev.pdf">Báo cáo ↗</a></header>
+<main>
+<h1>Phục hồi đặc trưng có giúp<br>đọc chữ trên ảnh suy giảm?</h1>
+<p>Chọn một nhánh để phát lại dự đoán đã lưu trên GPU. Hai tập đánh giá khác nhau nên không dùng điểm để xếp hạng hai phương pháp.</p>
+<nav class="grid" aria-label="Chọn nhánh">
+<button id="blur"></button><button id="lr4"></button>
+</nav>
+<section>
+<small id="source"></small>
+<h2 id="heading"></h2>
+<p id="process"></p>
+<div id="examples"></div>
+<div class="controls">
+<select id="filter" aria-label="Thay đổi điểm"><option value="all">Tất cả</option><option value="1">Điểm tăng</option><option value="-1">Điểm giảm</option><option value="0">Không đổi</option></select>
+<input id="search" placeholder="Tìm QID hoặc câu hỏi" aria-label="Tìm kiếm" type="search">
+<select id="cases" aria-label="Chọn câu hỏi"></select>
+</div>
+<p id="meta"></p>
+<h3 id="question"></h3>
+<button id="play">▶ Phát lại so sánh</button>
+<div id="result" hidden aria-live="polite">
+<div id="figure"></div>
+<div class="grid" id="answers"></div>
+<p id="reference"></p>
+</div>
+</section>
+<footer>Điểm mềm TextVQA từ 0 đến 1. Các mẫu gợi ý được chọn sau đánh giá. Trình duyệt không chạy Qwen hoặc gửi dữ liệu ra ngoài.</footer>
+</main>
+<script src="data.js"></script>
+<script src="replay.js"></script>
+</html>

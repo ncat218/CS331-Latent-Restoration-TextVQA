@@ -1,3 +1,5 @@
+> Bản lưu tại thời điểm xuất mã. Xem [D01 hoàn tất · 534052](GaussianBlur/results/post_report/D01_534052/report.md), [Final Rev](docs/report/CS331_Final_Rev.pdf), [Local Replay](demo/README.md) và [checkpoint](docs/CHECKPOINT_MANIFEST.md) để biết cập nhật sau đó.
+
 # CS331 GitHub Export Manifest
 
 > Đã push source lên https://github.com/ncat218/CS331-Latent-Restoration-TextVQA, nhánh main, sau khi người dùng cho phép. Commit source đầu tiên: 9a6010a. Phần trạng thái staging bên dưới ghi lại thời điểm chuẩn bị trước khi push. Không chạy GPU job hay sửa HPC gốc.

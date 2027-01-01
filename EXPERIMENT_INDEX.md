@@ -19,7 +19,8 @@ This index preserves separate source versions. Config, checkpoint, split, enviro
 | NB14 no-PSU VQA diagnosis | [GaussianBlur/experiments/NB14/source](GaussianBlur/experiments/NB14/source) | [GaussianBlur/experiments/NB14/results](GaussianBlur/experiments/NB14/results) |
 | NB15 global/ROI | [GaussianBlur/experiments/notebook15_roi_global_diagnosis](GaussianBlur/experiments/notebook15_roi_global_diagnosis) | [GaussianBlur/experiments/notebook15_roi_global_diagnosis](GaussianBlur/experiments/notebook15_roi_global_diagnosis) |
 | B1/B2 cross-degradation | [GaussianBlur/experiments/notebook18b_blur_vs_lr4](GaussianBlur/experiments/notebook18b_blur_vs_lr4) | [GaussianBlur/experiments/notebook18b_blur_vs_lr4](GaussianBlur/experiments/notebook18b_blur_vs_lr4) |
-| D01 incomplete cost comparison | [GaussianBlur/results/post_report/D01_522775](GaussianBlur/results/post_report/D01_522775) | [GaussianBlur/results/post_report/D01_522775](GaussianBlur/results/post_report/D01_522775) |
+| D01 · Raw vs NB06 cost, job 534052 | [benchmark](GaussianBlur/results/post_report/D01_534052/benchmark_v2.py) | [results](GaussianBlur/results/post_report/D01_534052/report.md) |
+| D01 failed initial attempt | [GaussianBlur/results/post_report/D01_522775](GaussianBlur/results/post_report/D01_522775) | [GaussianBlur/results/post_report/D01_522775](GaussianBlur/results/post_report/D01_522775) |
 | Shared HTTP demo | [demo/historical](demo/historical) | [demo/results](demo/results) |
 
 ## Artifact-level records
@@ -28,4 +29,4 @@ ARTIFACT_INDEX.csv lists every exported run/config/summary/result/guard/training
 
 ## Incomplete provenance
 
-11305 does not contain a full source snapshot identifier in run.json; checkpoint-compatible core source and its recipe are preserved, but full launch-time checkout identity is unverified. Missing own-weight public download links and unresolved hashes are explicit. D01 failed before producing a complete comparison; D02 has no verified complete artifact. Original notebook outputs were removed for size/privacy; measured reports remain. Do not conflate later supplements with the original report tables.
+11305 does not contain a full source snapshot identifier in run.json; checkpoint-compatible core source and its recipe are preserved, but full launch-time checkout identity is unverified. Missing own-weight public download links and unresolved hashes are explicit. D01 job 534052 supersedes failed job 522775 for cost. D02 has no verified complete artifact. Original notebook outputs were removed for size/privacy; measured reports remain. Do not conflate later supplements with the original report tables.
