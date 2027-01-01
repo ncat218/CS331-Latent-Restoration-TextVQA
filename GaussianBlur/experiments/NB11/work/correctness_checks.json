@@ -1,0 +1,11 @@
+{
+  "initialization_matched": true,
+  "qwen_frozen": true,
+  "attention_teacher_logits_agree_with_sdpa": true,
+  "attention_submatrix_real": true,
+  "polygon_geometry_cpu_preflight": true,
+  "kd_identical_logits_cpu_test": true,
+  "vf_identity_empty_mask_cpu_test": true,
+  "calibration_finite": true,
+  "teacher_quality_not_used_for_sample_filtering": true
+}

@@ -1,0 +1,34 @@
+{
+  "repo": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0",
+  "data_dir": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/audit-20261107T042743Z-3zuwy0dc/datasets",
+  "env": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv",
+  "selector": "sdrpn",
+  "paths": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/configs/paths_hpc.yaml",
+  "selector_cache": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/local/selector-cache",
+  "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+  "arm": null,
+  "split": "official_val",
+  "images": null,
+  "crop_fraction": 0.6,
+  "zoom": 1.5,
+  "seed": 42,
+  "time": "06:00:00",
+  "sdrpn_env": "/datastore/dungmt/textvqa/Danh/envs/nckh_restart_v1_sdrpn",
+  "sdrpn_vendor": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/low_resolution_only_textvqa_protocol_study/sdrpn/vendor",
+  "sdrpn_checkpoint": "/datastore/dungmt/textvqa/Danh/tmp/huggingface/hub/models--YuhengSSS--qwen2_5vl-3b-roi-K21T3-152k-v1bf16Mheads-twiginit-filled/snapshots/f6b9e7e188d7524f3df871003b00e9ba6102d929",
+  "sdrpn_libexpat": "/datastore/dungmt/textvqa/Danh/miniconda3/lib/libexpat.so.1.13.0",
+  "selector_source_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/sdrpn-crop-20261107T173143Z-heum7_b7",
+  "confirm_a2_fusion": true,
+  "arms": [
+    "A2"
+  ],
+  "selector_benchmark": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/crop-benchmark-02j6px_m",
+  "smoke_images": null,
+  "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/crop_restore-benchmark-0ufu9q8x",
+  "study": "crop_matrix",
+  "readers": [
+    "A0",
+    "A2"
+  ],
+  "flops_images": 3
+}

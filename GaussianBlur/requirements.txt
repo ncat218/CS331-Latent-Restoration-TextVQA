@@ -1,0 +1,4 @@
+# Historical NB06 exact runtime fingerprint is not fully recovered.
+# For NB14/source and the common demo, use the pinned reader environment.
+-r ../LR4/requirements-reader.txt
+# NB06 Kaggle notebooks may require their original FP16-compatible environment.

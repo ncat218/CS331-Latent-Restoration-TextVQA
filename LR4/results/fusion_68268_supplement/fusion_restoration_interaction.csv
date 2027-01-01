@@ -1,0 +1,5 @@
+reader,budget,definition,delta_pp,ci_low_pp,ci_high_pp
+A0,fair576,(fusion_full_S1b - fusion_raw) - (full_S1b - full_raw),0.08199999999999989,-0.813792677822988,0.9743993359200389
+A0,native,(fusion_full_S1b - fusion_raw) - (full_S1b - full_raw),-0.24600000000000008,-0.9248458714608221,0.4506362134396297
+A2,fair576,(fusion_full_S1b - fusion_raw) - (full_S1b - full_raw),0.9720000000000001,0.3553488085062559,1.6065677846701567
+A2,native,(fusion_full_S1b - fusion_raw) - (full_S1b - full_raw),0.23400000000000004,-0.32853665928624154,0.7913812576509703

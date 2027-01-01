@@ -1,0 +1,13 @@
+{
+  "historical_hash": "5b3da189a9dae37c104c519fc2b19de31b909ccd9f843899a56f20fc0a0c3c84",
+  "branch_initial_hash": "5b3da189a9dae37c104c519fc2b19de31b909ccd9f843899a56f20fc0a0c3c84",
+  "same": true,
+  "trainable_parameters": 12900353,
+  "qwen_frozen": true,
+  "precision": {
+    "allocated_gb": 8.847,
+    "reserved_gb": 9.349,
+    "free_gb": 25.331,
+    "total_gb": 34.897
+  }
+}

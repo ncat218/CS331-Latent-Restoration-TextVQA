@@ -1,0 +1,20 @@
+{
+  "run_hash": "b5d1a39dc2799c33256b94da3db53a7d089124a75dcc5ca1d7bbc5f45b6ae75a",
+  "source_hashes": {
+    "experiment08.py": "f9198dec5c4ee583175429a5178fae1977b08caf2e8b64b583f85c5a0d17efa1",
+    "source/src/architecture08.py": "29a80a1e3237a44dc8e05b5f17e03e6d1a26a6a286b2827b9df23d9cde7fe755",
+    "source/src/enhancer.py": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+    "source/src/train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+    "source/src/qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+    "helpers/evaluator.py": "cefa151ca7f6a6568e24dfdcf17132938afbbb7faab62bae71a5167e0aa1e11a",
+    "runs/run_20261128_h200_v1/input/nb06/train_manifest.json": "e4e032f6639424a6cdb6b8ccd2782caa4975af987a0edece18545f7e7ad45691",
+    "runs/run_20261128_h200_v1/input/nb06/holdout_manifest.json": "ebe40f53f8273280f09e690a5aba587b5be04b5fd57d44dbbef2e8eb9f5084d2",
+    "runs/run_20261128_h200_v1/input/nb06/no_psu_last.pt": "8fa11a1d95a4011d1aae415aa688ba706edcbe3e00e2bcdde439bd1956f348da",
+    "runs/run_20261128_h200_v1/input/nb06/no_psu_best.pt": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+    "runs/run_20261128_h200_v1/input/nb06/train_log.jsonl": "0d26495ed84bc630155bd9d6d8063e9cab8c57b3691a72464ad104fca823200b",
+    "runs/run_20261128_h200_v1/input/nb06/evaluation_manifest.json": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+    "runs/run_20261128_h200_v1/input/recognition_selection.json": "b60b55b66811df9dd69670b0b9739d76b6a5b182f6a28a97c74f10991788c37e"
+  },
+  "legacy_run_hash": "cff84b59cefc5396e14f08c157a51bc3029d5526e5eeeb48fb15403f825ed74e",
+  "migration": "retry FP16 gradient overflow without counting invalid update"
+}

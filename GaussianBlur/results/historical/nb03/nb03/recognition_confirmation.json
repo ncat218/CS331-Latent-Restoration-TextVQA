@@ -1,0 +1,2044 @@
+{
+  "n_crops": 200,
+  "systems": {
+    "raw": {
+      "corpus_cer": 1.119514472455649,
+      "macro_cer_uncapped": 2.9429904571075793,
+      "macro_cer_capped": 0.6712814959949569,
+      "word_accuracy": 0.26309067688378035,
+      "teacher_forced_ce": 3.422602759920543
+    },
+    "enhanced": {
+      "corpus_cer": 0.7210550887021475,
+      "macro_cer_uncapped": 0.7542522431720831,
+      "macro_cer_capped": 0.6143517547715946,
+      "word_accuracy": 0.27586206896551724,
+      "teacher_forced_ce": 3.119963362030674
+    },
+    "clean": {
+      "corpus_cer": 0.530812324929972,
+      "macro_cer_uncapped": 0.9119578534841588,
+      "macro_cer_capped": 0.41051076434141753,
+      "word_accuracy": 0.6500638569604087,
+      "teacher_forced_ce": 1.7446502704780686
+    }
+  },
+  "paired_enhanced_minus_raw": {
+    "capped_macro": {
+      "diff": -0.056929741223362,
+      "lo": -0.08668019464914596,
+      "hi": -0.02931479020619346,
+      "n_crops": 200,
+      "n_boot": 2000
+    },
+    "corpus": {
+      "diff": -0.39845938375350143,
+      "ci95": [
+        -0.751461953946335,
+        -0.1110037055487696
+      ]
+    }
+  },
+  "predictions": [
+    {
+      "key": "041012646c9270ac|5|0",
+      "image_id": "041012646c9270ac",
+      "target": "Thank You",
+      "raw": "HEADLIGHT USE Thank You",
+      "enhanced": "Thank You",
+      "clean": "HEADLIGHT USE\nThank You",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "136e3b1d432576fc|5|0",
+      "image_id": "136e3b1d432576fc",
+      "target": "Veuve Clicq MAISON u",
+      "raw": "Veuve Clicquot",
+      "enhanced": "Veuve Clicquot",
+      "clean": "Veuve Clicquot\nMAISON FORTUNY",
+      "raw_cer": 0.45,
+      "enhanced_cer": 0.45
+    },
+    {
+      "key": "29ccc9eadaac2dea|0|0",
+      "image_id": "29ccc9eadaac2dea",
+      "target": "Diamo VIZE FAST",
+      "raw": "Levi's",
+      "enhanced": "Le",
+      "clean": "Diamonds\nRIZE FAST",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "78e96c75bf041b80|0|0",
+      "image_id": "78e96c75bf041b80",
+      "target": "TEXAS",
+      "raw": "TEXAS",
+      "enhanced": "TEXAS",
+      "clean": "TEXAS",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "7e307008ba350ccf|63|0",
+      "image_id": "7e307008ba350ccf",
+      "target": "HERMES 3000",
+      "raw": "SAMS",
+      "enhanced": "HERMES 300",
+      "clean": "HERMES 3000",
+      "raw_cer": 0.8181818181818182,
+      "enhanced_cer": 0.09090909090909091
+    },
+    {
+      "key": "09522325600eae87|0|0",
+      "image_id": "09522325600eae87",
+      "target": "TOKYO BLACK",
+      "raw": "TOKYO",
+      "enhanced": "TOKYO",
+      "clean": "TOKYO BLACK",
+      "raw_cer": 0.5454545454545454,
+      "enhanced_cer": 0.5454545454545454
+    },
+    {
+      "key": "14815716c92009db|4|0",
+      "image_id": "14815716c92009db",
+      "target": "VINO DA TAVOLA ROSSO",
+      "raw": "VINO DA TAVOLO ROSSO",
+      "enhanced": "VINO DA TAVO ROSSO",
+      "clean": "VINO DA TAVOLO ROSSO",
+      "raw_cer": 0.05,
+      "enhanced_cer": 0.1
+    },
+    {
+      "key": "9b5832fb6e4b513e|4|0",
+      "image_id": "9b5832fb6e4b513e",
+      "target": "SIMPLEX",
+      "raw": "SIMPLEX",
+      "enhanced": "SIMPLEX",
+      "clean": "SIMPLEX",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "df73de65502977b8|18|0",
+      "image_id": "df73de65502977b8",
+      "target": "AND /EVENTS 366 RESTAURANTS TO CHOOSE FROM",
+      "raw": "366",
+      "enhanced": "AND 366",
+      "clean": "AND VICTIM\n366\nRESTAURANTS\nTO CHOOSE FROM",
+      "raw_cer": 0.9285714285714286,
+      "enhanced_cer": 0.8333333333333334
+    },
+    {
+      "key": "bc6be81f736cb81a|5|0",
+      "image_id": "bc6be81f736cb81a",
+      "target": "CARI RON",
+      "raw": "华为",
+      "enhanced": "HUA",
+      "clean": "SON GUM",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "753b097c94a2fb4d|13|0",
+      "image_id": "753b097c94a2fb4d",
+      "target": "A WITCH Astonishing Novel",
+      "raw": "Lucky Witch\nA WITCH\nAN ASTONISHING NEW!",
+      "enhanced": "A WITCH",
+      "clean": "Lucky Witch\nAn Astounding Novel",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.72
+    },
+    {
+      "key": "748c5210af12fd1c|7|0",
+      "image_id": "748c5210af12fd1c",
+      "target": "d'Hopscotch montage de marelle Notice La",
+      "raw": "The text in the image is:\n\n\"the best way to get started is to read the manual.\"",
+      "enhanced": "the 100% of the 100% of the",
+      "clean": "La maréille d'Hopscotch\nNotice de montage",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.825
+    },
+    {
+      "key": "4f567afa3ea9f026|9|0",
+      "image_id": "4f567afa3ea9f026",
+      "target": "OS version: Firmware Hardware",
+      "raw": "of viva! live\nFestival 2019",
+      "enhanced": "of VIVA LIVELLO",
+      "clean": "OS version: 8.1\nFirmware revision:\nHardware revision:",
+      "raw_cer": 0.8275862068965517,
+      "enhanced_cer": 0.896551724137931
+    },
+    {
+      "key": "a77ac2fe65cc9c55|9|0",
+      "image_id": "a77ac2fe65cc9c55",
+      "target": "at USDA",
+      "raw": "USA",
+      "enhanced": "USA",
+      "clean": "USDA",
+      "raw_cer": 0.5714285714285714,
+      "enhanced_cer": 0.5714285714285714
+    },
+    {
+      "key": "76958c2b7ab327c3|3|0",
+      "image_id": "76958c2b7ab327c3",
+      "target": "TRUST WE 10TH",
+      "raw": "1891 25C",
+      "enhanced": "1891 25C U.S.A.",
+      "clean": "2017 2017 2017 2017",
+      "raw_cer": 0.9230769230769231,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "a1a422edbbd2b0be|3|0",
+      "image_id": "a1a422edbbd2b0be",
+      "target": "aift from exile",
+      "raw": "gift From exi",
+      "enhanced": "gift From",
+      "clean": "gift From exi",
+      "raw_cer": 0.26666666666666666,
+      "enhanced_cer": 0.5333333333333333
+    },
+    {
+      "key": "20df057bfe0f01be|0|0",
+      "image_id": "20df057bfe0f01be",
+      "target": "adidas",
+      "raw": "adidas",
+      "enhanced": "adidas",
+      "clean": "adidas",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "74585eacd68ab5c1|2|0",
+      "image_id": "74585eacd68ab5c1",
+      "target": "Broadway A Entertainment NEW",
+      "raw": "Broadway Entertainment\nA NEW ADV",
+      "enhanced": "Broadway Entertainment A NEW AD",
+      "clean": "Broadway Entertainment A NEW ADV",
+      "raw_cer": 0.2857142857142857,
+      "enhanced_cer": 0.25
+    },
+    {
+      "key": "b70414b5b19f5f46|8|0",
+      "image_id": "b70414b5b19f5f46",
+      "target": "AARHUS 10-25",
+      "raw": "2019",
+      "enhanced": "100% 100%",
+      "clean": "AARHUS\n19:25 UTC",
+      "raw_cer": 0.9166666666666666,
+      "enhanced_cer": 0.75
+    },
+    {
+      "key": "9812a5e9858805d7|0|0",
+      "image_id": "9812a5e9858805d7",
+      "target": "norwegian.no",
+      "raw": "norwegian.nx",
+      "enhanced": "norwegian.nx",
+      "clean": "norwegian.nx",
+      "raw_cer": 0.08333333333333333,
+      "enhanced_cer": 0.08333333333333333
+    },
+    {
+      "key": "3a496674df6dee5b|1|0",
+      "image_id": "3a496674df6dee5b",
+      "target": "adidas HUNGARIAN HANDBALL",
+      "raw": "2023\nHUNGARIAN\nTENNIS",
+      "enhanced": "HUNGARIAN HANDBALL",
+      "clean": "adidas\nHUNGARIAN\nHANDBALL",
+      "raw_cer": 0.52,
+      "enhanced_cer": 0.28
+    },
+    {
+      "key": "02d4ae02865321a3|3|0",
+      "image_id": "02d4ae02865321a3",
+      "target": "Deep",
+      "raw": "Deep",
+      "enhanced": "Deep",
+      "clean": "Deep",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "4c8acf546094dd66|5|0",
+      "image_id": "4c8acf546094dd66",
+      "target": "COFFEE",
+      "raw": "D1 COFFEE",
+      "enhanced": "COFFEE",
+      "clean": "ディー・ワン COFFEE",
+      "raw_cer": 0.5,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "f3192eff16d9c8ab|4|0",
+      "image_id": "f3192eff16d9c8ab",
+      "target": "library@chinatown",
+      "raw": "library@chinatown",
+      "enhanced": "library@chinatown",
+      "clean": "library@chinatown",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "93e892daf76f8531|2|0",
+      "image_id": "93e892daf76f8531",
+      "target": "H 7 46",
+      "raw": "83\n46 98",
+      "enhanced": "8 46 98",
+      "clean": "8\n46",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8333333333333334
+    },
+    {
+      "key": "4e91b1f5869a3a7e|8|0",
+      "image_id": "4e91b1f5869a3a7e",
+      "target": "AT THE SEA-SIDE",
+      "raw": "AT THE SEA-SIDE",
+      "enhanced": "AT THE SEA-SIDE",
+      "clean": "AT THE SEA-SIDE",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "bb66130552280e6b|2|0",
+      "image_id": "bb66130552280e6b",
+      "target": "14 oct",
+      "raw": "Macc",
+      "enhanced": "M aci",
+      "clean": "14 oct",
+      "raw_cer": 0.8333333333333334,
+      "enhanced_cer": 0.6666666666666666
+    },
+    {
+      "key": "fb39f5b120097669|4|0",
+      "image_id": "fb39f5b120097669",
+      "target": "Disney's Disney's The Art The TALESPIN Monkey Of of Art",
+      "raw": "NATURAL",
+      "enhanced": "NATURAL 100%",
+      "clean": "The Art of Friendship",
+      "raw_cer": 0.9272727272727272,
+      "enhanced_cer": 0.9090909090909091
+    },
+    {
+      "key": "860f181979485dd6|0|0",
+      "image_id": "860f181979485dd6",
+      "target": "STREET",
+      "raw": "CURE",
+      "enhanced": "BUREA",
+      "clean": "STREET",
+      "raw_cer": 0.6666666666666666,
+      "enhanced_cer": 0.6666666666666666
+    },
+    {
+      "key": "7dc343117870b6ad|0|0",
+      "image_id": "7dc343117870b6ad",
+      "target": "40",
+      "raw": "40",
+      "enhanced": "40",
+      "clean": "40",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "cd3f9f7c7ccf7552|15|0",
+      "image_id": "cd3f9f7c7ccf7552",
+      "target": "PEARL",
+      "raw": "Kinder",
+      "enhanced": "KELLOGG'S",
+      "clean": "PENAL",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "a24361071d906035|15|0",
+      "image_id": "a24361071d906035",
+      "target": "MACMILLAN AND Co. LTD ST MARTIN'S ST THE CENTURY CO-UNION SQUARE-NEWYORK",
+      "raw": "THE CENTER FOR SOCIAL WORK",
+      "enhanced": "THE CENTER OF THE WORLD",
+      "clean": "MACMILLAN AND CO LTD ST MARTIN'S ST LONDON THE CENTURY CO-UNION SQUARE-NEW YORK",
+      "raw_cer": 0.7638888888888888,
+      "enhanced_cer": 0.7916666666666666
+    },
+    {
+      "key": "baa1eee9f1da96d7|38|0",
+      "image_id": "baa1eee9f1da96d7",
+      "target": "ArtPremium Paris| ArtPULSE Miami| Artscape Magazine New York| C-Arts Jakarta| Carte d'Arte Internazionale Messina| Cura Magazine Dardo Magazine Santiago de Compostela| Dear Dave New York| DROME magazine Roma| Elephant Amsterdam| esse Montreal| Eyeline",
+      "raw": "ArtPremium Paris | ArtPULSE Miami | Artscape Magazine New York |\nC-Arts Jakarta | Carte d'Arte Internazionale Messina | Cura Magazine Ro |\nDardo Magazine Santiago de Compostela | Dear Dave New York |\nDROME magazine Roma | Elephant Amsterdam | essa Montreal | Eyeline B |",
+      "enhanced": "ArtPremium Paris | ArtPULSE Miami | Artscape Magazine New York | C-Arts Jakarta | Carte d'Arte Internazionale Messina | Cura Magazine Ro | Dardo Magazine Santiago de Compostela | Dear Dave New York | DROME magazine Roma | Elephant Amsterdam | essa Montreal | Eyeline",
+      "clean": "ArtPremium Paris | ArtPULSE Miami | Artscape Magazine New York |\nC-Arts Jakarta | Carte d'Arte Internazionale Messina | Cura Magazine Ro |\nDardo Magazine Santiago de Compostela | Dear Dave New York |\nDROME magazine Roma | Elephant Amsterdam | esse Montreal | Eyeline B",
+      "raw_cer": 0.0796812749003984,
+      "enhanced_cer": 0.06374501992031872
+    },
+    {
+      "key": "26ba1fea5cc85891|0|0",
+      "image_id": "26ba1fea5cc85891",
+      "target": "Old",
+      "raw": "Old",
+      "enhanced": "Old",
+      "clean": "Old",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "be58e0f7968d5773|0|0",
+      "image_id": "be58e0f7968d5773",
+      "target": "EMELEC",
+      "raw": "EMELEC",
+      "enhanced": "EMELEC",
+      "clean": "EMELEC",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "45e75de047953183|3|0",
+      "image_id": "45e75de047953183",
+      "target": "I'm BRITISH LONDON",
+      "raw": "BRITISH LONDON 10",
+      "enhanced": "BRITISH LONDON",
+      "clean": "I'm suppo\nBRITISH\nLONDON R\n10",
+      "raw_cer": 0.3888888888888889,
+      "enhanced_cer": 0.2222222222222222
+    },
+    {
+      "key": "fbf5f29787f677dd|163|0",
+      "image_id": "fbf5f29787f677dd",
+      "target": "houblon, Ingridients: arumes",
+      "raw": "=",
+      "enhanced": "R",
+      "clean": "ingrédients : e houblon, arom",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "07f3049deeb13d8a|35|0",
+      "image_id": "07f3049deeb13d8a",
+      "target": "LOME MONROVIA",
+      "raw": "LOMÉ\nMONROVIA",
+      "enhanced": "LOMÉ MONROVIA",
+      "clean": "LOME\nMONROVIA",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "0d8fe3efcd14ab81|25|0",
+      "image_id": "0d8fe3efcd14ab81",
+      "target": "STUDIED",
+      "raw": "100%",
+      "enhanced": "SUNSCREEN",
+      "clean": "Studio",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "66ea5f0df0be56b3|2|0",
+      "image_id": "66ea5f0df0be56b3",
+      "target": "5 MILES",
+      "raw": "5 MILES",
+      "enhanced": "5 MILES",
+      "clean": "5 MILES",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "a105a120c618af3f|0|0",
+      "image_id": "a105a120c618af3f",
+      "target": "Deutsche Grammophon",
+      "raw": "G20",
+      "enhanced": "GOLD",
+      "clean": "Deutsche Grammophon Gesellschaft",
+      "raw_cer": 0.9473684210526315,
+      "enhanced_cer": 0.9473684210526315
+    },
+    {
+      "key": "48d130043bbf9df7|39|0",
+      "image_id": "48d130043bbf9df7",
+      "target": "3 HRS of Happiness 7:30pm -10:30pm 2 Bottles of beer 2 Pls. Guinness 2 Triple balleys 2 Alcopops 2 Standard spinits",
+      "raw": "The 2019–2020 season was the 13th season of the National Basketball League (NBL) in Australia, and the 45th season of the league overall. The season began on 18 October 2019 and finished on 16 May 2020. The season was",
+      "enhanced": "1980 1981 1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 19",
+      "clean": "3 HRS of Happiness\n7.30pm - 10.30pm\n2 Bottles of beer €5\n2 Pts. Guinness €6\n2 Triple baileys €6\n2 Alcopops €6\n2 Standard spirits €5",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8695652173913043
+    },
+    {
+      "key": "cc18a902757ee29b|9|0",
+      "image_id": "cc18a902757ee29b",
+      "target": "ANO SHIMANO SHIMANO",
+      "raw": "10",
+      "enhanced": "10",
+      "clean": "SHIMANO",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "1a2ff55b5acc0bc9|0|0",
+      "image_id": "1a2ff55b5acc0bc9",
+      "target": "0223",
+      "raw": "0223",
+      "enhanced": "0223",
+      "clean": "0223",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "2fcbf5fbdf4b90de|0|0",
+      "image_id": "2fcbf5fbdf4b90de",
+      "target": "hTC",
+      "raw": "nC",
+      "enhanced": "mic",
+      "clean": "nfc",
+      "raw_cer": 0.6666666666666666,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "24c438f1db2149b5|5|0",
+      "image_id": "24c438f1db2149b5",
+      "target": "FIN 00",
+      "raw": "f18:00",
+      "enhanced": "FIS:00",
+      "clean": "FIN",
+      "raw_cer": 0.6666666666666666,
+      "enhanced_cer": 0.3333333333333333
+    },
+    {
+      "key": "9fbd421cb65057b9|2|0",
+      "image_id": "9fbd421cb65057b9",
+      "target": "80 ml +-5%",
+      "raw": "80",
+      "enhanced": "80",
+      "clean": "80ml\n+5%",
+      "raw_cer": 0.8,
+      "enhanced_cer": 0.8
+    },
+    {
+      "key": "f76db9cbeb6634c4|10|0",
+      "image_id": "f76db9cbeb6634c4",
+      "target": "IT IS BE",
+      "raw": "IT IS A BECOME",
+      "enhanced": "IS BE",
+      "clean": "IS\nBE",
+      "raw_cer": 0.75,
+      "enhanced_cer": 0.375
+    },
+    {
+      "key": "8cfd3916eac85404|4|0",
+      "image_id": "8cfd3916eac85404",
+      "target": "LEWES Hospr 100",
+      "raw": "Nike",
+      "enhanced": "Nike",
+      "clean": "Lewes Victoria Hospital 100",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "231f5ff43a61c155|3|0",
+      "image_id": "231f5ff43a61c155",
+      "target": "pedia",
+      "raw": "pedia",
+      "enhanced": "pedia",
+      "clean": "pedia",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "a4dc6dff750053cd|5|0",
+      "image_id": "a4dc6dff750053cd",
+      "target": "CYSTER RO",
+      "raw": "4",
+      "enhanced": "4",
+      "clean": "2019",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "ba4b86ea409e14ed|18|0",
+      "image_id": "ba4b86ea409e14ed",
+      "target": "SWEET MARTHA'S COOKIE",
+      "raw": "CHOCOLATE",
+      "enhanced": "CHOCOLATE",
+      "clean": "SWEET MAR\nCOOKIE JU",
+      "raw_cer": 0.8095238095238095,
+      "enhanced_cer": 0.8095238095238095
+    },
+    {
+      "key": "f13f10a79762cc5e|4|0",
+      "image_id": "f13f10a79762cc5e",
+      "target": "Tune in- online: uk iriver",
+      "raw": "Your online video stream is disconnected",
+      "enhanced": "Y: You're online.",
+      "clean": "Tune in - online: www.virginradiox\nuk\niRiver",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.7692307692307693
+    },
+    {
+      "key": "882727f6f1ec6ec8|0|0",
+      "image_id": "882727f6f1ec6ec8",
+      "target": "IMOERIAL",
+      "raw": "IMPERIAL",
+      "enhanced": "IMPERIAL",
+      "clean": "IMPERIAL",
+      "raw_cer": 0.125,
+      "enhanced_cer": 0.125
+    },
+    {
+      "key": "d752ed9c0a5bf0fd|18|0",
+      "image_id": "d752ed9c0a5bf0fd",
+      "target": "INSERT VALID ONLY. DISPLAY INDICATES TIME PURCHASED.",
+      "raw": "100% Pure\nOrganic\nCucumber\nEssential\nOil",
+      "enhanced": "100%",
+      "clean": "INSERT VALID COINS ONLY.\nDISPLAY INDICATES TIME PURCHASED.",
+      "raw_cer": 0.9038461538461539,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "36f03199a3bb9314|1|0",
+      "image_id": "36f03199a3bb9314",
+      "target": "HOURS",
+      "raw": "ZURS",
+      "enhanced": "AIRS",
+      "clean": "HOURS",
+      "raw_cer": 0.4,
+      "enhanced_cer": 0.6
+    },
+    {
+      "key": "0f4f428ec2fc6133|2|0",
+      "image_id": "0f4f428ec2fc6133",
+      "target": "I 45 Alice Hey, Yang Do dinner you want I I to tonight? get I I 30",
+      "raw": "SURE, I CAN HELP WITH THAT. WHAT DO YOU NEED HELP WITH?",
+      "enhanced": "SUN 10:52 PM",
+      "clean": "Alice Yang\nHey, do you want\nto get dinner\ntonight?",
+      "raw_cer": 0.8636363636363636,
+      "enhanced_cer": 0.9696969696969697
+    },
+    {
+      "key": "5bc5e7f53a9d2a34|1|0",
+      "image_id": "5bc5e7f53a9d2a34",
+      "target": "RevsYourHeart RevsYourHeart",
+      "raw": "Reno just flew",
+      "enhanced": "Rene's Just Meat",
+      "clean": "Revs Your Heart",
+      "raw_cer": 0.7777777777777778,
+      "enhanced_cer": 0.7037037037037037
+    },
+    {
+      "key": "fcb2e79426180288|0|0",
+      "image_id": "fcb2e79426180288",
+      "target": "TOSHIBA",
+      "raw": "TOSHIBA",
+      "enhanced": "TOSHIBA",
+      "clean": "TOSHIBA",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "3f2cf3a41f5038ad|1|0",
+      "image_id": "3f2cf3a41f5038ad",
+      "target": "BIG",
+      "raw": "The text in the image is not clear and appears to be distorted or partially obscured. It's difficult to read the exact words, but it seems to contain some form of text that might be related to a title or heading. The text could potentially be:\n\n- \"The\"\n- \"Text\"\n- \"Title\"\n- \"Heading\"\n\nHowever, without clearer visibility",
+      "enhanced": "10",
+      "clean": "10",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "9ee45ccfb4b09966|72|0",
+      "image_id": "9ee45ccfb4b09966",
+      "target": "W. BUSH IRAQ? CONFLICT:",
+      "raw": "W. BUSH\nIST IRAQ?",
+      "enhanced": "W. BUSH INSTEAD IRAQ?",
+      "clean": "GE W. BUSH\nNIST IRAQ?",
+      "raw_cer": 0.5652173913043478,
+      "enhanced_cer": 0.6086956521739131
+    },
+    {
+      "key": "4a5afd27badc51c8|1|0",
+      "image_id": "4a5afd27badc51c8",
+      "target": "BRAND",
+      "raw": "Barcelona",
+      "enhanced": "BROOKLYN",
+      "clean": "BROOKLYN",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "c5a92ade8149a8f8|1|0",
+      "image_id": "c5a92ade8149a8f8",
+      "target": "LG WHISEN",
+      "raw": "SAS",
+      "enhanced": "SAS",
+      "clean": "LG WHISEN",
+      "raw_cer": 0.8888888888888888,
+      "enhanced_cer": 0.8888888888888888
+    },
+    {
+      "key": "e6c1a7b56123bbdb|4|0",
+      "image_id": "e6c1a7b56123bbdb",
+      "target": "CLINICAL MEDICINE",
+      "raw": "IN CLINICAL MEDICINE",
+      "enhanced": "CLINICAL MEDICINE",
+      "clean": "IN\nCLINICAL\nMEDICINE",
+      "raw_cer": 0.17647058823529413,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "c522c05d47c66d15|55|0",
+      "image_id": "c522c05d47c66d15",
+      "target": "CADILLAC CȎTES DE BORDEAUX",
+      "raw": "（2016）第\n13届全国高校",
+      "enhanced": "(1980)",
+      "clean": "CADILLAC\nTES DE BORDEAUX",
+      "raw_cer": 0.9615384615384616,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "59de43c665d0c405|7|0",
+      "image_id": "59de43c665d0c405",
+      "target": "ADRISHIGE 3 TANABE",
+      "raw": "3",
+      "enhanced": "3",
+      "clean": "Iwashige 3 Tan 27",
+      "raw_cer": 0.9444444444444444,
+      "enhanced_cer": 0.9444444444444444
+    },
+    {
+      "key": "ba15fadf92419848|10|0",
+      "image_id": "ba15fadf92419848",
+      "target": "YOU know you shouldn't",
+      "raw": "you know you should",
+      "enhanced": "you know you about",
+      "clean": "you know you should",
+      "raw_cer": 0.2727272727272727,
+      "enhanced_cer": 0.4090909090909091
+    },
+    {
+      "key": "00963eaad91c7da8|11|0",
+      "image_id": "00963eaad91c7da8",
+      "target": "PSG club de 2006",
+      "raw": "PSG\n2006",
+      "enhanced": "2006",
+      "clean": "PSG\nClub de Suppléants\n2006",
+      "raw_cer": 0.5,
+      "enhanced_cer": 0.75
+    },
+    {
+      "key": "20f0857cbe122052|4|0",
+      "image_id": "20f0857cbe122052",
+      "target": "HV HUGO& VICTOR PARIS HV HV HV",
+      "raw": "HUGO VICTOR",
+      "enhanced": "HUGO VICTOR HUGO VICTOR",
+      "clean": "HUGO & VICTOR\nPARIS",
+      "raw_cer": 0.6333333333333333,
+      "enhanced_cer": 0.5333333333333333
+    },
+    {
+      "key": "00351a1451e059a5|8|0",
+      "image_id": "00351a1451e059a5",
+      "target": "GOUIN 2009",
+      "raw": "The End",
+      "enhanced": "SCHÖN",
+      "clean": "GOUIN\n2009",
+      "raw_cer": 0.9,
+      "enhanced_cer": 0.9
+    },
+    {
+      "key": "0b800f1cafabd16c|9|0",
+      "image_id": "0b800f1cafabd16c",
+      "target": "WE CAN CUT LONGER BOARDS IN",
+      "raw": "The following is the text from the image:\n\n\"1. What is your name?\n2. What is your email address?\n3. What is your phone number?\n4. What is your preferred language?\"",
+      "enhanced": "The 1980s were a time of great change for the United States. The Cold War was ending, and the world was becoming more interconnected than ever before. Technology was advancing at an unprecedented rate, and new ideas and innovations were being developed at a rapid pace. This period was also marked by significant social and political changes, including the rise of",
+      "clean": "WE CAN CUT\nLONGER BOARDS\nIN HALF... ON",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "4d40f793028bd63b|27|0",
+      "image_id": "4d40f793028bd63b",
+      "target": "Class",
+      "raw": "(1)",
+      "enhanced": "10",
+      "clean": "Class 5",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "c6707699d5c54d46|8|0",
+      "image_id": "c6707699d5c54d46",
+      "target": "FREE HOUSE Ye Olde Traditional RESTAURANT George & Tel. BAR 01959 FOOD 522017 Inne",
+      "raw": "The Olde George Inn",
+      "enhanced": "The Olde George Inn",
+      "clean": "FREE HOUSE\nTraditional Ales\nRESTAURANT\n& BAR FOOD\n01245 899 928\nYe Olde George Inne",
+      "raw_cer": 0.7926829268292683,
+      "enhanced_cer": 0.7926829268292683
+    },
+    {
+      "key": "5508e86419278627|0|0",
+      "image_id": "5508e86419278627",
+      "target": "11 12 1",
+      "raw": "12",
+      "enhanced": "12 11 10 9 8 7 6 5 4 3 2 1",
+      "clean": "12 1 11 10",
+      "raw_cer": 0.7142857142857143,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "190d115c6f68ca26|29|0",
+      "image_id": "190d115c6f68ca26",
+      "target": "FEBRUARY 12,2009",
+      "raw": "2019",
+      "enhanced": "100%",
+      "clean": "31009 9 8mm\nFEBRUARY 12, 2009",
+      "raw_cer": 0.8125,
+      "enhanced_cer": 0.8125
+    },
+    {
+      "key": "515bbfe54e9176d6|2|0",
+      "image_id": "515bbfe54e9176d6",
+      "target": "DE",
+      "raw": "KFC",
+      "enhanced": "KFC",
+      "clean": "VERIZON",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "3a0a1188183c48bf|0|0",
+      "image_id": "3a0a1188183c48bf",
+      "target": "LEVEL 200",
+      "raw": "200\nM",
+      "enhanced": "200 M",
+      "clean": "LEVEL\n200",
+      "raw_cer": 0.8888888888888888,
+      "enhanced_cer": 0.8888888888888888
+    },
+    {
+      "key": "2a28186bcc0dfb80|0|0",
+      "image_id": "2a28186bcc0dfb80",
+      "target": "trojans",
+      "raw": "trojans",
+      "enhanced": "trojans",
+      "clean": "Tropical Wear\ntrojans",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "045e2f6f4b41fd53|5|0",
+      "image_id": "045e2f6f4b41fd53",
+      "target": "ALE",
+      "raw": "",
+      "enhanced": "2015",
+      "clean": "ALE",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "064cf4baf718ecc8|0|0",
+      "image_id": "064cf4baf718ecc8",
+      "target": "SAMSUNG",
+      "raw": "SAMSUNG",
+      "enhanced": "SAMSUNG",
+      "clean": "SAMSUNG",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "c7e2a58af072f582|20|0",
+      "image_id": "c7e2a58af072f582",
+      "target": "S S R REVISE COONAC PETIT CO R O REVISEUR COGNAC PETITE CHAMPAONE COGNAC C3 TE COGNAC XO PRODUCT ESTATE SINGLE OF COGNAC 70d",
+      "raw": "REVISEUR\nCOGNAC XO",
+      "enhanced": "REVISEUR COGNAC XO",
+      "clean": "REVISEUR\nCOGNAC PETITE CHAMPAGNE\nREVISEUR\nCOGNAC XO\nSINGLE\nESTATE COGNAC\nProduct of France",
+      "raw_cer": 0.8548387096774194,
+      "enhanced_cer": 0.8548387096774194
+    },
+    {
+      "key": "2ca5a3c2f2b6526d|8|0",
+      "image_id": "2ca5a3c2f2b6526d",
+      "target": "NAM ASIAN",
+      "raw": "2019",
+      "enhanced": "2013",
+      "clean": "ZUM KASAN",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "bc009005494704cb|7|0",
+      "image_id": "bc009005494704cb",
+      "target": "FG 3/4OZ..9999 FINE GOLD",
+      "raw": "10 OZ. ... PER 250 G.",
+      "enhanced": "100% Pure OIL",
+      "clean": "1/4 OZ .9999 FINE GOLD\nE DOLLAR",
+      "raw_cer": 0.75,
+      "enhanced_cer": 0.875
+    },
+    {
+      "key": "1f69dac8cd1c4066|48|0",
+      "image_id": "1f69dac8cd1c4066",
+      "target": "MARVEL",
+      "raw": "MARVEL",
+      "enhanced": "MARVEL",
+      "clean": "MARVEL",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "8ff45a7751923320|3|0",
+      "image_id": "8ff45a7751923320",
+      "target": "10TH",
+      "raw": "E 10TH A",
+      "enhanced": "10TH",
+      "clean": "E 10TH A",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "200abe02001a4c74|140|0",
+      "image_id": "200abe02001a4c74",
+      "target": "of a second. It will do a wider range many times its size, and the depth of astonishing. Which the addition of an becomes a fine portrait camera. We Celor or Syntor lens, any one of which enlargements from negatives are as good or film-packs. a$57.00",
+      "raw": "The text appears to be a list of items or phrases, but it is not clear what they represent without additional context. Here is the text transcribed:\n\n1. 2019\n2. 2020\n3. 2021\n4. 2022\n5. 2023\n6",
+      "enhanced": "The 2019–2020 season was the 13th season of the NBA G League, the second tier of professional basketball in the United States and Canada. The league's regular season began on October 15, 2019, and concluded on April 16, 2020. The playoffs",
+      "clean": "It will do a wider range of exposures, many times its size, and the depth of focus is astonishing. With the addition of an intermediate enlarger it becomes a fine portrait camera. We suggest the Celor or Syntor lens, any one of which will give you enlargements from negatives are as good as those from film-packs. $57",
+      "raw_cer": 0.76,
+      "enhanced_cer": 0.796
+    },
+    {
+      "key": "b2f05154506f573f|4|0",
+      "image_id": "b2f05154506f573f",
+      "target": "62",
+      "raw": "The answer is 2",
+      "enhanced": "100%",
+      "clean": "and\nas the Lord\n7g\nto speed\n62 for 2\nand her\nrest,\nuntil her\nthe dam\nand her salve\nreach.\nThe summa shall\nand all the King\nand you shall be ca\nthe 10th month",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "bfbc65202d729722|6|0",
+      "image_id": "bfbc65202d729722",
+      "target": "SEIRIN 5",
+      "raw": "5",
+      "enhanced": "5 SPARKS",
+      "clean": "SETRIW\n5",
+      "raw_cer": 0.875,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "ee1e78b23c92d86b|2|0",
+      "image_id": "ee1e78b23c92d86b",
+      "target": "PEINE CLASSICO CHIANTI",
+      "raw": "CHIANTI CLASSICO di BROLLI",
+      "enhanced": "CHIANTI CLASSICO di BROLI",
+      "clean": "PEINE\nCHIANTI CLASSICO\nDI BROI",
+      "raw_cer": 0.5909090909090909,
+      "enhanced_cer": 0.5454545454545454
+    },
+    {
+      "key": "611c1491edebdc84|77|0",
+      "image_id": "611c1491edebdc84",
+      "target": "LIMITED orge Washington",
+      "raw": "BRAZILIAN",
+      "enhanced": "SALSA",
+      "clean": "LIMITED EDITION",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "bc902e477f5afbd2|5|0",
+      "image_id": "bc902e477f5afbd2",
+      "target": "Ready to Go",
+      "raw": "8-8",
+      "enhanced": "8",
+      "clean": "Ready to GO",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "638959deb5a9ee65|6|0",
+      "image_id": "638959deb5a9ee65",
+      "target": "A B C D BOX DOGY",
+      "raw": "2019",
+      "enhanced": "2013",
+      "clean": "LADYBUG",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "b17045cd21c713c0|22|0",
+      "image_id": "b17045cd21c713c0",
+      "target": "MADE POLAR 100% NATURAL SELTZER",
+      "raw": "POLAR\nSeltzer",
+      "enhanced": "POLAR SELTZER",
+      "clean": "POLAR\n100% NATURAL\nSELTZER",
+      "raw_cer": 0.7741935483870968,
+      "enhanced_cer": 0.5806451612903226
+    },
+    {
+      "key": "e8e903492cd0fe53|4|0",
+      "image_id": "e8e903492cd0fe53",
+      "target": "CAMEL LIGHTS",
+      "raw": "LAMEL LIGHTS",
+      "enhanced": "LIGHTS",
+      "clean": "CAMEL\nLIGHTS",
+      "raw_cer": 0.08333333333333333,
+      "enhanced_cer": 0.5
+    },
+    {
+      "key": "71c32e033fe9f0f0|0|0",
+      "image_id": "71c32e033fe9f0f0",
+      "target": "Lindsey",
+      "raw": "Lindsey Ap",
+      "enhanced": "Lindsey",
+      "clean": "Lindsey Ap",
+      "raw_cer": 0.42857142857142855,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "2d25a2faf26c9c52|2|0",
+      "image_id": "2d25a2faf26c9c52",
+      "target": "7221",
+      "raw": "50",
+      "enhanced": "10 20 30 40 50 60",
+      "clean": "梨 7221",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "aaf017d2b9d2e308|28|0",
+      "image_id": "aaf017d2b9d2e308",
+      "target": "DISTILLED Matured AND AGED Wed Cod",
+      "raw": "Distilled and Acidified\nRinse Rinse",
+      "enhanced": "Distilled and aged in Barrels",
+      "clean": "DISTILLED AND AGED IN\nWood (28)",
+      "raw_cer": 0.9117647058823529,
+      "enhanced_cer": 0.8235294117647058
+    },
+    {
+      "key": "02b4c34bd52f1217|4|0",
+      "image_id": "02b4c34bd52f1217",
+      "target": "First",
+      "raw": "BANCO",
+      "enhanced": "BANK",
+      "clean": "First",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "0be9be6930537bf8|4|0",
+      "image_id": "0be9be6930537bf8",
+      "target": "THIRST",
+      "raw": "THIRST",
+      "enhanced": "THIRST",
+      "clean": "THIRST",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "53714027909d39a7|2|0",
+      "image_id": "53714027909d39a7",
+      "target": "te",
+      "raw": "Pilsner Urquell",
+      "enhanced": "BREWED",
+      "clean": "Miller",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "ac91a25008355823|1|0",
+      "image_id": "ac91a25008355823",
+      "target": "signither.com |photography",
+      "raw": "signither.com | photography",
+      "enhanced": "signither.com | photography",
+      "clean": "signither.com | photography",
+      "raw_cer": 0.038461538461538464,
+      "enhanced_cer": 0.038461538461538464
+    },
+    {
+      "key": "436bc582d7b9457d|27|0",
+      "image_id": "436bc582d7b9457d",
+      "target": "f Review Q2 7 Conference Ca Marcia Mari in 1 * O",
+      "raw": "Review Q2\nConference Call\nMarcia Mar",
+      "enhanced": "Review Q2 Conference Call Marcia Mar",
+      "clean": "Ski Resort Details\nReview Q2 Sales\nConference Call\nMarcia Martinez\nLinkedIn\n1",
+      "raw_cer": 0.3333333333333333,
+      "enhanced_cer": 0.3333333333333333
+    },
+    {
+      "key": "1dc55e6bbee50cbc|3|0",
+      "image_id": "1dc55e6bbee50cbc",
+      "target": "vhe Fonz",
+      "raw": "SALSA",
+      "enhanced": "SCHÖNER",
+      "clean": "The of Fonte",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "107b1376e761c8a4|1|0",
+      "image_id": "107b1376e761c8a4",
+      "target": "WAR",
+      "raw": "STOP WAR",
+      "enhanced": "WAR",
+      "clean": "WAR",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "77c1e5caeaa92896|22|0",
+      "image_id": "77c1e5caeaa92896",
+      "target": "10:35 All Settings Phone THU, Jan. 1, HDMI MHL Tuner HDMI/MHL - + ATT HOME FNC DISP",
+      "raw": "All Settings Phone 10:3 THU, Jan 1, 20 Tuner Apps HDMI HDMI/M",
+      "enhanced": "All Settings Phone 10:3 THU, Jan 1, 20 Tuner Apps HDMI HDMI/M",
+      "clean": "All\nSettings\nPhone\n10:3\nTHU, Jan 1, 20\nTuner\nApps\nHDMI/\nMH\nATT.\nHOME\n.FNC\nDISP",
+      "raw_cer": 0.5421686746987951,
+      "enhanced_cer": 0.5421686746987951
+    },
+    {
+      "key": "596d85cdc5340b7a|2|0",
+      "image_id": "596d85cdc5340b7a",
+      "target": "To Be MAKE happy OTHER",
+      "raw": "To be happy is to make other people happy.",
+      "enhanced": "To Be happy MAKE OTHERS",
+      "clean": "To be happy, make others feel happy.",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.5
+    },
+    {
+      "key": "2c52615e43e42dce|47|0",
+      "image_id": "2c52615e43e42dce",
+      "target": "SAN DIEGO CON COMIC INTERNATIONAL",
+      "raw": "COMIC-CON",
+      "enhanced": "COMIC",
+      "clean": "SAN DIEGO\nCOMIC\nCON\nINTERNATIONAL",
+      "raw_cer": 0.7878787878787878,
+      "enhanced_cer": 0.8484848484848485
+    },
+    {
+      "key": "9e1d1e8f0f3ebae8|32|0",
+      "image_id": "9e1d1e8f0f3ebae8",
+      "target": "SEARS Ted GRAIN 40",
+      "raw": "R:\\BRA\\POX\\03122\nNIVUD 07",
+      "enhanced": "NIVUD OR",
+      "clean": "40 GRAIN",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8888888888888888
+    },
+    {
+      "key": "135fb97b6e8984b6|3|0",
+      "image_id": "135fb97b6e8984b6",
+      "target": "3.4",
+      "raw": "34",
+      "enhanced": "34",
+      "clean": "3.4",
+      "raw_cer": 0.3333333333333333,
+      "enhanced_cer": 0.3333333333333333
+    },
+    {
+      "key": "3f3225ec1ed3cc69|1|0",
+      "image_id": "3f3225ec1ed3cc69",
+      "target": "HOCKEY TOYOTA 2017 CHAMPIONSHIPS",
+      "raw": "KFC",
+      "enhanced": "KINGDOM",
+      "clean": "TOYOTA\n2014 NATIONAL CHAMPIONS",
+      "raw_cer": 0.9375,
+      "enhanced_cer": 0.90625
+    },
+    {
+      "key": "e237b1addcd000da|1|0",
+      "image_id": "e237b1addcd000da",
+      "target": "3004A",
+      "raw": "3004.",
+      "enhanced": "3004",
+      "clean": "3004A",
+      "raw_cer": 0.2,
+      "enhanced_cer": 0.2
+    },
+    {
+      "key": "9f8ff7d76a47943f|0|0",
+      "image_id": "9f8ff7d76a47943f",
+      "target": "intel",
+      "raw": "",
+      "enhanced": "USB",
+      "clean": "Intel",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "c04710d84715558a|3|0",
+      "image_id": "c04710d84715558a",
+      "target": "ALPHA BOROSILICATE 300 GLASS 600ml",
+      "raw": "ALPHA\nBOROSILICATE\nGLASS\n600",
+      "enhanced": "ALPHA BOROSILICATE GLASS 600",
+      "clean": "ALPHA\nBOROSILICATE\nGLASS\n600ml",
+      "raw_cer": 0.17647058823529413,
+      "enhanced_cer": 0.17647058823529413
+    },
+    {
+      "key": "00f964619cc0aad1|12|0",
+      "image_id": "00f964619cc0aad1",
+      "target": "GENIAL",
+      "raw": "SODA",
+      "enhanced": "SODA",
+      "clean": "GENIAL",
+      "raw_cer": 0.8333333333333334,
+      "enhanced_cer": 0.8333333333333334
+    },
+    {
+      "key": "b91ce02625f7e772|11|0",
+      "image_id": "b91ce02625f7e772",
+      "target": "-T-- -Mobile-",
+      "raw": "2",
+      "enhanced": "T Mobile",
+      "clean": "T-Mobile",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.38461538461538464
+    },
+    {
+      "key": "20999c3a9c2e6b08|10|0",
+      "image_id": "20999c3a9c2e6b08",
+      "target": "=0",
+      "raw": "10",
+      "enhanced": "123 456 789 0",
+      "clean": "0",
+      "raw_cer": 0.5,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "51ef555f40481c15|83|0",
+      "image_id": "51ef555f40481c15",
+      "target": "CHICKEN at 50 TO DANCE AND DINE MUSIC STARTS AT NINE",
+      "raw": "50",
+      "enhanced": "50%",
+      "clean": "Famous CHICKEN at 50¢\nDANCE AND DINE\nMUSIC STARTS AT NINE\nEIGHT)",
+      "raw_cer": 0.9615384615384616,
+      "enhanced_cer": 0.9615384615384616
+    },
+    {
+      "key": "037f58bbe20a72b8|33|0",
+      "image_id": "037f58bbe20a72b8",
+      "target": "BELGIUM 750ML",
+      "raw": "The text in the image is:\n\n```\n1980\n```",
+      "enhanced": "10",
+      "clean": "BELGIUM\n750 ML",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.9230769230769231
+    },
+    {
+      "key": "22b057c67ac3424a|5|0",
+      "image_id": "22b057c67ac3424a",
+      "target": "Casual, Laid-back",
+      "raw": "le, Casual, Laid-",
+      "enhanced": "le, Casual, Laid-",
+      "clean": "Blue",
+      "raw_cer": 0.47058823529411764,
+      "enhanced_cer": 0.47058823529411764
+    },
+    {
+      "key": "0ef6658f6d52d8f9|15|0",
+      "image_id": "0ef6658f6d52d8f9",
+      "target": "LOUISIANA",
+      "raw": "SCHWABEN",
+      "enhanced": "EXTRA",
+      "clean": "LANDRIEU LOUISIANA",
+      "raw_cer": 0.8888888888888888,
+      "enhanced_cer": 0.8888888888888888
+    },
+    {
+      "key": "0066511fff0f1419|14|0",
+      "image_id": "0066511fff0f1419",
+      "target": "ALBA",
+      "raw": "八里庄",
+      "enhanced": "AEG",
+      "clean": "ALBA",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.75
+    },
+    {
+      "key": "17a12bb5286b1f9f|8|0",
+      "image_id": "17a12bb5286b1f9f",
+      "target": "A Instagram Maps Messenger Settings instagram Twitter Flickr f Facebook",
+      "raw": "Facebook",
+      "enhanced": "i 4",
+      "clean": "Maps\nMessenger\nInstagram\nTwitter\nFacebook\nSettings",
+      "raw_cer": 0.8873239436619719,
+      "enhanced_cer": 0.971830985915493
+    },
+    {
+      "key": "0d8fb41664833550|28|0",
+      "image_id": "0d8fb41664833550",
+      "target": "it and N lif",
+      "raw": "L",
+      "enhanced": "L",
+      "clean": "for it\nand 4",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "a684099193e0f153|8|0",
+      "image_id": "a684099193e0f153",
+      "target": "5 CHH 45",
+      "raw": "C's",
+      "enhanced": "C's",
+      "clean": "CHICAGO",
+      "raw_cer": 0.875,
+      "enhanced_cer": 0.875
+    },
+    {
+      "key": "448163d65fa64210|0|0",
+      "image_id": "448163d65fa64210",
+      "target": "Boardwalk Scene at",
+      "raw": "Boardwalk Scene at",
+      "enhanced": "Boardwalk Scene at",
+      "clean": "Boardwalk Scene at",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "3418f56e0d116a3b|3|0",
+      "image_id": "3418f56e0d116a3b",
+      "target": "TO PRESENTS ABEER WITH GO",
+      "raw": "DESERTEA BEERTOW",
+      "enhanced": "BEERTO",
+      "clean": "Present\nA Beer\nGo With It",
+      "raw_cer": 0.64,
+      "enhanced_cer": 0.76
+    },
+    {
+      "key": "20864a669da54759|15|0",
+      "image_id": "20864a669da54759",
+      "target": "IS RECRUITING",
+      "raw": "STRENGTH",
+      "enhanced": "ST RECRUITING",
+      "clean": "RECRUITING",
+      "raw_cer": 0.6923076923076923,
+      "enhanced_cer": 0.15384615384615385
+    },
+    {
+      "key": "b1180f01df324535|27|0",
+      "image_id": "b1180f01df324535",
+      "target": "THE TWO ELEVEN MARK, BASED ON THE MEDIEVAL SYMBOL FOR STEEL, APPEARS ONLY",
+      "raw": "THE TWO ELEVEN MARK, BASED ON THE\nKING'S SYMBOL FOR STEEL, APPEARS ONLY\nON PIECES WITH CHARACTERS LARGER\nTHAN 1000.",
+      "enhanced": "THE TWO ELEVEN MARK, BASED ON THE NATIONAL SYMBOL FOR STEEL, APPEARS ONLY ON PRODUCTS WITH A QUALITY LEVEL OF",
+      "clean": "THE TWO ELEVEN MARK, BASED ON THE MEDIEVAL SYMBOL FOR STEEL, APPEARS ONLY IN RESERVE HIGH GRAVITY LAGER. WE",
+      "raw_cer": 0.6986301369863014,
+      "enhanced_cer": 0.5616438356164384
+    },
+    {
+      "key": "155cc6d257b99e0a|1|0",
+      "image_id": "155cc6d257b99e0a",
+      "target": "AVY",
+      "raw": "Ryder",
+      "enhanced": "RUSSELL",
+      "clean": "HY",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "3c602e96bdff001e|7|0",
+      "image_id": "3c602e96bdff001e",
+      "target": "INTERIOR DESIGN LOOSE UPHOLSTERY&",
+      "raw": "INTERIOR XSEED CARS (POLSTER) | LUXURY",
+      "enhanced": "INTERIOR XSEXY CLOTHES (POLSTER)",
+      "clean": "INTERIOR DESIGN CURTAINS UPHOLSTERY & LOUVERS",
+      "raw_cer": 0.6363636363636364,
+      "enhanced_cer": 0.3939393939393939
+    },
+    {
+      "key": "4942bce39017422e|17|0",
+      "image_id": "4942bce39017422e",
+      "target": "BVO- STIM",
+      "raw": "NO-STI",
+      "enhanced": "NO",
+      "clean": "NO-STI",
+      "raw_cer": 0.4444444444444444,
+      "enhanced_cer": 0.8888888888888888
+    },
+    {
+      "key": "cb5ccdebc29f1a37|0|0",
+      "image_id": "cb5ccdebc29f1a37",
+      "target": "safe.T",
+      "raw": "safe.T",
+      "enhanced": "safe.T",
+      "clean": "safe.T",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "9bcaa57bf95232ec|11|0",
+      "image_id": "9bcaa57bf95232ec",
+      "target": "Wiesel, person author, Holocaust of integrity survivor. and Nobel can Pence",
+      "raw": "e person of integrity\nWiesel, author, Holocaust survivor and Nobel Peace",
+      "enhanced": "person of integrity Wiesel, author, Holocaust survivor and Nobel Peace",
+      "clean": "e person of integrity can m\nWiesel, author, Holocaust survivor, and Nobel Peace",
+      "raw_cer": 0.56,
+      "enhanced_cer": 0.5466666666666666
+    },
+    {
+      "key": "01a4c2bc103db318|0|0",
+      "image_id": "01a4c2bc103db318",
+      "target": "iMac",
+      "raw": "iMac",
+      "enhanced": "iMac",
+      "clean": "iMac",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "03cf788293866e59|0|0",
+      "image_id": "03cf788293866e59",
+      "target": "in made China MEIZU",
+      "raw": "MEIZU",
+      "enhanced": "MEIZU",
+      "clean": "MEIZU",
+      "raw_cer": 0.7368421052631579,
+      "enhanced_cer": 0.7368421052631579
+    },
+    {
+      "key": "7b5d2a652d00bc95|11|0",
+      "image_id": "7b5d2a652d00bc95",
+      "target": "11",
+      "raw": "00",
+      "enhanced": "00",
+      "clean": "9",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "0c92b40f1cbcebca|14|0",
+      "image_id": "0c92b40f1cbcebca",
+      "target": "NEW 50047",
+      "raw": "5007-1",
+      "enhanced": "5017-",
+      "clean": "NEW YORK\n50047-BA",
+      "raw_cer": 0.7777777777777778,
+      "enhanced_cer": 0.7777777777777778
+    },
+    {
+      "key": "bba27be461e8c60c|2|0",
+      "image_id": "bba27be461e8c60c",
+      "target": "TIGERS",
+      "raw": "PACIFIC",
+      "enhanced": "NEXUS",
+      "clean": "TIGERSS",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8333333333333334
+    },
+    {
+      "key": "5d0251f1cb2f5b7f|28|0",
+      "image_id": "5d0251f1cb2f5b7f",
+      "target": "York City Aqueduct)",
+      "raw": "New York City Apartment)",
+      "enhanced": "York City Apartments",
+      "clean": "New York City Aqueduct)",
+      "raw_cer": 0.5789473684210527,
+      "enhanced_cer": 0.42105263157894735
+    },
+    {
+      "key": "0673a09f8320a362|8|0",
+      "image_id": "0673a09f8320a362",
+      "target": "DEW at or call Standard",
+      "raw": "100%纯天然无添加，营养丰富，口感独特，适合各种人群食用。",
+      "enhanced": "100% Pure Corn Starch",
+      "clean": "Play for MTA BEM TYPHOON at REWMACTYCO.COM or call 1-800-582-5839 or fax 582 to MTA BEM (68339) Standard rates may apply.",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.782608695652174
+    },
+    {
+      "key": "63a227c95576c6e0|0|0",
+      "image_id": "63a227c95576c6e0",
+      "target": "RICHARD I'ANSON",
+      "raw": "2017-03-15",
+      "enhanced": "SCHMIDT-DEUTSCH",
+      "clean": "RICHARD I'ANSON",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8
+    },
+    {
+      "key": "cb608c4b326ff117|0|0",
+      "image_id": "cb608c4b326ff117",
+      "target": "hTc",
+      "raw": "htc",
+      "enhanced": "HTC",
+      "clean": "htc",
+      "raw_cer": 0.3333333333333333,
+      "enhanced_cer": 0.6666666666666666
+    },
+    {
+      "key": "0134a2b3e00c9bbb|2|0",
+      "image_id": "0134a2b3e00c9bbb",
+      "target": "A JRUBY",
+      "raw": "AJRUBY PR",
+      "enhanced": "AJRUBY PR",
+      "clean": "A JRUBY PR",
+      "raw_cer": 0.5714285714285714,
+      "enhanced_cer": 0.5714285714285714
+    },
+    {
+      "key": "d16af4c04f78b5aa|8|0",
+      "image_id": "d16af4c04f78b5aa",
+      "target": "Watchlist",
+      "raw": "The text in the image is \"The\" and \"The\".",
+      "enhanced": "Wish List",
+      "clean": "Watchlist",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.5555555555555556
+    },
+    {
+      "key": "8d61fa3a5520e350|5|0",
+      "image_id": "8d61fa3a5520e350",
+      "target": "H&M",
+      "raw": "44",
+      "enhanced": "HUI",
+      "clean": "H&M",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.6666666666666666
+    },
+    {
+      "key": "04518da6e76f5cad|8|0",
+      "image_id": "04518da6e76f5cad",
+      "target": "one Klein Calvin",
+      "raw": "不",
+      "enhanced": "10",
+      "clean": "CK one\nCalvin Klein",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "c0ef21210b7ae35f|7|0",
+      "image_id": "c0ef21210b7ae35f",
+      "target": "GATORADE 1.00 WATER 1.00 HOT CHOCOLATE .50 CANDY 75 CHIPS 50 FRUIT SNACKS .50 CHEX MIX .75",
+      "raw": "55",
+      "enhanced": "5 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%",
+      "clean": "GATORADE 1.00\nWATER 1.00\nHOT CHOCOLATE 1.50\nCANDY 75c\nCRISPS 50\nFRUIT SNACKS 60\nCHEX MIX 75c",
+      "raw_cer": 0.9777777777777777,
+      "enhanced_cer": 0.8
+    },
+    {
+      "key": "d89857f08c1900f0|2|0",
+      "image_id": "d89857f08c1900f0",
+      "target": "34 Mizuno TOPCO SCIENTIFIC 18",
+      "raw": "TOPCO\nSCIENTIFIC\n18",
+      "enhanced": "TOPCO SCIENTIFIC 18",
+      "clean": "TOPCO\nSCIENTIFIC\n18",
+      "raw_cer": 0.3448275862068966,
+      "enhanced_cer": 0.3448275862068966
+    },
+    {
+      "key": "d73eff1103e8c43e|0|0",
+      "image_id": "d73eff1103e8c43e",
+      "target": "1000 TEMEL",
+      "raw": "1000",
+      "enhanced": "1000",
+      "clean": "1000 ITEMS",
+      "raw_cer": 0.6,
+      "enhanced_cer": 0.6
+    },
+    {
+      "key": "9a0ac78c6e914fc8|2|0",
+      "image_id": "9a0ac78c6e914fc8",
+      "target": "1:39 PM",
+      "raw": "KOS",
+      "enhanced": "100%",
+      "clean": "1:39 PM",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8571428571428571
+    },
+    {
+      "key": "a86007a2ef271f92|2|0",
+      "image_id": "a86007a2ef271f92",
+      "target": "METAXA",
+      "raw": "METAXA 38%",
+      "enhanced": "METAXA 38%",
+      "clean": "METAX",
+      "raw_cer": 0.6666666666666666,
+      "enhanced_cer": 0.6666666666666666
+    },
+    {
+      "key": "ad2e785016c2152a|0|0",
+      "image_id": "ad2e785016c2152a",
+      "target": "TRIPLE CHIMAY TRIPLE CHIMAY",
+      "raw": "CHIMA",
+      "enhanced": "CHIMA",
+      "clean": "TRIPLE\nCHIMAY\nTRIPLE",
+      "raw_cer": 0.8148148148148148,
+      "enhanced_cer": 0.8148148148148148
+    },
+    {
+      "key": "3bd3051b935bc275|2|0",
+      "image_id": "3bd3051b935bc275",
+      "target": "te------ våfflor Sylt&grãdde 25:-st",
+      "raw": "Flor Syttigårds 25% i 95%",
+      "enhanced": "Flor 25",
+      "clean": "te Syltgrädde 25: st",
+      "raw_cer": 0.7142857142857143,
+      "enhanced_cer": 0.8285714285714286
+    },
+    {
+      "key": "43d24d5cd7aa9792|17|0",
+      "image_id": "43d24d5cd7aa9792",
+      "target": "ALL STAFF WORKING ON THE TRACK MUST COMPLY WITH SAFETY INSTRUCTIONS DANGER DO NOT STEP ON ANY RAIL",
+      "raw": "ALL STAFF WORKING ON THE TRACK MUST COMPLY WITH SAFETY INSTRUCTIONS DO NOT STEP ON ANY RAIL",
+      "enhanced": "ALL STAFF WORKING ON THE TRACK MUST COMPLY WITH SAFETY INSTRUCTIONS DO NOT STEP ON ANY RAIL",
+      "clean": "DANGER\nElectrified tracks\nALL STAFF WORKING\nON THE TRACK\nMUST COMPLY WITH\nSAFETY INSTRUCTIONS\nDO NOT STEP\nON ANY RAIL",
+      "raw_cer": 0.07142857142857142,
+      "enhanced_cer": 0.07142857142857142
+    },
+    {
+      "key": "b81f6619d16d6889|43|0",
+      "image_id": "b81f6619d16d6889",
+      "target": "MERRY",
+      "raw": "X500",
+      "enhanced": "500",
+      "clean": "MERRY",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "ea49770b54136009|8|0",
+      "image_id": "ea49770b54136009",
+      "target": "MLB™",
+      "raw": "MLB\nSTAR GAME",
+      "enhanced": "MLB",
+      "clean": "MLB\nSTAR GAME",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.4
+    },
+    {
+      "key": "abfafbff575e80a5|2|0",
+      "image_id": "abfafbff575e80a5",
+      "target": "Camins del Priorat PRODUCT OF SPAIN",
+      "raw": "Camías\nPríncipe",
+      "enhanced": "Camías del Princal",
+      "clean": "Camins\ndel\nPriorat\nd.o.c.\nPRODUCT OF SPAIN",
+      "raw_cer": 0.7428571428571429,
+      "enhanced_cer": 0.6
+    },
+    {
+      "key": "d0ef5b3e45c0ca64|0|0",
+      "image_id": "d0ef5b3e45c0ca64",
+      "target": "LG",
+      "raw": "14",
+      "enhanced": "14",
+      "clean": "LG",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "760a1de10d2bac2d|53|0",
+      "image_id": "760a1de10d2bac2d",
+      "target": "When he said \"Is that your a Banana?\"- comedian Jackie came Super hero who such lines as: born, you were slapped the that your face, a truck?\" Most",
+      "raw": "\"To that your mother was a Banana?\"...comedian Jack Benny came up with this line for a man who insulted his wife. If you had said \"No, I'm not,\" you were stopped in your tracks! \"My wife is a banana!\" he replied.",
+      "enhanced": "\"Is that your name, a Banana?\"... comedian Jack came Super In here who had each lines as you were stopped the whole that your face, track!\" Moe",
+      "clean": "\"When he said\n'Is that your nose\na Banana?'\n—comedian Jack\ncame Super In\nhero who ins\nsuch lines as\nborn, you were\nslapped the w\nthat your face\ntruck?\" Most",
+      "raw_cer": 0.8775510204081632,
+      "enhanced_cer": 0.3741496598639456
+    },
+    {
+      "key": "91c56a3e4729344a|0|0",
+      "image_id": "91c56a3e4729344a",
+      "target": "HM",
+      "raw": "INM",
+      "enhanced": "INM",
+      "clean": "INM",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "c9f3cd12043e95de|10|0",
+      "image_id": "c9f3cd12043e95de",
+      "target": "AVE. AT",
+      "raw": "AATL AFT",
+      "enhanced": "AVL AT",
+      "clean": "H AVE. AT",
+      "raw_cer": 0.5714285714285714,
+      "enhanced_cer": 0.2857142857142857
+    },
+    {
+      "key": "b78b162168d81b7f|25|0",
+      "image_id": "b78b162168d81b7f",
+      "target": "EN BOUTEILLE AU JOBLOT GIVRY 71640 FRANCE",
+      "raw": "LES NOUVEAUX JOBLOT",
+      "enhanced": "JOBLOT",
+      "clean": "EN BOUTEILLE AU\nAINE JOBLOT\nRÉCOLTANT A GIVRY 71640 FRANCE",
+      "raw_cer": 0.7073170731707317,
+      "enhanced_cer": 0.8536585365853658
+    },
+    {
+      "key": "cee0cb5deaa1eb17|142|0",
+      "image_id": "cee0cb5deaa1eb17",
+      "target": "aux membres du Elle comprend vingt-six A à Z, cent de I à CL",
+      "raw": "",
+      "enhanced": "10",
+      "clean": "Le texte contient des caractères spéciaux et des erreurs de frappe, mais je peux essayer d'extraire le maximum de sens possible :\n\n\"rée aux membres du G\nle comprend vingt-six\nués A à Z, cent cir\numpérotés de J à GL\"\n\nIl semble que le texte soit en français",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "96e869cb078c8d2c|1|0",
+      "image_id": "96e869cb078c8d2c",
+      "target": "HO",
+      "raw": "",
+      "enhanced": "10",
+      "clean": "10",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "a8eb76a80a86f46f|0|0",
+      "image_id": "a8eb76a80a86f46f",
+      "target": "GEORGIA",
+      "raw": "GEORGIA",
+      "enhanced": "GEORGIA",
+      "clean": "GEORGIA",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "7b9ad69efc73985d|11|0",
+      "image_id": "7b9ad69efc73985d",
+      "target": "STATE",
+      "raw": "WORLD",
+      "enhanced": "SWEET",
+      "clean": "SALT",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8
+    },
+    {
+      "key": "76fc661cab8b295a|2|0",
+      "image_id": "76fc661cab8b295a",
+      "target": "11 Gainer",
+      "raw": "Galaxy",
+      "enhanced": "Gallant",
+      "clean": "Gainer",
+      "raw_cer": 0.7777777777777778,
+      "enhanced_cer": 0.7777777777777778
+    },
+    {
+      "key": "2c296753ea709fad|11|0",
+      "image_id": "2c296753ea709fad",
+      "target": "XIE DIXI late Corona eopl SURE YOU CAN TRU LD MALU NEW NEW NEW",
+      "raw": "Corona",
+      "enhanced": "Corona",
+      "clean": "Corona\nBACARDI\nCrown Royal\nOld New",
+      "raw_cer": 0.9032258064516129,
+      "enhanced_cer": 0.9032258064516129
+    },
+    {
+      "key": "35dc43a69f2ae223|1|0",
+      "image_id": "35dc43a69f2ae223",
+      "target": "SFG",
+      "raw": "The text in the image is not clear and appears to be distorted or blurred. It's difficult to read the exact words, but it seems to be some form of text that might be related to a title or heading. The text could potentially be:\n\n- \"The\"\n- \"The\"\n- \"The\"\n- \"The\"\n\nHowever, without clearer visibility,",
+      "enhanced": "10",
+      "clean": "SF",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "3a009c3f00298ffa|1|0",
+      "image_id": "3a009c3f00298ffa",
+      "target": "64 HOLLAND 8",
+      "raw": "64\nROLLARD",
+      "enhanced": "64 ROLLARD",
+      "clean": "HOLLAND\n64\n8",
+      "raw_cer": 0.3333333333333333,
+      "enhanced_cer": 0.3333333333333333
+    },
+    {
+      "key": "65ab37dd3812c200|7|0",
+      "image_id": "65ab37dd3812c200",
+      "target": "Is on your bucket Portland's ice cream list?",
+      "raw": "S",
+      "enhanced": "S",
+      "clean": "Is Portland's favorite ice cream on your bucket list?",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "00afcdd80ab1ba76|2|0",
+      "image_id": "00afcdd80ab1ba76",
+      "target": "MR teac 1000",
+      "raw": "The text in the image is not clear and appears to be blurred or distorted, making it difficult to read accurately. However, based on the visible characters, it seems to be a sequence of letters and numbers that might represent a code or a partial word. Here's what I can make out:\n\n```\n1234567890",
+      "enhanced": "2013",
+      "clean": "MB Trac 1800",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.9166666666666666
+    },
+    {
+      "key": "0c6811449009da07|16|0",
+      "image_id": "0c6811449009da07",
+      "target": "7AM 9AM 4PM 7PM SCORIES",
+      "raw": "Taxi\nArrive\nTurn",
+      "enhanced": "Taxi Taxi Drive Drive",
+      "clean": "7AM to 9AM\n4PM to 7PM\nCAN\nDRIES",
+      "raw_cer": 0.9130434782608695,
+      "enhanced_cer": 0.9565217391304348
+    },
+    {
+      "key": "3833c22fed53a60b|15|0",
+      "image_id": "3833c22fed53a60b",
+      "target": "LYON VIII 1852 V VII VI",
+      "raw": "LYON 1852",
+      "enhanced": "LYON 1852",
+      "clean": "LYON\n1852",
+      "raw_cer": 0.6086956521739131,
+      "enhanced_cer": 0.6086956521739131
+    },
+    {
+      "key": "b50e4aa3bed32c99|3|0",
+      "image_id": "b50e4aa3bed32c99",
+      "target": "LEWIES FC",
+      "raw": "The text in the image is not clear and appears to be blurred or distorted, making it difficult to read accurately.",
+      "enhanced": "10",
+      "clean": "LEWES FC",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "013aaeeee730a054|10|0",
+      "image_id": "013aaeeee730a054",
+      "target": "Fontan loave",
+      "raw": "Fender",
+      "enhanced": "Fender",
+      "clean": "Fontan Soave",
+      "raw_cer": 0.8333333333333334,
+      "enhanced_cer": 0.8333333333333334
+    },
+    {
+      "key": "21c5dd1de2954ebc|0|0",
+      "image_id": "21c5dd1de2954ebc",
+      "target": "STOP",
+      "raw": "STOP",
+      "enhanced": "STOP",
+      "clean": "STOP",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "90db11cd7de11f9e|3|0",
+      "image_id": "90db11cd7de11f9e",
+      "target": "CORE 21",
+      "raw": "21",
+      "enhanced": "21",
+      "clean": "SURE 21",
+      "raw_cer": 0.7142857142857143,
+      "enhanced_cer": 0.7142857142857143
+    },
+    {
+      "key": "2d145713c11740fc|42|0",
+      "image_id": "2d145713c11740fc",
+      "target": "Note Weather Newsstand Center Game Settings Store App iTunes",
+      "raw": "Your Turn",
+      "enhanced": "Share Your Photos",
+      "clean": "Weather\nGame Center\nNewsstand\nApp Store\nSettings\niTunes",
+      "raw_cer": 0.9166666666666666,
+      "enhanced_cer": 0.85
+    },
+    {
+      "key": "13e24130158243bb|10|0",
+      "image_id": "13e24130158243bb",
+      "target": "sv",
+      "raw": "The text in the image is not clear and appears to be blurred or distorted, making it difficult to read accurately. However, based on the visible characters, it seems to be a sequence of letters and numbers that might represent a word or phrase. The exact content cannot be determined with certainty due to the poor quality of the image.",
+      "enhanced": "10",
+      "clean": "SIS",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "d2289de94783bf68|174|0",
+      "image_id": "d2289de94783bf68",
+      "target": "Auto- die",
+      "raw": "The 2019–2020 season was the 13th season of the National Basketball League (NBL) in Australia, and the 45th season of the league overall. The season began on 18 October 2019 and finished on 16 May 2020. The season was",
+      "enhanced": "SCHWABEN",
+      "clean": "keinen Unfall,\ngefahren, in einem\nleicht schrot-\ntzwanzig Auto-\nundzwanzig\nndern\nss die",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "94fc067412eb7fe4|0|0",
+      "image_id": "94fc067412eb7fe4",
+      "target": "2006",
+      "raw": "2019",
+      "enhanced": "2013",
+      "clean": "2006",
+      "raw_cer": 0.5,
+      "enhanced_cer": 0.5
+    },
+    {
+      "key": "9ef00d499b0ed0b1|2|0",
+      "image_id": "9ef00d499b0ed0b1",
+      "target": "eac HTIM",
+      "raw": "each",
+      "enhanced": "each",
+      "clean": "eacu\nHYTIN",
+      "raw_cer": 0.625,
+      "enhanced_cer": 0.625
+    },
+    {
+      "key": "6453fd79ed1354ce|0|0",
+      "image_id": "6453fd79ed1354ce",
+      "target": "TITANFALL",
+      "raw": "TITANFALL",
+      "enhanced": "TITANFALL",
+      "clean": "TITANFALL",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "2ff73abfc97e25df|5|0",
+      "image_id": "2ff73abfc97e25df",
+      "target": "ALE",
+      "raw": "BAS",
+      "enhanced": "BAS",
+      "clean": "ALE",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "4894c0b9a2f9eae3|45|0",
+      "image_id": "4894c0b9a2f9eae3",
+      "target": "Audio &",
+      "raw": "Adobe",
+      "enhanced": "Aqua",
+      "clean": "Audio & V Hardware",
+      "raw_cer": 0.5714285714285714,
+      "enhanced_cer": 0.8571428571428571
+    },
+    {
+      "key": "33decd0b95fc3646|26|0",
+      "image_id": "33decd0b95fc3646",
+      "target": "Brian W. Aldiss Langdon Jones Charles Platt",
+      "raw": "J. G. Ballard\nBrian W. Aldiss\nLanendon Jones\nCharles Platt",
+      "enhanced": "Brian W. Aldiss Landonon Jones Charles Pla",
+      "clean": "C. J. Dibner\nBrian W. Aldiss\nLangdon Jones\nCharles Platt",
+      "raw_cer": 0.37209302325581395,
+      "enhanced_cer": 0.11627906976744186
+    },
+    {
+      "key": "cd01d5766225ba2b|8|0",
+      "image_id": "cd01d5766225ba2b",
+      "target": "METAL DUMPING- HERE",
+      "raw": "YOUR NEIGHBORS\nMETAL\nPING HERE\nNYKYOU",
+      "enhanced": "METAL HERE",
+      "clean": "METAL\nHERE\nING",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.47368421052631576
+    },
+    {
+      "key": "3524c126b76c64ce|9|0",
+      "image_id": "3524c126b76c64ce",
+      "target": "II I II",
+      "raw": "12 3 6 9",
+      "enhanced": "12 3 6 9",
+      "clean": "12",
+      "raw_cer": 0.8571428571428571,
+      "enhanced_cer": 0.8571428571428571
+    },
+    {
+      "key": "c67eab03428d7ec7|2|0",
+      "image_id": "c67eab03428d7ec7",
+      "target": "2013",
+      "raw": "2013",
+      "enhanced": "2013",
+      "clean": "2013",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "a33f8844790a1af0|18|0",
+      "image_id": "a33f8844790a1af0",
+      "target": "30517",
+      "raw": "",
+      "enhanced": "10",
+      "clean": "20571",
+      "raw_cer": 1.0,
+      "enhanced_cer": 0.8
+    },
+    {
+      "key": "0c1b0e699f06697d|2|0",
+      "image_id": "0c1b0e699f06697d",
+      "target": "FLAGG YOU",
+      "raw": "YOU\nARMY",
+      "enhanced": "YOU ARMY",
+      "clean": "MONTGOMERY PLACE\nGET YOU\nARMY",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "b0515e708cf42046|3|0",
+      "image_id": "b0515e708cf42046",
+      "target": "M Gran Coronas.",
+      "raw": "Gran Coronas.",
+      "enhanced": "Gran Coronas",
+      "clean": "Gran Coronas.",
+      "raw_cer": 0.13333333333333333,
+      "enhanced_cer": 0.2
+    },
+    {
+      "key": "311fc727efa87aa1|0|0",
+      "image_id": "311fc727efa87aa1",
+      "target": "THE",
+      "raw": "'TAE",
+      "enhanced": "THE",
+      "clean": "'THE",
+      "raw_cer": 0.6666666666666666,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "12bb5d3c6a36af9b|1|0",
+      "image_id": "12bb5d3c6a36af9b",
+      "target": "BIG",
+      "raw": "BIG",
+      "enhanced": "BIG",
+      "clean": "BIG",
+      "raw_cer": 0.0,
+      "enhanced_cer": 0.0
+    },
+    {
+      "key": "8d69bf28a03c73b8|0|0",
+      "image_id": "8d69bf28a03c73b8",
+      "target": "ST.",
+      "raw": "St. John",
+      "enhanced": "5",
+      "clean": "ST.M",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "7341f2df225ff4ee|13|0",
+      "image_id": "7341f2df225ff4ee",
+      "target": "RECOMMENDED PRODUCT",
+      "raw": "LBC",
+      "enhanced": "LAP",
+      "clean": "RECOMMENDED PRODUCTS",
+      "raw_cer": 0.9473684210526315,
+      "enhanced_cer": 0.9473684210526315
+    },
+    {
+      "key": "adf07fa720dfe849|1|0",
+      "image_id": "adf07fa720dfe849",
+      "target": "COSMETICS WESTERN",
+      "raw": "PRESCRIP\nCOSMETICS\nWESTER",
+      "enhanced": "COSMETICS",
+      "clean": "PRESCRIP COSMETICS",
+      "raw_cer": 0.5882352941176471,
+      "enhanced_cer": 0.47058823529411764
+    },
+    {
+      "key": "76924d1c63d3a9d6|20|0",
+      "image_id": "76924d1c63d3a9d6",
+      "target": "Whisky Oak",
+      "raw": "100%",
+      "enhanced": "100%",
+      "clean": "Whisky Oak\nFilling the spirit and",
+      "raw_cer": 1.0,
+      "enhanced_cer": 1.0
+    },
+    {
+      "key": "09c0fa0cdd1d6a3f|5|0",
+      "image_id": "09c0fa0cdd1d6a3f",
+      "target": "RAHMAN@IDRIS",
+      "raw": "OUL RAHMAN@IDRIS",
+      "enhanced": "RAHMAN@IDRIS",
+      "clean": "DUL RAHMAN@IDRIS",
+      "raw_cer": 0.3333333333333333,
+      "enhanced_cer": 0.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "attention": "sdpa",
+  "dtype": "bfloat16",
+  "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_new_tokens": 16,
+  "max_pixels": 786432,
+  "min_pixels": 3136,
+  "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+  "repetition_penalty": 1.05,
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+  "transformers": "4.57.6"
+}

@@ -1,0 +1,419 @@
+[
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/run_all.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/run_all.py",
+    "destination": "demo/dependencies/workflow_A_reference/run_all.py",
+    "sha256": "719641c9cbb49bbde62e79ac53b47d274040a1bf22396cd8f267996b0f98e9a2",
+    "bytes": 11612
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/pyproject.toml",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/pyproject.toml",
+    "destination": "demo/dependencies/workflow_A_reference/pyproject.toml",
+    "sha256": "769377b5386cb9314bebc4cabc964adcadaf018a64ad54ce719340460e627132",
+    "bytes": 400
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/run_s1_crop_study.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/run_s1_crop_study.py",
+    "destination": "demo/dependencies/workflow_A_reference/run_s1_crop_study.py",
+    "sha256": "872f825c8897f908bca07964b9b81972d0e821d0d0364ca3393fb25290c27438",
+    "bytes": 5379
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/requirements.txt",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/requirements.txt",
+    "destination": "demo/dependencies/workflow_A_reference/requirements.txt",
+    "sha256": "85058ea3025656cbea83d15ebeea29671e30290176a419ad872e9c95fad752d4",
+    "bytes": 142
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/s1.yaml",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/s1.yaml",
+    "destination": "demo/dependencies/workflow_A_reference/configs/s1.yaml",
+    "sha256": "74a7ad7156408c5249fcd24228448016e9852d06dbc1d18df50edc28e165aad7",
+    "bytes": 302
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/model_qwen.yaml",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/model_qwen.yaml",
+    "destination": "demo/dependencies/workflow_A_reference/configs/model_qwen.yaml",
+    "sha256": "6486d5ff81eca8e89e28199f52147f4cbdb7d16a8c36d9603ed1adf69f03a2e4",
+    "bytes": 422
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/s0_oracle.yaml",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/s0_oracle.yaml",
+    "destination": "demo/dependencies/workflow_A_reference/configs/s0_oracle.yaml",
+    "sha256": "81365c9b834224801d06973dd1c5f0cb0adb87560f0f73d91f7d76d4a5e38440",
+    "bytes": 150
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/slurm_hpc.json",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/slurm_hpc.json",
+    "destination": "demo/dependencies/workflow_A_reference/configs/slurm_hpc.json",
+    "sha256": "6948440f899c94fadcd81fe35bf847cf2fc3ad1958b16e224f17cb78f7165cd5",
+    "bytes": 478
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/paths_hpc.yaml",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/paths_hpc.yaml",
+    "destination": "demo/dependencies/workflow_A_reference/configs/paths_hpc.yaml",
+    "sha256": "593fdc07660f1907a38efd80a80be30084e39d021edd3786f5bb1d5be988ab44",
+    "bytes": 237
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/s1b_full_only.json",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/s1b_full_only.json",
+    "destination": "demo/dependencies/workflow_A_reference/configs/s1b_full_only.json",
+    "sha256": "06ad1a5578aaedb54211186babc5c74a4a3e879620c6a1a91e69f5dedfd2a85c",
+    "bytes": 484
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/d0_baseline.yaml",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/configs/d0_baseline.yaml",
+    "destination": "demo/dependencies/workflow_A_reference/configs/d0_baseline.yaml",
+    "sha256": "1210006e619ee1d59ff300b451c748f9fa316b958ad97f4017a1fbddd83db14a",
+    "bytes": 19
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/query_crop.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/query_crop.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/query_crop.py",
+    "sha256": "939f946f4188b4c8e0a6960dfb4ed1b7076370a7c1ec0f4d368bee2c401843a1",
+    "bytes": 40330
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/selector_assets.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/selector_assets.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/selector_assets.py",
+    "sha256": "839e9b19bc961f492d79be6567fead9b7bedc1d6c7e30dcb1e10e5718d104cbc",
+    "bytes": 3647
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/compute_cost.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/compute_cost.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/compute_cost.py",
+    "sha256": "f1b1f6095550d8fd1f34e340e2d43420275d356b8beba0faeca0c05b1ef963e3",
+    "bytes": 633
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_matrix.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_matrix.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/crop_matrix.py",
+    "sha256": "079a22f9bb682ff0bee065fac0ed37b21c224c2a56b4f7f5beee2dd35c61f6fa",
+    "bytes": 14650
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_restore_followup.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_restore_followup.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/crop_restore_followup.py",
+    "sha256": "d448d5672aeadc1c1ecd903692545ddebaf141bda52b3be74b6eb0feb236b888",
+    "bytes": 16247
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/fusion_confirm.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/fusion_confirm.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/fusion_confirm.py",
+    "sha256": "24d25a70dfc3fd1bb73a446ff57ff015e1d1bc7d670fad8b891757695c9e1800",
+    "bytes": 8733
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_replay.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_replay.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/crop_replay.py",
+    "sha256": "3c7b4b2a1093f2877a730ff36867e4e9480ae7b836ff6102d1deaf98101a3ba5",
+    "bytes": 3747
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/submit.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/submit.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/submit.py",
+    "sha256": "08f6c7b1db29ab4563458a365f08f61a822f22c37073d4d624b527687663a50a",
+    "bytes": 4252
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/sdrpn_backend.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/sdrpn_backend.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/sdrpn_backend.py",
+    "sha256": "8b404f78a6387ea436a1322005d1aaf4706e3a057d65a3a1cec7baf9bd413e8e",
+    "bytes": 3438
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/sdrpn_runtime.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/sdrpn_runtime.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/sdrpn_runtime.py",
+    "sha256": "b578119efa87ce24e53966ed368cfb680b4c262539dafe392ebec3ad031f0caf",
+    "bytes": 433
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/setup_hpc.sh",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/setup_hpc.sh",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/setup_hpc.sh",
+    "sha256": "75bcbe82a888267042f9849a051e62decb05ed188e787653b84ee0a8fac39cdc",
+    "bytes": 1743
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_followup.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_followup.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/crop_followup.py",
+    "sha256": "7b8958c889d3bd1c39ef1203007d8b5b62d36d9a577fe101d03e205a07646521",
+    "bytes": 14908
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/check_environment.sh",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/check_environment.sh",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/check_environment.sh",
+    "sha256": "a4656f9a2a6491d1e11b36110bafc6a186abfb9eb97b4e2d0a569644b22300cd",
+    "bytes": 1788
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_fusion.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_fusion.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/crop_fusion.py",
+    "sha256": "0371e04f32645ccf6d9e6d6270891f5ee664a9a9e4a90c397c3509c61a327c5c",
+    "bytes": 13678
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_benchmark.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/crop_benchmark.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/crop_benchmark.py",
+    "sha256": "b5465fc89d58d127908b697adb29e71cfebc4226d3b771536057c57df6f87de1",
+    "bytes": 11282
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/dbnet_crop.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/dbnet_crop.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/dbnet_crop.py",
+    "sha256": "208b39ecc79f3ddfe6eb09f4d9be12999087e13a3d00dbee839969853b90c658",
+    "bytes": 3060
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/followup_common.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/followup_common.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/followup_common.py",
+    "sha256": "ed61d2ad538987e765c7bf4f2516fe1c54ce30565fc60dae65e6f886d0b8b983",
+    "bytes": 2651
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/vicrop_select.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/scripts/vicrop_select.py",
+    "destination": "demo/dependencies/workflow_A_reference/scripts/vicrop_select.py",
+    "sha256": "ab92f2c26aca8dde74e556d6ae04f9ebf567456cef1e68b79aba6613ec0417b3",
+    "bytes": 5746
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/grounding.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/grounding.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/grounding.py",
+    "sha256": "4b52bb66e85f313aa5a151706f2f156646653b4b308bbc12f8ed670ab0e58f53",
+    "bytes": 4893
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/cli.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/cli.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/cli.py",
+    "sha256": "f4b387efbb5c1c85dee472ba4596916d8a7753168a38e69bda1ebb4159167635",
+    "bytes": 8871
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/a0_audit.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/a0_audit.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/a0_audit.py",
+    "sha256": "fa0726fe0234781b5d436fe6da326134edbfb82046e00b7d0917b99dae04ab30",
+    "bytes": 14029
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/experiment.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/experiment.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/experiment.py",
+    "sha256": "4743fbfdd85279b772029cdab1e7a99a0e20f33566143380402fd4f8602b9cfc",
+    "bytes": 13735
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/data.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/data.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/data.py",
+    "sha256": "7948f7c5ea344f893b3f762fd033966f6b6d306bb8a77857159f1adba511e4d8",
+    "bytes": 6618
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/common.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/common.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/common.py",
+    "sha256": "2ee9d30bb99b79be58238bfb84691e527d0e4318c8e26ddd9d6167b8ea8bfff9",
+    "bytes": 2008
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_run.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_run.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/s1_run.py",
+    "sha256": "5004ba02a13051507d5837ceb37420c40c4f1c066878f805524b9147a32987c3",
+    "bytes": 21185
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/grid_alignment.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/grid_alignment.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/grid_alignment.py",
+    "sha256": "ccd48529bd43523b2192e64d43cd7efd99b35d9cc7a723cad4c35c454a78c95c",
+    "bytes": 4091
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/qwen_wrapper.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/qwen_wrapper.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/qwen_wrapper.py",
+    "sha256": "06324f4e995945707cd21f3a7b338d50d8f81c690ac639d22019cd52319012b3",
+    "bytes": 5237
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/oracle.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/oracle.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/oracle.py",
+    "sha256": "a4113ef2962c738a72251893752251b953af613deeb41407362e387bd938e13e",
+    "bytes": 9246
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/case_review.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/case_review.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/case_review.py",
+    "sha256": "3239f7753bb788843679c035e1dfea128b321af32c1508c4dfb662f67b876f89",
+    "bytes": 5074
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/feature_injection.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/feature_injection.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/feature_injection.py",
+    "sha256": "507accf0a208c50f7261bb4cb5f0cd99dcea121239cca246d38a7fef2702b9f1",
+    "bytes": 2009
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/evaluation.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/evaluation.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/evaluation.py",
+    "sha256": "d8bd20fb2ce0e99c2969c04576ee08f95ec89ae294df3cf69734b597dd25465f",
+    "bytes": 9393
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_model.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_model.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/s1_model.py",
+    "sha256": "8a5836ec88b19fd92d7bc00a91e85ac6bec05de3e42da2fa68c8383a03d265c5",
+    "bytes": 5172
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_data.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_data.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/s1_data.py",
+    "sha256": "7fd822c85b026c08941107452662a901d646af053b301ed95a70b087c8d92fb8",
+    "bytes": 5694
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/__init__.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/__init__.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/__init__.py",
+    "sha256": "bb7548386e96d5343c17b5cf2dce7eedb5bca635cd3a8f33474791f70aab4b59",
+    "bytes": 38
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_report.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_report.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/s1_report.py",
+    "sha256": "7a47360b184399598d4d1412c69ab72868a6307a2c572bb32754e750bcebf41e",
+    "bytes": 10160
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_evaluate.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_evaluate.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/s1_evaluate.py",
+    "sha256": "8967680d441de4bf9ff6463ee8ec68102c826069541a1377084525bff1a6c681",
+    "bytes": 3582
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_manifests.py",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/qlrg/s1_manifests.py",
+    "destination": "demo/dependencies/workflow_A_reference/qlrg/s1_manifests.py",
+    "sha256": "51f03f6cd990c503268f430361ff5a4942646faed43b8ca5a16bc12bcc69f598",
+    "bytes": 4829
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/s0_oracle.sbatch",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/s0_oracle.sbatch",
+    "destination": "demo/dependencies/workflow_A_reference/slurm/s0_oracle.sbatch",
+    "sha256": "61a4273b9ec4ea63341ffe92d1b64db02215976447b13dbd4d980927baf522b6",
+    "bytes": 106
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/d0_smoke.sbatch",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/d0_smoke.sbatch",
+    "destination": "demo/dependencies/workflow_A_reference/slurm/d0_smoke.sbatch",
+    "sha256": "d40004da96c0f17d90be7fa111e017c381ecf616c8e9a569133c98385ba26398",
+    "bytes": 106
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/d0_full.sbatch",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/d0_full.sbatch",
+    "destination": "demo/dependencies/workflow_A_reference/slurm/d0_full.sbatch",
+    "sha256": "d40004da96c0f17d90be7fa111e017c381ecf616c8e9a569133c98385ba26398",
+    "bytes": 106
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/job.sh",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/tuan_blur_transfer/reference/source/slurm/job.sh",
+    "destination": "demo/dependencies/workflow_A_reference/slurm/job.sh",
+    "sha256": "f138d5923503dfeeb5b30a25b6f2ba2b79f16157cbcb60ea4f15c86fc639bb6b",
+    "bytes": 333
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook14_h200/input/evaluation_manifest.json",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook07_h200/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/evaluation_manifest.json",
+    "destination": "demo/fixtures/evaluation_manifest.json",
+    "sha256": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+    "bytes": 706968
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/data/train_manifest.json",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/data/train_manifest.json",
+    "destination": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/manifests/train_manifest.json",
+    "sha256": "e4e032f6639424a6cdb6b8ccd2782caa4975af987a0edece18545f7e7ad45691",
+    "bytes": 26551718
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/data/dev_manifest.json",
+    "missing": true
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/data/matched_eval_manifest.jsonl",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/data/matched_eval_manifest.jsonl",
+    "destination": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/manifests/matched_eval_manifest.jsonl",
+    "sha256": "962b80e3d15109ad44ed862f5ab48ab1064fb564762c6b24b5c3fd221ae8be23",
+    "bytes": 556721
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A1clean/training.json",
+    "resolved": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A1clean/training.json",
+    "destination": "LR4/experiments/s1_11305/A1clean_training.json",
+    "sha256": "9f42e8a445fbf7a3ad2470b12dce277b8de0a6ec8e54ec8a4a23741144b53b6c",
+    "bytes": 1755258
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2clean/training.json",
+    "resolved": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2clean/training.json",
+    "destination": "LR4/experiments/s1_11305/A2clean_training.json",
+    "sha256": "e470038059fbf64c0adfe7b304e364c29b23b4112a6f0f42d23525e8e4b815dc",
+    "bytes": 1752693
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/textvqa_demo_h200/demo3d-321858.out",
+    "resolved": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/textvqa_demo_h200/demo3d-321858.out",
+    "destination": "demo/results/historical_smoke.log",
+    "sha256": "7fb3861b58959a03b808ffd32bfffaf6350ad71b5ca657d332d59432075ebf72",
+    "bytes": 83
+  },
+  {
+    "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/final-demo-check-WI4KmnsB/COMPLETE.json",
+    "resolved": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/final-demo-check-WI4KmnsB/COMPLETE.json",
+    "destination": "LR4/results/demo_63914/COMPLETE.json",
+    "sha256": "20f2e80e154df4ae151e95e923ff4fc72adc7073ad159a2e6c976729fbaa7340",
+    "bytes": 50
+  }
+]

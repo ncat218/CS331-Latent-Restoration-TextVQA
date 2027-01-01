@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-30",
+  "repo_head": "09c6b98781f21ebf0254aea5c78ad2bd604a758e",
+  "files": [
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\final-52963-eda\\accuracy.csv",
+      "copy": "52963_accuracy.csv",
+      "sha256": "e44d82551eafd0067fe159df528c0d9f717b3c0414b290fc1d662f9cbcb985b2"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\final-52963-eda\\paired.csv",
+      "copy": "52963_paired.csv",
+      "sha256": "dfb707862b681538088d694dd2e774ccbaa8ee9c4f3624c66c0f4e3a66455888"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\final-52963-eda\\degradation_interaction.csv",
+      "copy": "52963_interaction.csv",
+      "sha256": "d7668a0e7276d59c2c8db88d7820e2df8b51ed2db5f72b89b45f5b87246001e6"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\final-52963-eda\\cost_summary.csv",
+      "copy": "52963_cost.csv",
+      "sha256": "1ddb1cafd32c29fae0ed095b37749d9235d1939bee86c8124de8ec29b9d4d570"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\final-52963-eda\\run.json",
+      "copy": "52963_run.json",
+      "sha256": "035864c19129908731b17fbcd2e5583fbcbc299583fb4aaadc91ceb1796062a3"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\confirm-166502\\run\\vr\\summary.json",
+      "copy": "166502_vr_summary.json",
+      "sha256": "c29099d12ba711987272e50e947cb86ef5d7ebdbcc73d2f1e1e35121466ece2b"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\confirm-166502\\run\\srmatrix\\summary.json",
+      "copy": "166502_sr_summary.json",
+      "sha256": "76b9eefc31c8874251f2b0d591adc8afc0c10f50b6fa3c9790bd28d6cfa832e2"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\semantic-180855\\accuracy.csv",
+      "copy": "180855_accuracy.csv",
+      "sha256": "dae89cf5ca0df6621d7aa53bb3384ea38d1e30df76b004d707f5933ef2a5926b"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\local\\semantic-180855\\paired.csv",
+      "copy": "180855_paired.csv",
+      "sha256": "ca0ccb3a0bd184d70b13c04b9271098f6c049496807162da509950628c057ee8"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\scripts\\latent_methods.py",
+      "copy": "18970_latent_methods_current.py",
+      "sha256": "383cbd32e1548df4f4f6e91a41ff961917fe07ab1b2dfc0cfdd8d253bbd59557"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\scripts\\latent_study.py",
+      "copy": "18970_latent_study_current.py",
+      "sha256": "9c92c7bca0b9af8567932ed9490ae0dea0984067062fc6938dbbbf8fef97c66a"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\qlrg\\grid_alignment.py",
+      "copy": "grid_alignment_current.py",
+      "sha256": "ccd48529bd43523b2192e64d43cd7efd99b35d9cc7a723cad4c35c454a78c95c"
+    },
+    {
+      "source": "C:\\Users\\ADMIN\\Documents\\Codex\\qlrg-cost-benchmark\\configs\\ocr_supervision.json",
+      "copy": "218046_config.json",
+      "sha256": "5965d3e388eb25c222f973e45a01c70ab32b7c4378b75d532b0ae38e7435eeb5"
+    }
+  ]
+}

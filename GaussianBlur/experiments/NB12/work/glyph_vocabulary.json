@@ -1,0 +1,14 @@
+{
+  "font": {
+    "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+    "family": "DejaVu Sans",
+    "classes": 95,
+    "alphabet": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
+  },
+  "character_count": 94,
+  "background_class": 0,
+  "unsupported_policy": "ignore affected word in glyph loss; retain OCR CE",
+  "case_sensitive": true,
+  "source": "training-only fixed character categories"
+}

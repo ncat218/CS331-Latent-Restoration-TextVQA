@@ -1,0 +1,1651 @@
+{
+  "retrieved_utc": "2026-11-30T09:52:15.873642+00:00",
+  "root": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/latent-group-cqwj6yvh",
+  "methods": {
+    "bounded": {
+      "summary": {
+        "comparisons": [
+          {
+            "ci_high_pp": -3.4162311544495796,
+            "ci_low_pp": -5.5799259857886465,
+            "condition": "CLEAN",
+            "delta_pp": -4.503311258278146,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.1145983299743,
+            "target": "latent",
+            "target_pct": 79.61128707169613
+          },
+          {
+            "ci_high_pp": 2.7959971033095123,
+            "ci_low_pp": 1.0835692745334655,
+            "condition": "CLEAN",
+            "delta_pp": 1.9262885113734525,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.1145983299743,
+            "target": "A2",
+            "target_pct": 86.04088684134778
+          },
+          {
+            "ci_high_pp": -0.9985499205435917,
+            "ci_low_pp": -2.380271721839663,
+            "condition": "CLEAN",
+            "delta_pp": -1.6757846242441694,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.04088684134778,
+            "target": "A2_latent",
+            "target_pct": 84.36510221710363
+          },
+          {
+            "ci_high_pp": -5.379953470135603,
+            "ci_low_pp": -7.466222807100427,
+            "condition": "CLEAN",
+            "delta_pp": -6.429599769651598,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.04088684134778,
+            "target": "latent",
+            "target_pct": 79.61128707169613
+          },
+          {
+            "ci_high_pp": -5.2328715389457034,
+            "ci_low_pp": -7.590556693749187,
+            "condition": "LR4",
+            "delta_pp": -6.4094442844802755,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.59170745752951,
+            "target": "latent",
+            "target_pct": 59.182263173049144
+          },
+          {
+            "ci_high_pp": 3.8721804511278197,
+            "ci_low_pp": 1.9898092733066464,
+            "condition": "LR4",
+            "delta_pp": 2.9283040598905843,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.59170745752951,
+            "target": "A2",
+            "target_pct": 68.52001151742016
+          },
+          {
+            "ci_high_pp": -1.3939527261775628,
+            "ci_low_pp": -2.8837986866189365,
+            "condition": "LR4",
+            "delta_pp": -2.1336020731356173,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.52001151742016,
+            "target": "A2_latent",
+            "target_pct": 66.38640944428448
+          },
+          {
+            "ci_high_pp": -8.214218968208332,
+            "ci_low_pp": -10.479484288032245,
+            "condition": "LR4",
+            "delta_pp": -9.33774834437086,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.52001151742016,
+            "target": "latent",
+            "target_pct": 59.182263173049144
+          }
+        ],
+        "method": "bounded",
+        "split": "val_inner",
+        "train_images": 4000
+      },
+      "files": {
+        "summary.json": {
+          "bytes": 2082,
+          "sha256": "8384e580b6fec21d8ffa2330c4bc22c320f13f0f34a909d6b26d259a4eacbcfa"
+        },
+        "run.json": {
+          "bytes": 2298,
+          "sha256": "1ee751984385db1ee81a4ac908b2499222e6dbfeb307c0a5c41a03bdc8f78ebb"
+        },
+        "COMPLETE.json": {
+          "bytes": 708,
+          "sha256": "f5eec4793785cd76d8a3c5d318b496c38a75691adbfb9bd973355333aa2ed892"
+        },
+        "training.json": {
+          "bytes": 175952,
+          "sha256": "519deeb949cf4b3e59d18693e364720ae678b9301bc3be2ab388d5ce3be02099"
+        },
+        "launch.json": {
+          "bytes": 196,
+          "sha256": "50e848097986300fe2ef34f6814bb770647b744aa59334bd9ea909165941a694"
+        },
+        "checkpoint.pt": {
+          "bytes": 12448760,
+          "sha256": "f14771b6605b73aae5bde78089d88e4b01153f39a1f48a9b46fd94a125b064ae"
+        },
+        "predictions.jsonl": {
+          "bytes": 5826502,
+          "sha256": "7ef5502d827bf678f42079cfd22df912797999dd97cf0000764efdfc1eae25c9"
+        },
+        "paired.csv": {
+          "bytes": 1012,
+          "sha256": "cdb0cbd487a0edb3a868bc6a8a7f3835cedf71cfb97e21493e8c2a9f0d6568f7"
+        }
+      },
+      "run.json": {
+        "a2_sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+        "citation_registry_sha256": "2fabb5d8dafcccc68ec269c8e0d21c49bacac55666b17412a0a7cc878450687b",
+        "config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 316,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 1,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "eval_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "method": "bounded",
+        "method_sha256": "39244c04c0aa84bf9d28839def0406f0986c43e08deac5aecfd875721ab89839",
+        "ocr_sha256": null,
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "latent_study",
+        "study_sha256": "ad38737d5ffc15d97ae26b044dc518a3b3204e8bb43c6700565c49247f082a95",
+        "train_hash": "da9416a826937373b5c47b390767718a40836ff095721912653ef979abc10d4f"
+      },
+      "COMPLETE.json": {
+        "artifacts": {
+          "identity.json": "d1ec82652a69beff9ead3b3c9a06fbc03cbddd440ee279600c0ba8fcadeabf00",
+          "launch.json": "50e848097986300fe2ef34f6814bb770647b744aa59334bd9ea909165941a694",
+          "paired.csv": "cdb0cbd487a0edb3a868bc6a8a7f3835cedf71cfb97e21493e8c2a9f0d6568f7",
+          "predictions.jsonl": "7ef5502d827bf678f42079cfd22df912797999dd97cf0000764efdfc1eae25c9",
+          "run.json": "1ee751984385db1ee81a4ac908b2499222e6dbfeb307c0a5c41a03bdc8f78ebb",
+          "summary.json": "8384e580b6fec21d8ffa2330c4bc22c320f13f0f34a909d6b26d259a4eacbcfa",
+          "training.json": "519deeb949cf4b3e59d18693e364720ae678b9301bc3be2ab388d5ce3be02099"
+        },
+        "binding": "38a0e77c0d80496907fd361b16c1c2b4809927f2f19b92f5180aee16abf15fcc",
+        "stage": "latent_study"
+      },
+      "training.json": {
+        "checkpoint_sha256": "f14771b6605b73aae5bde78089d88e4b01153f39a1f48a9b46fd94a125b064ae",
+        "examples": 6306,
+        "steps": 1577
+      },
+      "history_length": 1577,
+      "last_history": [
+        {
+          "examples": 6306,
+          "grad_norm": 0.5118710398674011,
+          "loss": 1.1273043155670166,
+          "peak_allocated_bytes": 8198859776,
+          "seconds": 0.7825724839931354
+        }
+      ],
+      "launch.json": {
+        "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+        "method": "bounded",
+        "seed": 42,
+        "epochs": 1,
+        "train_images": 4000,
+        "eval_images": null
+      }
+    },
+    "frequency": {
+      "summary": {
+        "comparisons": [
+          {
+            "ci_high_pp": -8.108463130495222,
+            "ci_low_pp": -10.60130738996282,
+            "condition": "CLEAN",
+            "delta_pp": -9.355024474517707,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.0138209041177,
+            "target": "latent",
+            "target_pct": 74.65879642959992
+          },
+          {
+            "ci_high_pp": 2.968893030958958,
+            "ci_low_pp": 1.2710161886818843,
+            "condition": "CLEAN",
+            "delta_pp": 2.093291102792974,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.0138209041177,
+            "target": "A2",
+            "target_pct": 86.1071120069107
+          },
+          {
+            "ci_high_pp": -2.6938185548299876,
+            "ci_low_pp": -4.334333352048375,
+            "condition": "CLEAN",
+            "delta_pp": -3.5012957097610133,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.1071120069107,
+            "target": "A2_latent",
+            "target_pct": 82.60581629714962
+          },
+          {
+            "ci_high_pp": -10.21462331710112,
+            "ci_low_pp": -12.713984131694323,
+            "condition": "CLEAN",
+            "delta_pp": -11.448315577310682,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.1071120069107,
+            "target": "latent",
+            "target_pct": 74.65879642959992
+          },
+          {
+            "ci_high_pp": -10.066469676923768,
+            "ci_low_pp": -12.769105017622632,
+            "condition": "LR4",
+            "delta_pp": -11.410883961992512,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.56867261733373,
+            "target": "latent",
+            "target_pct": 54.15778865534112
+          },
+          {
+            "ci_high_pp": 3.909920850696882,
+            "ci_low_pp": 2.0119770401536297,
+            "condition": "LR4",
+            "delta_pp": 2.9686150302332277,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.56867261733373,
+            "target": "A2",
+            "target_pct": 68.53728764756701
+          },
+          {
+            "ci_high_pp": -2.9037731603474715,
+            "ci_low_pp": -4.603966870794603,
+            "condition": "LR4",
+            "delta_pp": -3.7287647566945004,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.53728764756701,
+            "target": "A2_latent",
+            "target_pct": 64.80852289087244
+          },
+          {
+            "ci_high_pp": -13.034888135237422,
+            "ci_low_pp": -15.742983856734384,
+            "condition": "LR4",
+            "delta_pp": -14.379498992225741,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.53728764756701,
+            "target": "latent",
+            "target_pct": 54.15778865534112
+          }
+        ],
+        "method": "frequency",
+        "split": "val_inner",
+        "train_images": 4000
+      },
+      "files": {
+        "summary.json": {
+          "bytes": 2079,
+          "sha256": "f6f86a9725af7089ba01c06c50f5381d101aa45a36d93ebeb7c26d2eed33a3c7"
+        },
+        "run.json": {
+          "bytes": 2300,
+          "sha256": "35a6754d5026f70a00a560af4b7fd445e109d5961dcbc50191f89578933f5497"
+        },
+        "COMPLETE.json": {
+          "bytes": 708,
+          "sha256": "f6fb7ee566de6bba24f77350b2acd2abee41f6d163f5bfce60bb49ecf1373892"
+        },
+        "training.json": {
+          "bytes": 175642,
+          "sha256": "677e2bb7691c0da4ed319eba5df38eb83fa7c23e5fc8bab53eba0dc829409f8c"
+        },
+        "launch.json": {
+          "bytes": 198,
+          "sha256": "45ecc583a2918c86c4d515c5e68acaf6e73d50a7dffc047cb714f0cdda8495ac"
+        },
+        "checkpoint.pt": {
+          "bytes": 12448035,
+          "sha256": "c306fd74404d9c87fa416f0a2d0565b1acda8fdab2aff0776d4fd4a171e48eef"
+        },
+        "predictions.jsonl": {
+          "bytes": 5823161,
+          "sha256": "d31531f3f251f0c7686905f2225253a06d19f2b732159ce145ee0513476f7ae0"
+        },
+        "paired.csv": {
+          "bytes": 1007,
+          "sha256": "8d034bb9ad14927e345d795971d20cc3273fee603649a1d018feeaba39605f0e"
+        }
+      },
+      "run.json": {
+        "a2_sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+        "citation_registry_sha256": "2fabb5d8dafcccc68ec269c8e0d21c49bacac55666b17412a0a7cc878450687b",
+        "config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 316,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 1,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "eval_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "method": "frequency",
+        "method_sha256": "39244c04c0aa84bf9d28839def0406f0986c43e08deac5aecfd875721ab89839",
+        "ocr_sha256": null,
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "latent_study",
+        "study_sha256": "ad38737d5ffc15d97ae26b044dc518a3b3204e8bb43c6700565c49247f082a95",
+        "train_hash": "da9416a826937373b5c47b390767718a40836ff095721912653ef979abc10d4f"
+      },
+      "COMPLETE.json": {
+        "artifacts": {
+          "identity.json": "d1ec82652a69beff9ead3b3c9a06fbc03cbddd440ee279600c0ba8fcadeabf00",
+          "launch.json": "45ecc583a2918c86c4d515c5e68acaf6e73d50a7dffc047cb714f0cdda8495ac",
+          "paired.csv": "8d034bb9ad14927e345d795971d20cc3273fee603649a1d018feeaba39605f0e",
+          "predictions.jsonl": "d31531f3f251f0c7686905f2225253a06d19f2b732159ce145ee0513476f7ae0",
+          "run.json": "35a6754d5026f70a00a560af4b7fd445e109d5961dcbc50191f89578933f5497",
+          "summary.json": "f6f86a9725af7089ba01c06c50f5381d101aa45a36d93ebeb7c26d2eed33a3c7",
+          "training.json": "677e2bb7691c0da4ed319eba5df38eb83fa7c23e5fc8bab53eba0dc829409f8c"
+        },
+        "binding": "2ff121add2df2ae759ac454485982c4df134acca4917052835a45034db978f4d",
+        "stage": "latent_study"
+      },
+      "training.json": {
+        "checkpoint_sha256": "c306fd74404d9c87fa416f0a2d0565b1acda8fdab2aff0776d4fd4a171e48eef",
+        "examples": 6306,
+        "steps": 1577
+      },
+      "history_length": 1577,
+      "last_history": [
+        {
+          "examples": 6306,
+          "grad_norm": 1.3925799131393433,
+          "loss": 1.1925357580184937,
+          "peak_allocated_bytes": 8195738112,
+          "seconds": 0.7751682319794782
+        }
+      ],
+      "launch.json": {
+        "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+        "method": "frequency",
+        "seed": 42,
+        "epochs": 1,
+        "train_images": 4000,
+        "eval_images": null
+      }
+    },
+    "s1b": {
+      "summary": {
+        "comparisons": [
+          {
+            "ci_high_pp": -0.5033272840316085,
+            "ci_low_pp": -2.356487670343933,
+            "condition": "CLEAN",
+            "delta_pp": -1.4281600921393607,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 83.93319896343239,
+            "target": "latent",
+            "target_pct": 82.505038871293
+          },
+          {
+            "ci_high_pp": 3.05980930366946,
+            "ci_low_pp": 1.347757717855616,
+            "condition": "CLEAN",
+            "delta_pp": 2.1739130434782608,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 83.93319896343239,
+            "target": "A2",
+            "target_pct": 86.1071120069107
+          },
+          {
+            "ci_high_pp": -0.9028359964650808,
+            "ci_low_pp": -2.1727858035797523,
+            "condition": "CLEAN",
+            "delta_pp": -1.52317880794702,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.1071120069107,
+            "target": "A2_latent",
+            "target_pct": 84.58393319896363
+          },
+          {
+            "ci_high_pp": -2.6961189884857686,
+            "ci_low_pp": -4.548639565956758,
+            "condition": "CLEAN",
+            "delta_pp": -3.602073135617622,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.1071120069107,
+            "target": "latent",
+            "target_pct": 82.505038871293
+          },
+          {
+            "ci_high_pp": -0.9418092772375782,
+            "ci_low_pp": -2.885522807241085,
+            "condition": "LR4",
+            "delta_pp": -1.903253671177656,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.6061042326519,
+            "target": "latent",
+            "target_pct": 63.70285056147419
+          },
+          {
+            "ci_high_pp": 3.9011253854059604,
+            "ci_low_pp": 1.9906574422535919,
+            "condition": "LR4",
+            "delta_pp": 2.951338900086381,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.6061042326519,
+            "target": "A2",
+            "target_pct": 68.55744313273834
+          },
+          {
+            "ci_high_pp": -0.9603122439429429,
+            "ci_low_pp": -2.3519370397706787,
+            "condition": "LR4",
+            "delta_pp": -1.6556291390728475,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.55744313273834,
+            "target": "A2_latent",
+            "target_pct": 66.90181399366546
+          },
+          {
+            "ci_high_pp": -3.9261455845747575,
+            "ci_low_pp": -5.807005089548583,
+            "condition": "LR4",
+            "delta_pp": -4.854592571264036,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.55744313273834,
+            "target": "latent",
+            "target_pct": 63.70285056147419
+          }
+        ],
+        "method": "s1b",
+        "split": "val_inner",
+        "train_images": 4000
+      },
+      "files": {
+        "summary.json": {
+          "bytes": 2065,
+          "sha256": "4ce5f37393bc4ff6a598fdbe45dfa0fca61869a07fe937943a6097d2fa07eecc"
+        },
+        "run.json": {
+          "bytes": 2294,
+          "sha256": "c6de7ace87759bb8ca55a61e38f28680c2c8e05b74994fa698ba89542d68667f"
+        },
+        "COMPLETE.json": {
+          "bytes": 708,
+          "sha256": "3cc07bdbed2e8662786c8e8c37dce1577942283d7ae12b86be4941488383dcfa"
+        },
+        "training.json": {
+          "bytes": 175836,
+          "sha256": "f89522bd17b939e5b7acc5ba56e71d78286423254bde570b8216e5353736c175"
+        },
+        "launch.json": {
+          "bytes": 192,
+          "sha256": "8cf4a82bb686050a3f7ab6102e1143f36e169d729cd3153686d0a6d2e2528637"
+        },
+        "checkpoint.pt": {
+          "bytes": 12440251,
+          "sha256": "8dbdd298b3202350095274cf9c65027fe835133548c32bc1858f01cb396bf38d"
+        },
+        "predictions.jsonl": {
+          "bytes": 5831988,
+          "sha256": "48ed74602d6e6bfb030927a8571a1d702b4e44dbd7aa0d880819a6382a7e2344"
+        },
+        "paired.csv": {
+          "bytes": 999,
+          "sha256": "07ed3aa8f78a1e4fd81bd3f0c9305dd511d410376580ba43c8e6363d1e49f2de"
+        }
+      },
+      "run.json": {
+        "a2_sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+        "citation_registry_sha256": "2fabb5d8dafcccc68ec269c8e0d21c49bacac55666b17412a0a7cc878450687b",
+        "config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 316,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 1,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "eval_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "method": "s1b",
+        "method_sha256": "39244c04c0aa84bf9d28839def0406f0986c43e08deac5aecfd875721ab89839",
+        "ocr_sha256": null,
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "latent_study",
+        "study_sha256": "ad38737d5ffc15d97ae26b044dc518a3b3204e8bb43c6700565c49247f082a95",
+        "train_hash": "da9416a826937373b5c47b390767718a40836ff095721912653ef979abc10d4f"
+      },
+      "COMPLETE.json": {
+        "artifacts": {
+          "identity.json": "d1ec82652a69beff9ead3b3c9a06fbc03cbddd440ee279600c0ba8fcadeabf00",
+          "launch.json": "8cf4a82bb686050a3f7ab6102e1143f36e169d729cd3153686d0a6d2e2528637",
+          "paired.csv": "07ed3aa8f78a1e4fd81bd3f0c9305dd511d410376580ba43c8e6363d1e49f2de",
+          "predictions.jsonl": "48ed74602d6e6bfb030927a8571a1d702b4e44dbd7aa0d880819a6382a7e2344",
+          "run.json": "c6de7ace87759bb8ca55a61e38f28680c2c8e05b74994fa698ba89542d68667f",
+          "summary.json": "4ce5f37393bc4ff6a598fdbe45dfa0fca61869a07fe937943a6097d2fa07eecc",
+          "training.json": "f89522bd17b939e5b7acc5ba56e71d78286423254bde570b8216e5353736c175"
+        },
+        "binding": "d865e77999c3b33f5547e4651493d7c2181902848404cefd13f3ba3aaa2fbe08",
+        "stage": "latent_study"
+      },
+      "training.json": {
+        "checkpoint_sha256": "8dbdd298b3202350095274cf9c65027fe835133548c32bc1858f01cb396bf38d",
+        "examples": 6306,
+        "steps": 1577
+      },
+      "history_length": 1577,
+      "last_history": [
+        {
+          "examples": 6306,
+          "grad_norm": 0.7955798506736755,
+          "loss": 1.1515297889709473,
+          "peak_allocated_bytes": 8190659584,
+          "seconds": 0.7921064799884334
+        }
+      ],
+      "launch.json": {
+        "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+        "method": "s1b",
+        "seed": 42,
+        "epochs": 1,
+        "train_images": 4000,
+        "eval_images": null
+      }
+    },
+    "scale_aware": {
+      "summary": {
+        "comparisons": [
+          {
+            "ci_high_pp": -4.952270064262741,
+            "ci_low_pp": -7.14409987453594,
+            "condition": "CLEAN",
+            "delta_pp": -6.052404261445435,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.05413187446031,
+            "target": "latent",
+            "target_pct": 78.00172761301485
+          },
+          {
+            "ci_high_pp": 2.9690684334073296,
+            "ci_low_pp": 1.257870648142296,
+            "condition": "CLEAN",
+            "delta_pp": 2.096170457817449,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.05413187446031,
+            "target": "A2",
+            "target_pct": 86.15030233227782
+          },
+          {
+            "ci_high_pp": -1.394678808210123,
+            "ci_low_pp": -2.7856161421901735,
+            "condition": "CLEAN",
+            "delta_pp": -2.084653037719551,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.15030233227782,
+            "target": "A2_latent",
+            "target_pct": 84.06564929455823
+          },
+          {
+            "ci_high_pp": -7.060865397971942,
+            "ci_low_pp": -9.242614544909719,
+            "condition": "CLEAN",
+            "delta_pp": -8.148574719262886,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.15030233227782,
+            "target": "latent",
+            "target_pct": 78.00172761301485
+          },
+          {
+            "ci_high_pp": -7.1711552524074555,
+            "ci_low_pp": -9.680982846414105,
+            "condition": "LR4",
+            "delta_pp": -8.439389576734813,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.64641520299455,
+            "target": "latent",
+            "target_pct": 57.207025626259615
+          },
+          {
+            "ci_high_pp": 3.8008578626847775,
+            "ci_low_pp": 1.8970452635887713,
+            "condition": "LR4",
+            "delta_pp": 2.8390440541318744,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.64641520299455,
+            "target": "A2",
+            "target_pct": 68.48545925712646
+          },
+          {
+            "ci_high_pp": -2.0040464343706708,
+            "ci_low_pp": -3.607375407281864,
+            "condition": "LR4",
+            "delta_pp": -2.801612438813706,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.48545925712646,
+            "target": "A2_latent",
+            "target_pct": 65.68384681831269
+          },
+          {
+            "ci_high_pp": -10.077561988727545,
+            "ci_low_pp": -12.496557342317647,
+            "condition": "LR4",
+            "delta_pp": -11.278433630866687,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.48545925712646,
+            "target": "latent",
+            "target_pct": 57.207025626259615
+          }
+        ],
+        "method": "scale_aware",
+        "split": "val_inner",
+        "train_images": 4000
+      },
+      "files": {
+        "summary.json": {
+          "bytes": 2082,
+          "sha256": "6a52111cf6d2e78b46c597ee0ac41cec4b00d86badc322c893dea515fff8cea1"
+        },
+        "run.json": {
+          "bytes": 2302,
+          "sha256": "478fea9409d23f11490b3c635ce2b1f4616a527cabfc288daa4f986be82afb69"
+        },
+        "COMPLETE.json": {
+          "bytes": 708,
+          "sha256": "b31d5e3920d95237a18c1fe5da12954f2c7f0d448d97f17a8a671040727ce803"
+        },
+        "training.json": {
+          "bytes": 176177,
+          "sha256": "f6a1d668620ce1a12e7f48e0b89b8540996f5c97fea4f5c1cc8cfd7feec65af3"
+        },
+        "launch.json": {
+          "bytes": 200,
+          "sha256": "ab01fe8a1ea807bb13c97d3c0d1d1c8866365c1d481fa7e5f38680a9c1049b8b"
+        },
+        "checkpoint.pt": {
+          "bytes": 12440251,
+          "sha256": "f6e6aadb9bc0d7cabbe9d865a147436c185485f683951d9b773cf85210b44577"
+        },
+        "predictions.jsonl": {
+          "bytes": 5825573,
+          "sha256": "5e59f4e3f47949f2108dd3ae0cdfd3e37aee7fd09c4c65e5d320732216359de8"
+        },
+        "paired.csv": {
+          "bytes": 1008,
+          "sha256": "3c8e437e70e9fdb0eb7608b28d08d9b0a283be61460d64f7ade4a4363d1bb677"
+        }
+      },
+      "run.json": {
+        "a2_sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+        "citation_registry_sha256": "2fabb5d8dafcccc68ec269c8e0d21c49bacac55666b17412a0a7cc878450687b",
+        "config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 316,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 1,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "eval_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "method": "scale_aware",
+        "method_sha256": "39244c04c0aa84bf9d28839def0406f0986c43e08deac5aecfd875721ab89839",
+        "ocr_sha256": null,
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "latent_study",
+        "study_sha256": "ad38737d5ffc15d97ae26b044dc518a3b3204e8bb43c6700565c49247f082a95",
+        "train_hash": "da9416a826937373b5c47b390767718a40836ff095721912653ef979abc10d4f"
+      },
+      "COMPLETE.json": {
+        "artifacts": {
+          "identity.json": "d1ec82652a69beff9ead3b3c9a06fbc03cbddd440ee279600c0ba8fcadeabf00",
+          "launch.json": "ab01fe8a1ea807bb13c97d3c0d1d1c8866365c1d481fa7e5f38680a9c1049b8b",
+          "paired.csv": "3c8e437e70e9fdb0eb7608b28d08d9b0a283be61460d64f7ade4a4363d1bb677",
+          "predictions.jsonl": "5e59f4e3f47949f2108dd3ae0cdfd3e37aee7fd09c4c65e5d320732216359de8",
+          "run.json": "478fea9409d23f11490b3c635ce2b1f4616a527cabfc288daa4f986be82afb69",
+          "summary.json": "6a52111cf6d2e78b46c597ee0ac41cec4b00d86badc322c893dea515fff8cea1",
+          "training.json": "f6a1d668620ce1a12e7f48e0b89b8540996f5c97fea4f5c1cc8cfd7feec65af3"
+        },
+        "binding": "e7c6d914edfaddd3e9c2f36adb1b501327f5558026ac17699a42c2aa779da8af",
+        "stage": "latent_study"
+      },
+      "training.json": {
+        "checkpoint_sha256": "f6e6aadb9bc0d7cabbe9d865a147436c185485f683951d9b773cf85210b44577",
+        "examples": 6306,
+        "steps": 1577
+      },
+      "history_length": 1577,
+      "last_history": [
+        {
+          "examples": 6306,
+          "grad_norm": 0.9418264627456665,
+          "loss": 0.8926776647567749,
+          "peak_allocated_bytes": 8198863872,
+          "seconds": 0.7804450459661894
+        }
+      ],
+      "launch.json": {
+        "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+        "method": "scale_aware",
+        "seed": 42,
+        "epochs": 1,
+        "train_images": 4000,
+        "eval_images": null
+      }
+    },
+    "text_gate": {
+      "summary": {
+        "comparisons": [
+          {
+            "ci_high_pp": -1.4953614438536935,
+            "ci_low_pp": -3.4581893991341026,
+            "condition": "CLEAN",
+            "delta_pp": -2.476245321048085,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 83.99942412899533,
+            "target": "latent",
+            "target_pct": 81.52317880794719
+          },
+          {
+            "ci_high_pp": 2.953908283861907,
+            "ci_low_pp": 1.2234275681571274,
+            "condition": "CLEAN",
+            "delta_pp": 2.0702562625971788,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 83.99942412899533,
+            "target": "A2",
+            "target_pct": 86.06968039159254
+          },
+          {
+            "ci_high_pp": -0.6017181616470213,
+            "ci_low_pp": -1.868297533721231,
+            "condition": "CLEAN",
+            "delta_pp": -1.2208465303771956,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.06968039159254,
+            "target": "A2_latent",
+            "target_pct": 84.84883386121534
+          },
+          {
+            "ci_high_pp": -3.5849598163031002,
+            "ci_low_pp": -5.506053477679036,
+            "condition": "CLEAN",
+            "delta_pp": -4.546501583645263,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.06968039159254,
+            "target": "latent",
+            "target_pct": 81.52317880794719
+          },
+          {
+            "ci_high_pp": -1.7031637603532774,
+            "ci_low_pp": -3.7953758357297223,
+            "condition": "LR4",
+            "delta_pp": -2.755542758422113,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.51396487186871,
+            "target": "latent",
+            "target_pct": 62.758422113446564
+          },
+          {
+            "ci_high_pp": 3.795921864889915,
+            "ci_low_pp": 1.8872746042399806,
+            "condition": "LR4",
+            "delta_pp": 2.8448027641808236,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.51396487186871,
+            "target": "A2",
+            "target_pct": 68.35876763604958
+          },
+          {
+            "ci_high_pp": -0.7987165188336309,
+            "ci_low_pp": -2.2414499594578934,
+            "condition": "LR4",
+            "delta_pp": -1.5231788079470199,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.35876763604958,
+            "target": "A2_latent",
+            "target_pct": 66.8355888281025
+          },
+          {
+            "ci_high_pp": -4.567531698493275,
+            "ci_low_pp": -6.62836165622886,
+            "condition": "LR4",
+            "delta_pp": -5.600345522602937,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.35876763604958,
+            "target": "latent",
+            "target_pct": 62.758422113446564
+          }
+        ],
+        "method": "text_gate",
+        "split": "val_inner",
+        "train_images": 4000
+      },
+      "files": {
+        "summary.json": {
+          "bytes": 2083,
+          "sha256": "501eaac303acfd632d4133965df8fff654289257ae69721a81fd74a7eef51c46"
+        },
+        "run.json": {
+          "bytes": 2362,
+          "sha256": "13f4d8fa11c889b79fff44ee5ee7f70c9633b0caaebcfb1dcb59a9b888b46362"
+        },
+        "COMPLETE.json": {
+          "bytes": 708,
+          "sha256": "0116a5de1c3a0b6867899f81846a24875f1f7150b26be879234c0885f45a6558"
+        },
+        "training.json": {
+          "bytes": 175592,
+          "sha256": "b5e9e365b6bf2aaee54dafc3fa101506fc8c19e31788331214013784426c034c"
+        },
+        "launch.json": {
+          "bytes": 198,
+          "sha256": "32c271670def1db994edf5b4cb426e9b19e8e53e1dff4c4178959e05dfe2cf2f"
+        },
+        "checkpoint.pt": {
+          "bytes": 12518731,
+          "sha256": "e3c55eb4c4fecc442a7a00deac7fbc7cf5d96fc2bb65ac8ca8bccbb91dc25c3b"
+        },
+        "predictions.jsonl": {
+          "bytes": 5828557,
+          "sha256": "4e483d0cf100cf4cce8942e28ee2c6eb38aee78276412ac8c226344c5e6d2221"
+        },
+        "paired.csv": {
+          "bytes": 1011,
+          "sha256": "6bf7d953260277099704123ba22b61f76a3005446a596241534912a96365fadf"
+        }
+      },
+      "run.json": {
+        "a2_sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+        "citation_registry_sha256": "2fabb5d8dafcccc68ec269c8e0d21c49bacac55666b17412a0a7cc878450687b",
+        "config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 316,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 1,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "eval_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "method": "text_gate",
+        "method_sha256": "39244c04c0aa84bf9d28839def0406f0986c43e08deac5aecfd875721ab89839",
+        "ocr_sha256": "5bac8303c5999a3ddf630efde8ac9743b4461be6022b193a1075df90fbd2ce0c",
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "latent_study",
+        "study_sha256": "ad38737d5ffc15d97ae26b044dc518a3b3204e8bb43c6700565c49247f082a95",
+        "train_hash": "da9416a826937373b5c47b390767718a40836ff095721912653ef979abc10d4f"
+      },
+      "COMPLETE.json": {
+        "artifacts": {
+          "identity.json": "d1ec82652a69beff9ead3b3c9a06fbc03cbddd440ee279600c0ba8fcadeabf00",
+          "launch.json": "32c271670def1db994edf5b4cb426e9b19e8e53e1dff4c4178959e05dfe2cf2f",
+          "paired.csv": "6bf7d953260277099704123ba22b61f76a3005446a596241534912a96365fadf",
+          "predictions.jsonl": "4e483d0cf100cf4cce8942e28ee2c6eb38aee78276412ac8c226344c5e6d2221",
+          "run.json": "13f4d8fa11c889b79fff44ee5ee7f70c9633b0caaebcfb1dcb59a9b888b46362",
+          "summary.json": "501eaac303acfd632d4133965df8fff654289257ae69721a81fd74a7eef51c46",
+          "training.json": "b5e9e365b6bf2aaee54dafc3fa101506fc8c19e31788331214013784426c034c"
+        },
+        "binding": "0820a930fa7fe1f85fb67aa5747a7d67e55235bd3f35aac8f20c64f6f0afc062",
+        "stage": "latent_study"
+      },
+      "training.json": {
+        "checkpoint_sha256": "e3c55eb4c4fecc442a7a00deac7fbc7cf5d96fc2bb65ac8ca8bccbb91dc25c3b",
+        "examples": 6306,
+        "steps": 1577
+      },
+      "history_length": 1577,
+      "last_history": [
+        {
+          "examples": 6306,
+          "grad_norm": 0.7897924184799194,
+          "loss": 1.1493533849716187,
+          "peak_allocated_bytes": 8207145472,
+          "seconds": 0.774202152970247
+        }
+      ],
+      "launch.json": {
+        "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+        "method": "text_gate",
+        "seed": 42,
+        "epochs": 1,
+        "train_images": 4000,
+        "eval_images": null
+      }
+    },
+    "text_relational": {
+      "summary": {
+        "comparisons": [
+          {
+            "ci_high_pp": -5.555555555555555,
+            "ci_low_pp": -7.865140394621585,
+            "condition": "CLEAN",
+            "delta_pp": -6.714655917074575,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.09732219982745,
+            "target": "latent",
+            "target_pct": 77.38266628275285
+          },
+          {
+            "ci_high_pp": 2.8488984886621145,
+            "ci_low_pp": 1.1245092146464892,
+            "condition": "CLEAN",
+            "delta_pp": 1.9723581917650446,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.09732219982745,
+            "target": "A2",
+            "target_pct": 86.06968039159254
+          },
+          {
+            "ci_high_pp": -0.8832787151553871,
+            "ci_low_pp": -2.206400457942678,
+            "condition": "CLEAN",
+            "delta_pp": -1.5462136481428161,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.06968039159254,
+            "target": "A2_latent",
+            "target_pct": 84.5234667434497
+          },
+          {
+            "ci_high_pp": -7.562351907689033,
+            "ci_low_pp": -9.804226743261864,
+            "condition": "CLEAN",
+            "delta_pp": -8.687014108839621,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.06968039159254,
+            "target": "latent",
+            "target_pct": 77.38266628275285
+          },
+          {
+            "ci_high_pp": -7.093481246947681,
+            "ci_low_pp": -9.619688708444436,
+            "condition": "LR4",
+            "delta_pp": -8.35588828102505,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.63489778289666,
+            "target": "latent",
+            "target_pct": 57.279009501871485
+          },
+          {
+            "ci_high_pp": 3.7329502227576374,
+            "ci_low_pp": 1.845869612860573,
+            "condition": "LR4",
+            "delta_pp": 2.8016124388137063,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.63489778289666,
+            "target": "A2",
+            "target_pct": 68.43651022171042
+          },
+          {
+            "ci_high_pp": -1.5083970445615578,
+            "ci_low_pp": -3.076506879532357,
+            "condition": "LR4",
+            "delta_pp": -2.286207889432767,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.43651022171042,
+            "target": "A2_latent",
+            "target_pct": 66.15030233227758
+          },
+          {
+            "ci_high_pp": -9.96545532892847,
+            "ci_low_pp": -12.360515946957824,
+            "condition": "LR4",
+            "delta_pp": -11.157500719838756,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.43651022171042,
+            "target": "latent",
+            "target_pct": 57.279009501871485
+          }
+        ],
+        "method": "text_relational",
+        "split": "val_inner",
+        "train_images": 4000
+      },
+      "files": {
+        "summary.json": {
+          "bytes": 2084,
+          "sha256": "5c776df078d92393a529191601a3e3878bc9cb2f6eeb5966a6460f1c16384fa2"
+        },
+        "run.json": {
+          "bytes": 2368,
+          "sha256": "5413e125040e6f00bd2d31ae393985f78ed749f03fc837223f04ebd605c69ae6"
+        },
+        "COMPLETE.json": {
+          "bytes": 708,
+          "sha256": "3512e5c2ed75baf2f56e0ed1d2d0044288d858ddc06fbc96a5b7b961536b0fc5"
+        },
+        "training.json": {
+          "bytes": 175938,
+          "sha256": "f7f27bf14db576589d95901b2beefce861d02cdb2d399388b17a427afefaf3dc"
+        },
+        "launch.json": {
+          "bytes": 204,
+          "sha256": "8017408c8fb601410217a69e46f4a65d534e887cf227b546039c292bbe1db19d"
+        },
+        "checkpoint.pt": {
+          "bytes": 12440251,
+          "sha256": "29fa0782077e1488cd5bbdbe8db9521128ace03a3e41d538087b5189bddb1ac0"
+        },
+        "predictions.jsonl": {
+          "bytes": 5829749,
+          "sha256": "cab3fb987d1476140bfd712beb21f55ea26dd4e4bc6d2e4f7d15f9c0569994dd"
+        },
+        "paired.csv": {
+          "bytes": 1006,
+          "sha256": "89dc983c8bb081d546181b2ecc7a0840b6c2bf66a3f0670db0174877249a253f"
+        }
+      },
+      "run.json": {
+        "a2_sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+        "citation_registry_sha256": "2fabb5d8dafcccc68ec269c8e0d21c49bacac55666b17412a0a7cc878450687b",
+        "config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 316,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 1,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "eval_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "method": "text_relational",
+        "method_sha256": "39244c04c0aa84bf9d28839def0406f0986c43e08deac5aecfd875721ab89839",
+        "ocr_sha256": "5bac8303c5999a3ddf630efde8ac9743b4461be6022b193a1075df90fbd2ce0c",
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "latent_study",
+        "study_sha256": "ad38737d5ffc15d97ae26b044dc518a3b3204e8bb43c6700565c49247f082a95",
+        "train_hash": "da9416a826937373b5c47b390767718a40836ff095721912653ef979abc10d4f"
+      },
+      "COMPLETE.json": {
+        "artifacts": {
+          "identity.json": "d1ec82652a69beff9ead3b3c9a06fbc03cbddd440ee279600c0ba8fcadeabf00",
+          "launch.json": "8017408c8fb601410217a69e46f4a65d534e887cf227b546039c292bbe1db19d",
+          "paired.csv": "89dc983c8bb081d546181b2ecc7a0840b6c2bf66a3f0670db0174877249a253f",
+          "predictions.jsonl": "cab3fb987d1476140bfd712beb21f55ea26dd4e4bc6d2e4f7d15f9c0569994dd",
+          "run.json": "5413e125040e6f00bd2d31ae393985f78ed749f03fc837223f04ebd605c69ae6",
+          "summary.json": "5c776df078d92393a529191601a3e3878bc9cb2f6eeb5966a6460f1c16384fa2",
+          "training.json": "f7f27bf14db576589d95901b2beefce861d02cdb2d399388b17a427afefaf3dc"
+        },
+        "binding": "64a7350100e24dcb02184838f611da19d4976cac52892c378d170ffa14f2eb93",
+        "stage": "latent_study"
+      },
+      "training.json": {
+        "checkpoint_sha256": "29fa0782077e1488cd5bbdbe8db9521128ace03a3e41d538087b5189bddb1ac0",
+        "examples": 6306,
+        "steps": 1577
+      },
+      "history_length": 1577,
+      "last_history": [
+        {
+          "examples": 6306,
+          "grad_norm": 0.6474413871765137,
+          "loss": 1.1168224811553955,
+          "peak_allocated_bytes": 8198867456,
+          "seconds": 0.7855633829894941
+        }
+      ],
+      "launch.json": {
+        "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+        "method": "text_relational",
+        "seed": 42,
+        "epochs": 1,
+        "train_images": 4000,
+        "eval_images": null
+      }
+    },
+    "text_weighted": {
+      "summary": {
+        "comparisons": [
+          {
+            "ci_high_pp": -2.994364783891802,
+            "ci_low_pp": -5.084992912514844,
+            "condition": "CLEAN",
+            "delta_pp": -4.039735099337749,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.04549380938691,
+            "target": "latent",
+            "target_pct": 80.00575871004914
+          },
+          {
+            "ci_high_pp": 2.936599423631124,
+            "ci_low_pp": 1.2189364525861384,
+            "condition": "CLEAN",
+            "delta_pp": 2.05873884249928,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 84.04549380938691,
+            "target": "A2",
+            "target_pct": 86.1042326518862
+          },
+          {
+            "ci_high_pp": -1.101249393221046,
+            "ci_low_pp": -2.4891968181480535,
+            "condition": "CLEAN",
+            "delta_pp": -1.7880794701986755,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.1042326518862,
+            "target": "A2_latent",
+            "target_pct": 84.31615318168748
+          },
+          {
+            "ci_high_pp": -5.061678068187332,
+            "ci_low_pp": -7.161409508194293,
+            "condition": "CLEAN",
+            "delta_pp": -6.098473941837028,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 86.1042326518862,
+            "target": "latent",
+            "target_pct": 80.00575871004914
+          },
+          {
+            "ci_high_pp": -5.672714696265927,
+            "ci_low_pp": -8.102885772713993,
+            "condition": "LR4",
+            "delta_pp": -6.884537863518572,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.62625971782325,
+            "target": "latent",
+            "target_pct": 58.741721854304544
+          },
+          {
+            "ci_high_pp": 3.7268093517692336,
+            "ci_low_pp": 1.8084028708082487,
+            "condition": "LR4",
+            "delta_pp": 2.7670601785200115,
+            "questions": 3473,
+            "reference": "A0",
+            "reference_pct": 65.62625971782325,
+            "target": "A2",
+            "target_pct": 68.3933198963433
+          },
+          {
+            "ci_high_pp": -1.538893260838164,
+            "ci_low_pp": -3.1028795167859924,
+            "condition": "LR4",
+            "delta_pp": -2.3207601497264614,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.3933198963433,
+            "target": "A2_latent",
+            "target_pct": 66.07255974661675
+          },
+          {
+            "ci_high_pp": -8.443763847012377,
+            "ci_low_pp": -10.883667299154544,
+            "condition": "LR4",
+            "delta_pp": -9.651598042038582,
+            "questions": 3473,
+            "reference": "A2",
+            "reference_pct": 68.3933198963433,
+            "target": "latent",
+            "target_pct": 58.741721854304544
+          }
+        ],
+        "method": "text_weighted",
+        "split": "val_inner",
+        "train_images": 4000
+      },
+      "files": {
+        "summary.json": {
+          "bytes": 2077,
+          "sha256": "e6b1f0c822cbe4c8578267c6fd446f5b40925751b0964935fb32e3432c738aab"
+        },
+        "run.json": {
+          "bytes": 2366,
+          "sha256": "fdc2643170ae1531746e4ceae9a73914261dcf071d283f7fc113059f93a3f9ea"
+        },
+        "COMPLETE.json": {
+          "bytes": 708,
+          "sha256": "9d911d7b688524420b8919504399c1bd79db612c932135f59cb6c84e9404b154"
+        },
+        "training.json": {
+          "bytes": 175894,
+          "sha256": "4d375d6a20d43a7a887cdc761edf04a48494302b4c0ce4761fbbfa50906d2a5e"
+        },
+        "launch.json": {
+          "bytes": 202,
+          "sha256": "5945ff510cce175c73781527ec2a40af147591702ed951624d330a380d8d8e72"
+        },
+        "checkpoint.pt": {
+          "bytes": 12440251,
+          "sha256": "77666021705e13eb514278f95df19242e9213662bf079c9b711741330131096b"
+        },
+        "predictions.jsonl": {
+          "bytes": 5830454,
+          "sha256": "33d597b080b6a9761818f051cfbe1a820303aba767184d6e91a5dff023577246"
+        },
+        "paired.csv": {
+          "bytes": 1001,
+          "sha256": "87fb9d89129196cd6509c07227bc470182a7364d15fe42dd93e463852f7b9b23"
+        }
+      },
+      "run.json": {
+        "a2_sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+        "citation_registry_sha256": "2fabb5d8dafcccc68ec269c8e0d21c49bacac55666b17412a0a7cc878450687b",
+        "config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 316,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 1,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "eval_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "method": "text_weighted",
+        "method_sha256": "39244c04c0aa84bf9d28839def0406f0986c43e08deac5aecfd875721ab89839",
+        "ocr_sha256": "5bac8303c5999a3ddf630efde8ac9743b4461be6022b193a1075df90fbd2ce0c",
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "latent_study",
+        "study_sha256": "ad38737d5ffc15d97ae26b044dc518a3b3204e8bb43c6700565c49247f082a95",
+        "train_hash": "da9416a826937373b5c47b390767718a40836ff095721912653ef979abc10d4f"
+      },
+      "COMPLETE.json": {
+        "artifacts": {
+          "identity.json": "d1ec82652a69beff9ead3b3c9a06fbc03cbddd440ee279600c0ba8fcadeabf00",
+          "launch.json": "5945ff510cce175c73781527ec2a40af147591702ed951624d330a380d8d8e72",
+          "paired.csv": "87fb9d89129196cd6509c07227bc470182a7364d15fe42dd93e463852f7b9b23",
+          "predictions.jsonl": "33d597b080b6a9761818f051cfbe1a820303aba767184d6e91a5dff023577246",
+          "run.json": "fdc2643170ae1531746e4ceae9a73914261dcf071d283f7fc113059f93a3f9ea",
+          "summary.json": "e6b1f0c822cbe4c8578267c6fd446f5b40925751b0964935fb32e3432c738aab",
+          "training.json": "4d375d6a20d43a7a887cdc761edf04a48494302b4c0ce4761fbbfa50906d2a5e"
+        },
+        "binding": "311d93c509d80a62593aa2b8587db81e46a8163969a030bc8fa87f0701539f0c",
+        "stage": "latent_study"
+      },
+      "training.json": {
+        "checkpoint_sha256": "77666021705e13eb514278f95df19242e9213662bf079c9b711741330131096b",
+        "examples": 6306,
+        "steps": 1577
+      },
+      "history_length": 1577,
+      "last_history": [
+        {
+          "examples": 6306,
+          "grad_norm": 0.7788548469543457,
+          "loss": 1.1708701848983765,
+          "peak_allocated_bytes": 8182481408,
+          "seconds": 0.7855252510053106
+        }
+      ],
+      "launch.json": {
+        "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+        "method": "text_weighted",
+        "seed": 42,
+        "epochs": 1,
+        "train_images": 4000,
+        "eval_images": null
+      }
+    }
+  }
+}

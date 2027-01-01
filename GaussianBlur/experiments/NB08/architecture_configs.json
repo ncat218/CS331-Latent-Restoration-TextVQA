@@ -1,0 +1,35 @@
+{
+  "full": {
+    "tap_levels": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "depthwise_kernel": 3,
+    "trainable_parameters": 12900353
+  },
+  "single_level": {
+    "tap_levels": [
+      31
+    ],
+    "hook_levels": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "depthwise_kernel": 3,
+    "trainable_parameters": 5003777
+  },
+  "no_spatial": {
+    "tap_levels": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "depthwise_kernel": 1,
+    "trainable_parameters": 12896257
+  }
+}

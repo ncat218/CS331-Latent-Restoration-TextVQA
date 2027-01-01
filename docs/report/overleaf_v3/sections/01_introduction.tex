@@ -1,0 +1,38 @@
+\Needspace{8\baselineskip}
+\section{Giới thiệu và cơ sở thực hiện đề tài}\label{sec:intro}
+\Needspace{6\baselineskip}
+\subsection{Bối cảnh và tầm quan trọng của bài toán}
+Scene Text Visual Question Answering (Scene TextVQA) là tác vụ trả lời câu hỏi dựa trên chữ xuất hiện trong ảnh tự nhiên. Khác với nhận dạng ký tự quang học (OCR), hệ thống phải xác định nội dung chữ nào liên quan đến câu hỏi, liên kết nội dung đó với đối tượng trong ảnh và suy luận dựa trên ngữ cảnh. Ví dụ, ảnh có thể chứa nhiều biển hiệu, nhưng câu hỏi chỉ yêu cầu tên một cửa hàng cụ thể. Các mô hình ngôn ngữ--thị giác (Vision-Language Model, VLM) cung cấp một nền tảng cho bài toán này \cite{textvqa,textocr,qwen}.
+
+Chất lượng ảnh đầu vào không phải lúc nào cũng nằm trong khả năng kiểm soát của hệ thống. Điều quan trọng không chỉ là ảnh mờ làm giảm độ chính xác, mà là trong nhiều tình huống, việc yêu cầu một ảnh rõ hơn không khả thi. Một camera hành trình ghi nhận biển chỉ dẫn trong khi xe di chuyển; khoảng cách, rung động, ánh sáng và điều kiện thời tiết có thể làm suy giảm ảnh. Sau khi xe đi qua biển, không thể tùy ý tái hiện đúng thời điểm quan sát. Tương tự, video giám sát đã lưu trữ chỉ cung cấp những khung hình hiện có; một sự kiện đã xảy ra không thể được ghi lại ở chất lượng tốt hơn theo yêu cầu. Trong các trường hợp này, hệ thống cần khai thác thông tin còn lại để trả lời câu hỏi.
+
+\begin{table}[H]\centering\caption{Các tình huống đầu vào suy giảm khó thu nhận lại}
+\begin{tabularx}{\linewidth}{@{}p{2.65cm}YY@{}}\toprule
+Ngữ cảnh & Ràng buộc thu nhận & Tác vụ cần hỗ trợ\\\midrule
+Camera hành trình & Cảnh thay đổi liên tục; biển báo có thể ra khỏi tầm nhìn. & Đọc tên đường, địa danh, nội dung biển chỉ dẫn.\\
+Camera giám sát lưu trữ & Sự kiện đã xảy ra, khung hình có thể bị nén hoặc độ phân giải thấp. & Truy vấn chữ trên biển hiệu, nhãn, vật thể.\\
+Robot di động, kiểm kê & Vật thể ở xa, chuyển động; chụp lại làm gián đoạn quy trình. & Đọc nhãn, mã hoặc chỉ dẫn liên quan đến câu hỏi.\\
+Ảnh lưu trữ & Chỉ còn bản sao, ảnh nén hoặc bản số hóa; bản gốc không còn. & Khai thác thông tin chữ trên dữ liệu hiện có.\\\bottomrule
+\end{tabularx}\end{table}
+Các ngữ cảnh trên đặt ra yêu cầu cải thiện khả năng đọc hiểu trong giới hạn thông tin và chi phí xử lý. Phục hồi không thay thế việc nâng cao chất lượng thu nhận khi có thể. Đồ án chỉ kiểm chứng Gaussian Blur và giảm độ phân giải tổng hợp; chưa mô phỏng đầy đủ mưa, motion blur hay thiếu sáng, và không được xem là hệ thống hỗ trợ lái xe đã kiểm định an toàn.
+\Needspace{6\baselineskip}
+\subsection{Vấn đề nghiên cứu}
+Khi ảnh bị nhòe hoặc mất chi tiết, VLM có thể đọc nhầm chữ, xác định sai vùng liên quan hoặc dựa quá nhiều vào prior ngôn ngữ. Khảo sát ban đầu trên Qwen2.5-VL-3B-Instruct cho thấy độ chính xác giảm từ 78,72\% xuống 66,43\% trên Gaussian Blur và từ 78,992\% xuống 63,692\% trên LR4, trong hai protocol đánh giá riêng. Kết quả này xác nhận nhu cầu cải thiện độ bền vững của mô hình.
+
+Một cách giải quyết trực tiếp là sử dụng mô hình phục hồi ảnh RGB trước VLM. Tuy nhiên, đối với TextVQA, đầu ra cần thiết là câu trả lời, không phải ảnh đẹp hơn. Nhóm đặt giả thuyết rằng hiệu chỉnh trực tiếp đặc trưng thị giác tại giao diện Vision Encoder--LLM có thể cải thiện thông tin phục vụ tác vụ, đồng thời tránh một bước tái tạo RGB. Giả thuyết về lợi ích chi phí cần được kiểm chứng bằng benchmark cùng điều kiện, không suy ra chỉ từ tên gọi latent.
+\Needspace{6\baselineskip}
+\subsection{Mục tiêu và câu hỏi nghiên cứu}
+Mục tiêu chính là xây dựng và kiểm chứng các module hiệu chỉnh latent trên một backbone đóng băng, đánh giá hiệu quả trả lời, khả năng chuyển suy giảm và sự đánh đổi về chi phí. Sáu câu hỏi nghiên cứu được đặt ra:
+\begin{enumerate}[label=\textbf{RQ\arabic*:}]
+\item Gaussian Blur và LR4 ảnh hưởng như thế nào đến TextVQA của Qwen2.5-VL?
+\item Hiệu chỉnh đặc trưng hậu Merger có cải thiện TextVQA không, và vị trí can thiệp, tín hiệu giám sát ảnh hưởng thế nào?
+\item Kết hợp toàn ảnh và vùng quan tâm ảnh hưởng thế nào đến độ chính xác và chi phí theo ngân sách visual token?
+\item Những vị trí token nào có giá trị đối với TextVQA, và Oracle vùng chữ có hỗ trợ hướng phục hồi chọn lọc không?
+\item Module có tiếp tục hữu ích khi chuyển loại hoặc mức độ suy giảm mà không huấn luyện lại không?
+\item Phục hồi pixel và phục hồi latent đánh đổi như thế nào về độ chính xác, tham số, FLOPs và độ trễ?
+\end{enumerate}
+\Needspace{6\baselineskip}
+\subsection{Phạm vi và đóng góp}
+Nhóm phát triển hai workflow độc lập: ROI Enhancer cho Gaussian Blur, khai thác giám sát OCR và nhiều tầng ViT; S1b cho LR4, học residual toàn ảnh với giám sát VQA và CLEAN feature. Hai phương pháp cùng kiểm chứng giả thuyết latent restoration, không phải một mô hình hợp nhất hay phép ablation chỉ thay đổi phạm vi phục hồi.
+
+Các đóng góp của đồ án gồm: (i) phân tích tác động suy giảm và Oracle vùng chữ có đối chứng ngẫu nhiên; (ii) triển khai hai module trên backbone đóng băng; (iii) hệ thống thực nghiệm về vị trí can thiệp, loss, ngữ cảnh, chuyển suy giảm và chi phí; (iv) phân tích cả kết quả tích cực và âm tính để định hướng phục hồi chọn lọc, phục vụ tác vụ. Nhóm không tuyên bố đạt SOTA hoặc phát minh toàn bộ kiến trúc từ đầu.

@@ -1,0 +1,17 @@
+{
+  "run_hash": "d46531b93513485a5fa6d2e5c763b8ff6a2d8772f027491e26bbc25f0c62b17c",
+  "source_hashes": {
+    "train10.py": "ee98856a2b3ffae8563ab6911053bcf4c46be95e98ab9b6d93879d4ba4ddb05f",
+    "source/src/enhancer.py": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+    "source/src/qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+    "source/src/train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+    "source/src/train_data.py": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+    "source/src/blur.py": "be8fef7b58546e3f579beaf7a3f296230a90d8e5b7166c789bbc4503474a12cf",
+    "input/training_severity_schedule.json": "af7963da1933ace204a3be9110fc86d907a1acd3210153b569b56aaffe6a8081",
+    "input/nb06/train_manifest.json": "e4e032f6639424a6cdb6b8ccd2782caa4975af987a0edece18545f7e7ad45691",
+    "input/nb06/holdout_manifest.json": "ebe40f53f8273280f09e690a5aba587b5be04b5fd57d44dbbef2e8eb9f5084d2",
+    "input/nb06/train_log.jsonl": "0d26495ed84bc630155bd9d6d8063e9cab8c57b3691a72464ad104fca823200b",
+    "input/nb06/no_psu_last.pt": "8fa11a1d95a4011d1aae415aa688ba706edcbe3e00e2bcdde439bd1956f348da",
+    "input/nb06/no_psu_best.pt": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54"
+  }
+}

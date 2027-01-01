@@ -1,0 +1,72 @@
+{
+  "radii": {
+    "0": {
+      "ocr_ce": 5.106390476226807,
+      "out_grad_norm": 0.24034728109836578,
+      "crop_box": [
+        129,
+        714,
+        195,
+        773
+      ],
+      "target": "35x precious"
+    },
+    "1": {
+      "ocr_ce": 3.9341955184936523,
+      "out_grad_norm": 0.15724408626556396,
+      "crop_box": [
+        566,
+        267,
+        715,
+        423
+      ],
+      "target": "OF"
+    },
+    "2": {
+      "ocr_ce": 0.6610890030860901,
+      "out_grad_norm": 0.14799156785011292,
+      "crop_box": [
+        143,
+        206,
+        619,
+        435
+      ],
+      "target": "TESCO value"
+    },
+    "3": {
+      "ocr_ce": 3.7638309001922607,
+      "out_grad_norm": 0.18145810067653656,
+      "crop_box": [
+        506,
+        217,
+        590,
+        331
+      ],
+      "target": "MATOS 45"
+    },
+    "4": {
+      "ocr_ce": 5.156801700592041,
+      "out_grad_norm": 0.1723472774028778,
+      "crop_box": [
+        801,
+        419,
+        899,
+        453
+      ],
+      "target": "fedoro fedoro fedoro"
+    }
+  },
+  "qwen_frozen": true,
+  "blur_before_crop": true,
+  "distribution_counts": {
+    "0": 640,
+    "1": 1280,
+    "2": 2560,
+    "3": 1280,
+    "4": 640
+  },
+  "sample_order_matched": true,
+  "small_set_ce_before": 5.106390476226807,
+  "small_set_ce_after": 4.980422019958496,
+  "probe_reset_before_training": true
+}

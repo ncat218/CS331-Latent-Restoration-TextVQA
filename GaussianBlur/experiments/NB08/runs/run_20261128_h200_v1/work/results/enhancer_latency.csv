@@ -1,0 +1,4 @@
+arm,enhancer_only_ms,total_model_parameters,gpu_peak_gb_this_diagnostic
+full,1.6825135803222657,3767523329,9.070976
+single_level,0.6587446594238281,3759626753,9.070976
+no_spatial,1.6827340698242188,3767519233,9.070976

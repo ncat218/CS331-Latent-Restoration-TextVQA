@@ -1,0 +1,8276 @@
+{
+  "strategy": "G1 approximate spatial word-position rendering",
+  "font": {
+    "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+    "family": "DejaVu Sans",
+    "classes": 95,
+    "alphabet": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
+  },
+  "n_samples": 256,
+  "gallery_count": 12,
+  "unsupported_characters": {
+    "\u201c": 1,
+    "\u00f3": 1,
+    "\u00d3": 1,
+    "\u0112": 1,
+    "\u00da": 1,
+    "\u00e7": 1,
+    "\u0101": 1,
+    "\u0113": 1,
+    "\u2162": 3,
+    "\u2160": 1,
+    "\u2164": 1
+  },
+  "median_supported_words": 2.0,
+  "median_foreground_mass": 32.23137283325195,
+  "rows": [
+    {
+      "index": 0,
+      "key": "010cdb580b439adb|19|0",
+      "image_id": "010cdb580b439adb",
+      "crop_box": [
+        129,
+        714,
+        195,
+        773
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 139,
+      "weak_negative_cells": 133,
+      "foreground_fraction": 0.4077998697757721,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6170,
+        2985
+      ],
+      "collision_cells": 0,
+      "valid_cells": 507,
+      "foreground_mass": 42.411766052246094,
+      "positive_binary": 0.4077998697757721,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 1,
+      "key": "355845365c6eee85|2|0",
+      "image_id": "355845365c6eee85",
+      "crop_box": [
+        566,
+        267,
+        715,
+        423
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 88,
+      "weak_negative_cells": 184,
+      "foreground_fraction": 0.24015280604362488,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        14050
+      ],
+      "collision_cells": 0,
+      "valid_cells": 305,
+      "foreground_mass": 68.04705810546875,
+      "positive_binary": 0.24015280604362488,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 2,
+      "key": "3f3229f311da8e76|0|0",
+      "image_id": "3f3229f311da8e76",
+      "crop_box": [
+        143,
+        206,
+        619,
+        435
+      ],
+      "hw": [
+        12,
+        24
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 53,
+      "weak_negative_cells": 235,
+      "foreground_fraction": 0.12404683977365494,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1574,
+        1877
+      ],
+      "collision_cells": 0,
+      "valid_cells": 177,
+      "foreground_mass": 14.19607925415039,
+      "positive_binary": 0.12404683977365494,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 3,
+      "key": "b6848123e2b4b156|6|0",
+      "image_id": "b6848123e2b4b156",
+      "crop_box": [
+        506,
+        217,
+        590,
+        331
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 137,
+      "weak_negative_cells": 129,
+      "foreground_fraction": 0.4360460042953491,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4310,
+        13592
+      ],
+      "collision_cells": 0,
+      "valid_cells": 517,
+      "foreground_mass": 85.686279296875,
+      "positive_binary": 0.4360460042953491,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 4,
+      "key": "c43b1d230f35fc32|47|0",
+      "image_id": "c43b1d230f35fc32",
+      "crop_box": [
+        801,
+        419,
+        899,
+        453
+      ],
+      "hw": [
+        10,
+        28
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 95,
+      "weak_negative_cells": 185,
+      "foreground_fraction": 0.20651260018348694,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5188,
+        3144,
+        4145
+      ],
+      "collision_cells": 0,
+      "valid_cells": 301,
+      "foreground_mass": 55.133331298828125,
+      "positive_binary": 0.20651260018348694,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 5,
+      "key": "9de3c99bb7aed570|14|0",
+      "image_id": "9de3c99bb7aed570",
+      "crop_box": [
+        757,
+        156,
+        970,
+        320
+      ],
+      "hw": [
+        15,
+        19
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 103,
+      "weak_negative_cells": 182,
+      "foreground_fraction": 0.30251115560531616,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        9708,
+        209
+      ],
+      "collision_cells": 0,
+      "valid_cells": 382,
+      "foreground_mass": 48.02745056152344,
+      "positive_binary": 0.30251115560531616,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 6,
+      "key": "77bc3ecd9328a3b5|6|0",
+      "image_id": "77bc3ecd9328a3b5",
+      "crop_box": [
+        336,
+        253,
+        501,
+        309
+      ],
+      "hw": [
+        10,
+        28
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 143,
+      "weak_negative_cells": 137,
+      "foreground_fraction": 0.44866943359375,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        21202
+      ],
+      "collision_cells": 0,
+      "valid_cells": 527,
+      "foreground_mass": 101.55686950683594,
+      "positive_binary": 0.44866943359375,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 7,
+      "key": "dd9756fc068e6f05|1|0",
+      "image_id": "dd9756fc068e6f05",
+      "crop_box": [
+        354,
+        441,
+        475,
+        595
+      ],
+      "hw": [
+        19,
+        15
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 69,
+      "weak_negative_cells": 216,
+      "foreground_fraction": 0.15046440064907074,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1191,
+        265
+      ],
+      "collision_cells": 0,
+      "valid_cells": 218,
+      "foreground_mass": 5.960784912109375,
+      "positive_binary": 0.15046440064907074,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 8,
+      "key": "b5f574d5d71b6b71|14|0",
+      "image_id": "b5f574d5d71b6b71",
+      "crop_box": [
+        0,
+        882,
+        455,
+        1024
+      ],
+      "hw": [
+        9,
+        29
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 184,
+      "weak_negative_cells": 77,
+      "foreground_fraction": 0.5631132125854492,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        21995
+      ],
+      "collision_cells": 0,
+      "valid_cells": 639,
+      "foreground_mass": 103.98431396484375,
+      "positive_binary": 0.5631132125854492,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 9,
+      "key": "bca85c1b4cd4746b|5|0",
+      "image_id": "bca85c1b4cd4746b",
+      "crop_box": [
+        55,
+        607,
+        402,
+        720
+      ],
+      "hw": [
+        10,
+        29
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 147,
+      "weak_negative_cells": 143,
+      "foreground_fraction": 0.4339689016342163,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        19106
+      ],
+      "collision_cells": 0,
+      "valid_cells": 541,
+      "foreground_mass": 89.89411926269531,
+      "positive_binary": 0.4339689016342163,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 10,
+      "key": "ca849f84e750c013|1|0",
+      "image_id": "ca849f84e750c013",
+      "crop_box": [
+        289,
+        294,
+        351,
+        346
+      ],
+      "hw": [
+        15,
+        18
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 131,
+      "weak_negative_cells": 139,
+      "foreground_fraction": 0.3964124917984009,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        18703
+      ],
+      "collision_cells": 0,
+      "valid_cells": 473,
+      "foreground_mass": 91.89411926269531,
+      "positive_binary": 0.3964124917984009,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 11,
+      "key": "e46e0580978e4d4c|1|0",
+      "image_id": "e46e0580978e4d4c",
+      "crop_box": [
+        361,
+        28,
+        579,
+        138
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 84,
+      "weak_negative_cells": 192,
+      "foreground_fraction": 0.20547032356262207,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5726,
+        446
+      ],
+      "collision_cells": 0,
+      "valid_cells": 274,
+      "foreground_mass": 25.823530197143555,
+      "positive_binary": 0.20547032356262207,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 12,
+      "key": "2a039f044c205dbd|15|0",
+      "image_id": "2a039f044c205dbd",
+      "crop_box": [
+        627,
+        0,
+        806,
+        679
+      ],
+      "hw": [
+        32,
+        9
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 44,
+      "weak_negative_cells": 244,
+      "foreground_fraction": 0.0889161229133606,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        381,
+        1032,
+        1112,
+        575,
+        525,
+        1052
+      ],
+      "collision_cells": 0,
+      "valid_cells": 144,
+      "foreground_mass": 18.666667938232422,
+      "positive_binary": 0.0889161229133606,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 13,
+      "key": "ff15c554b17e9bc6|32|0",
+      "image_id": "ff15c554b17e9bc6",
+      "crop_box": [
+        259,
+        434,
+        442,
+        468
+      ],
+      "hw": [
+        7,
+        38
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 141,
+      "weak_negative_cells": 125,
+      "foreground_fraction": 0.41654136776924133,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1258,
+        2131,
+        2049,
+        2915,
+        4101
+      ],
+      "collision_cells": 0,
+      "valid_cells": 491,
+      "foreground_mass": 54.28627395629883,
+      "positive_binary": 0.41654136776924133,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 14,
+      "key": "e9013d5ef7048fd0|32|0",
+      "image_id": "e9013d5ef7048fd0",
+      "crop_box": [
+        0,
+        884,
+        225,
+        1001
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 46,
+      "weak_negative_cells": 230,
+      "foreground_fraction": 0.09990053623914719,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1736,
+        1466,
+        1216,
+        744,
+        775
+      ],
+      "collision_cells": 0,
+      "valid_cells": 150,
+      "foreground_mass": 23.611766815185547,
+      "positive_binary": 0.09990053623914719,
+      "glyph_nonzero_classes": 20
+    },
+    {
+      "index": 15,
+      "key": "bd7bb5caff6ab11c|68|0",
+      "image_id": "bd7bb5caff6ab11c",
+      "crop_box": [
+        488,
+        392,
+        635,
+        702
+      ],
+      "hw": [
+        24,
+        12
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 30,
+      "weak_negative_cells": 258,
+      "foreground_fraction": 0.06192810833454132,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1202,
+        774
+      ],
+      "collision_cells": 0,
+      "valid_cells": 95,
+      "foreground_mass": 8.058823585510254,
+      "positive_binary": 0.06192810833454132,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 16,
+      "key": "7448b6c43cf47fbe|31|0",
+      "image_id": "7448b6c43cf47fbe",
+      "crop_box": [
+        664,
+        489,
+        987,
+        679
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 8,
+      "positive_cells": 110,
+      "weak_negative_cells": 163,
+      "foreground_fraction": 0.27558717131614685,
+      "supported_words": 8,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2127,
+        1814,
+        1319,
+        916,
+        1407,
+        2093,
+        946,
+        769
+      ],
+      "collision_cells": 0,
+      "valid_cells": 368,
+      "foreground_mass": 47.54901885986328,
+      "positive_binary": 0.27558717131614685,
+      "glyph_nonzero_classes": 16
+    },
+    {
+      "index": 17,
+      "key": "04ae518ff420f0bc|3|0",
+      "image_id": "04ae518ff420f0bc",
+      "crop_box": [
+        562,
+        296,
+        1024,
+        426
+      ],
+      "hw": [
+        9,
+        31
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 176,
+      "weak_negative_cells": 103,
+      "foreground_fraction": 0.5252371430397034,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        15054
+      ],
+      "collision_cells": 0,
+      "valid_cells": 641,
+      "foreground_mass": 72.56471252441406,
+      "positive_binary": 0.5252371430397034,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 18,
+      "key": "1af71f47c353cca1|11|0",
+      "image_id": "1af71f47c353cca1",
+      "crop_box": [
+        286,
+        318,
+        404,
+        426
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 143,
+      "weak_negative_cells": 129,
+      "foreground_fraction": 0.43565452098846436,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        14725
+      ],
+      "collision_cells": 0,
+      "valid_cells": 515,
+      "foreground_mass": 72.91764831542969,
+      "positive_binary": 0.43565452098846436,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 19,
+      "key": "0e66e1e0b80fecc0|15|0",
+      "image_id": "0e66e1e0b80fecc0",
+      "crop_box": [
+        69,
+        457,
+        444,
+        575
+      ],
+      "hw": [
+        9,
+        29
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 41,
+      "weak_negative_cells": 220,
+      "foreground_fraction": 0.08360002934932709,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1316,
+        1059,
+        1162
+      ],
+      "collision_cells": 0,
+      "valid_cells": 118,
+      "foreground_mass": 13.89019775390625,
+      "positive_binary": 0.08360002934932709,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 20,
+      "key": "f6f5a4430115ed10|4|0",
+      "image_id": "f6f5a4430115ed10",
+      "crop_box": [
+        420,
+        839,
+        700,
+        995
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 31,
+      "weak_negative_cells": 233,
+      "foreground_fraction": 0.05078728497028351,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        300,
+        867,
+        1026,
+        737
+      ],
+      "collision_cells": 0,
+      "valid_cells": 82,
+      "foreground_mass": 12.352941513061523,
+      "positive_binary": 0.05078728497028351,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 21,
+      "key": "00459f3bf70283d3|14|0",
+      "image_id": "00459f3bf70283d3",
+      "crop_box": [
+        440,
+        223,
+        563,
+        399
+      ],
+      "hw": [
+        20,
+        14
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 61,
+      "weak_negative_cells": 219,
+      "foreground_fraction": 0.09964986145496368,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        938,
+        137,
+        201,
+        221,
+        127,
+        428,
+        804,
+        431,
+        617
+      ],
+      "collision_cells": 0,
+      "valid_cells": 179,
+      "foreground_mass": 14.89019775390625,
+      "positive_binary": 0.09964986145496368,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 22,
+      "key": "79911caf0396438c|27|0",
+      "image_id": "79911caf0396438c",
+      "crop_box": [
+        818,
+        96,
+        874,
+        190
+      ],
+      "hw": [
+        21,
+        13
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 31,
+      "weak_negative_cells": 242,
+      "foreground_fraction": 0.06748544424772263,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        321,
+        921,
+        899
+      ],
+      "collision_cells": 0,
+      "valid_cells": 103,
+      "foreground_mass": 8.976470947265625,
+      "positive_binary": 0.06748544424772263,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 23,
+      "key": "07de9c4d1012646f|24|0",
+      "image_id": "07de9c4d1012646f",
+      "crop_box": [
+        387,
+        437,
+        526,
+        506
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 48,
+      "weak_negative_cells": 228,
+      "foreground_fraction": 0.12872974574565887,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        558,
+        2385,
+        222,
+        990,
+        1059,
+        718
+      ],
+      "collision_cells": 0,
+      "valid_cells": 182,
+      "foreground_mass": 22.992158889770508,
+      "positive_binary": 0.12872974574565887,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 24,
+      "key": "1af77526b9b32837|4|0",
+      "image_id": "1af77526b9b32837",
+      "crop_box": [
+        655,
+        139,
+        875,
+        212
+      ],
+      "hw": [
+        10,
+        28
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 66,
+      "weak_negative_cells": 214,
+      "foreground_fraction": 0.1775210052728653,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3226,
+        2563,
+        3351
+      ],
+      "collision_cells": 0,
+      "valid_cells": 237,
+      "foreground_mass": 39.65882873535156,
+      "positive_binary": 0.1775210052728653,
+      "glyph_nonzero_classes": 13
+    },
+    {
+      "index": 25,
+      "key": "f1206155919a3b72|23|0",
+      "image_id": "f1206155919a3b72",
+      "crop_box": [
+        378,
+        471,
+        1024,
+        572
+      ],
+      "hw": [
+        7,
+        41
+      ],
+      "matched_polygons": 7,
+      "positive_cells": 109,
+      "weak_negative_cells": 178,
+      "foreground_fraction": 0.2324656844139099,
+      "supported_words": 7,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1182,
+        1246,
+        1304,
+        1412,
+        1484,
+        2303,
+        2233
+      ],
+      "collision_cells": 0,
+      "valid_cells": 372,
+      "foreground_mass": 44.384315490722656,
+      "positive_binary": 0.2324656844139099,
+      "glyph_nonzero_classes": 18
+    },
+    {
+      "index": 26,
+      "key": "82d9cf9c816585a6|15|0",
+      "image_id": "82d9cf9c816585a6",
+      "crop_box": [
+        731,
+        370,
+        800,
+        481
+      ],
+      "hw": [
+        21,
+        13
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 46,
+      "weak_negative_cells": 227,
+      "foreground_fraction": 0.09724915772676468,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1858,
+        2580
+      ],
+      "collision_cells": 0,
+      "valid_cells": 151,
+      "foreground_mass": 18.917648315429688,
+      "positive_binary": 0.09724915772676468,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 27,
+      "key": "4e3bf80906981ba8|15|0",
+      "image_id": "4e3bf80906981ba8",
+      "crop_box": [
+        349,
+        394,
+        522,
+        469
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 24,
+      "positive_cells": 121,
+      "weak_negative_cells": 154,
+      "foreground_fraction": 0.24556149542331696,
+      "supported_words": 24,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        356,
+        265,
+        374,
+        481,
+        645,
+        578,
+        322,
+        671,
+        666,
+        165,
+        539,
+        801,
+        773,
+        466,
+        590,
+        339,
+        200,
+        875,
+        552,
+        709,
+        814,
+        704,
+        513,
+        570
+      ],
+      "collision_cells": 0,
+      "valid_cells": 412,
+      "foreground_mass": 47.415687561035156,
+      "positive_binary": 0.24556149542331696,
+      "glyph_nonzero_classes": 28
+    },
+    {
+      "index": 28,
+      "key": "05813399afa37f53|7|0",
+      "image_id": "05813399afa37f53",
+      "crop_box": [
+        291,
+        483,
+        510,
+        533
+      ],
+      "hw": [
+        8,
+        34
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 153,
+      "weak_negative_cells": 119,
+      "foreground_fraction": 0.41911765933036804,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        9320,
+        676,
+        2508,
+        2254,
+        455,
+        1058,
+        1383,
+        1121,
+        1068
+      ],
+      "collision_cells": 0,
+      "valid_cells": 534,
+      "foreground_mass": 84.15293884277344,
+      "positive_binary": 0.41911765933036804,
+      "glyph_nonzero_classes": 32
+    },
+    {
+      "index": 29,
+      "key": "425bfe56e38164fb|9|0",
+      "image_id": "425bfe56e38164fb",
+      "crop_box": [
+        63,
+        228,
+        439,
+        378
+      ],
+      "hw": [
+        11,
+        26
+      ],
+      "matched_polygons": 34,
+      "positive_cells": 127,
+      "weak_negative_cells": 159,
+      "foreground_fraction": 0.23913341760635376,
+      "supported_words": 34,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        397,
+        781,
+        480,
+        333,
+        193,
+        239,
+        233,
+        252,
+        76,
+        234,
+        562,
+        425,
+        495,
+        555,
+        123,
+        173,
+        885,
+        479,
+        599,
+        196,
+        342,
+        288,
+        642,
+        314,
+        722,
+        190,
+        444,
+        491,
+        342,
+        613,
+        271,
+        160,
+        65,
+        136
+      ],
+      "collision_cells": 0,
+      "valid_cells": 399,
+      "foreground_mass": 43.98823547363281,
+      "positive_binary": 0.23913341760635376,
+      "glyph_nonzero_classes": 30
+    },
+    {
+      "index": 30,
+      "key": "6c67376411fa45c7|0|0",
+      "image_id": "6c67376411fa45c7",
+      "crop_box": [
+        6,
+        0,
+        115,
+        121
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 171,
+      "weak_negative_cells": 101,
+      "foreground_fraction": 0.49903404712677,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6665,
+        3852,
+        2376
+      ],
+      "collision_cells": 0,
+      "valid_cells": 623,
+      "foreground_mass": 59.48235321044922,
+      "positive_binary": 0.49903404712677,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 31,
+      "key": "2687d758cc1d6e2c|1|0",
+      "image_id": "2687d758cc1d6e2c",
+      "crop_box": [
+        36,
+        50,
+        424,
+        169
+      ],
+      "hw": [
+        9,
+        29
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 63,
+      "weak_negative_cells": 198,
+      "foreground_fraction": 0.1959431916475296,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3960
+      ],
+      "collision_cells": 0,
+      "valid_cells": 234,
+      "foreground_mass": 17.458824157714844,
+      "positive_binary": 0.1959431916475296,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 32,
+      "key": "acaa7c229860eb07|4|0",
+      "image_id": "acaa7c229860eb07",
+      "crop_box": [
+        317,
+        757,
+        476,
+        942
+      ],
+      "hw": [
+        18,
+        15
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 37,
+      "weak_negative_cells": 233,
+      "foreground_fraction": 0.07267973572015762,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1143,
+        415
+      ],
+      "collision_cells": 0,
+      "valid_cells": 111,
+      "foreground_mass": 6.254901885986328,
+      "positive_binary": 0.07267973572015762,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 33,
+      "key": "ecf5a361d8aa85cc|3|0",
+      "image_id": "ecf5a361d8aa85cc",
+      "crop_box": [
+        0,
+        379,
+        209,
+        507
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 7,
+      "positive_cells": 39,
+      "weak_negative_cells": 234,
+      "foreground_fraction": 0.059584859758615494,
+      "supported_words": 7,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        328,
+        622,
+        464,
+        990,
+        490,
+        162,
+        256
+      ],
+      "collision_cells": 0,
+      "valid_cells": 109,
+      "foreground_mass": 10.854902267456055,
+      "positive_binary": 0.059584859758615494,
+      "glyph_nonzero_classes": 22
+    },
+    {
+      "index": 34,
+      "key": "d22c7e9afb7a8295|20|0",
+      "image_id": "d22c7e9afb7a8295",
+      "crop_box": [
+        484,
+        97,
+        504,
+        125
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 60,
+      "weak_negative_cells": 206,
+      "foreground_fraction": 0.16233231127262115,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8698
+      ],
+      "collision_cells": 0,
+      "valid_cells": 205,
+      "foreground_mass": 41.26274490356445,
+      "positive_binary": 0.16233231127262115,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 35,
+      "key": "0089a3be4691c3eb|52|0",
+      "image_id": "0089a3be4691c3eb",
+      "crop_box": [
+        501,
+        435,
+        883,
+        562
+      ],
+      "hw": [
+        10,
+        28
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 63,
+      "weak_negative_cells": 217,
+      "foreground_fraction": 0.12365545332431793,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        641,
+        1684,
+        1047,
+        263,
+        597,
+        388,
+        261,
+        934,
+        339
+      ],
+      "collision_cells": 0,
+      "valid_cells": 205,
+      "foreground_mass": 22.321571350097656,
+      "positive_binary": 0.12365545332431793,
+      "glyph_nonzero_classes": 26
+    },
+    {
+      "index": 36,
+      "key": "3658ba6668c2255b|0|0",
+      "image_id": "3658ba6668c2255b",
+      "crop_box": [
+        150,
+        200,
+        235,
+        325
+      ],
+      "hw": [
+        20,
+        14
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 22,
+      "weak_negative_cells": 258,
+      "foreground_fraction": 0.04071428254246712,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        580,
+        1218
+      ],
+      "collision_cells": 0,
+      "valid_cells": 72,
+      "foreground_mass": 7.921568870544434,
+      "positive_binary": 0.04071428254246712,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 37,
+      "key": "0d8fb19757f8dfe7|48|0",
+      "image_id": "0d8fb19757f8dfe7",
+      "crop_box": [
+        109,
+        571,
+        160,
+        597
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 103,
+      "weak_negative_cells": 173,
+      "foreground_fraction": 0.2777777910232544,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3414,
+        4604,
+        3920
+      ],
+      "collision_cells": 0,
+      "valid_cells": 350,
+      "foreground_mass": 54.1215705871582,
+      "positive_binary": 0.2777777910232544,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 38,
+      "key": "7af3dbf3c5b5e36e|35|0",
+      "image_id": "7af3dbf3c5b5e36e",
+      "crop_box": [
+        184,
+        305,
+        353,
+        422
+      ],
+      "hw": [
+        14,
+        20
+      ],
+      "matched_polygons": 10,
+      "positive_cells": 73,
+      "weak_negative_cells": 207,
+      "foreground_fraction": 0.14941175282001495,
+      "supported_words": 10,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        172,
+        1247,
+        367,
+        774,
+        999,
+        1015,
+        788,
+        799,
+        605,
+        780
+      ],
+      "collision_cells": 0,
+      "valid_cells": 235,
+      "foreground_mass": 29.462745666503906,
+      "positive_binary": 0.14941175282001495,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 39,
+      "key": "a4a7d678e4d52171|1|0",
+      "image_id": "a4a7d678e4d52171",
+      "crop_box": [
+        132,
+        2,
+        332,
+        50
+      ],
+      "hw": [
+        8,
+        33
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 144,
+      "weak_negative_cells": 120,
+      "foreground_fraction": 0.4326351583003998,
+      "supported_words": 1,
+      "unsupported": {
+        "\u201c": 1
+      },
+      "visible_pixels_per_word": [
+        3049
+      ],
+      "collision_cells": 0,
+      "valid_cells": 105,
+      "foreground_mass": 13.819607734680176,
+      "positive_binary": 0.4326351583003998,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 40,
+      "key": "98a8eb534ae02967|17|0",
+      "image_id": "98a8eb534ae02967",
+      "crop_box": [
+        245,
+        246,
+        381,
+        520
+      ],
+      "hw": [
+        23,
+        12
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 90,
+      "weak_negative_cells": 186,
+      "foreground_fraction": 0.24315145611763,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1110,
+        2007,
+        498,
+        659,
+        2238,
+        1120,
+        209,
+        748,
+        461
+      ],
+      "collision_cells": 0,
+      "valid_cells": 314,
+      "foreground_mass": 34.88627624511719,
+      "positive_binary": 0.24315145611763,
+      "glyph_nonzero_classes": 25
+    },
+    {
+      "index": 41,
+      "key": "a49aa3ecc369cfce|0|0",
+      "image_id": "a49aa3ecc369cfce",
+      "crop_box": [
+        123,
+        317,
+        360,
+        401
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 100,
+      "weak_negative_cells": 170,
+      "foreground_fraction": 0.2719099819660187,
+      "supported_words": 3,
+      "unsupported": {
+        "\u00f3": 1
+      },
+      "visible_pixels_per_word": [
+        2002,
+        818,
+        803
+      ],
+      "collision_cells": 0,
+      "valid_cells": 105,
+      "foreground_mass": 13.827451705932617,
+      "positive_binary": 0.2719099819660187,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 42,
+      "key": "1a361f71e4bb29c9|9|0",
+      "image_id": "1a361f71e4bb29c9",
+      "crop_box": [
+        271,
+        455,
+        341,
+        502
+      ],
+      "hw": [
+        14,
+        20
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 94,
+      "weak_negative_cells": 186,
+      "foreground_fraction": 0.2520308196544647,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        7828,
+        4442
+      ],
+      "collision_cells": 0,
+      "valid_cells": 326,
+      "foreground_mass": 58.27843475341797,
+      "positive_binary": 0.2520308196544647,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 43,
+      "key": "4f0d3773f7edbe0e|9|0",
+      "image_id": "4f0d3773f7edbe0e",
+      "crop_box": [
+        377,
+        950,
+        700,
+        983
+      ],
+      "hw": [
+        6,
+        51
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 134,
+      "weak_negative_cells": 172,
+      "foreground_fraction": 0.34529030323028564,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        10155
+      ],
+      "collision_cells": 0,
+      "valid_cells": 483,
+      "foreground_mass": 47.054901123046875,
+      "positive_binary": 0.34529030323028564,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 44,
+      "key": "78f8c4fa8b73aa88|8|0",
+      "image_id": "78f8c4fa8b73aa88",
+      "crop_box": [
+        329,
+        324,
+        433,
+        463
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 74,
+      "weak_negative_cells": 192,
+      "foreground_fraction": 0.20561698079109192,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        11903
+      ],
+      "collision_cells": 0,
+      "valid_cells": 256,
+      "foreground_mass": 58.258827209472656,
+      "positive_binary": 0.20561698079109192,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 45,
+      "key": "43e9fbaeb62055ee|2|0",
+      "image_id": "43e9fbaeb62055ee",
+      "crop_box": [
+        4,
+        608,
+        408,
+        737
+      ],
+      "hw": [
+        10,
+        29
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 151,
+      "weak_negative_cells": 139,
+      "foreground_fraction": 0.45371198654174805,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1735,
+        986,
+        9936,
+        3166
+      ],
+      "collision_cells": 0,
+      "valid_cells": 562,
+      "foreground_mass": 70.30587768554688,
+      "positive_binary": 0.45371198654174805,
+      "glyph_nonzero_classes": 16
+    },
+    {
+      "index": 46,
+      "key": "875ca2140322f3ef|36|0",
+      "image_id": "875ca2140322f3ef",
+      "crop_box": [
+        886,
+        526,
+        967,
+        678
+      ],
+      "hw": [
+        22,
+        12
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 114,
+      "weak_negative_cells": 150,
+      "foreground_fraction": 0.33698752522468567,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2229,
+        4490,
+        1550,
+        1472,
+        646,
+        2516
+      ],
+      "collision_cells": 0,
+      "valid_cells": 408,
+      "foreground_mass": 55.05490493774414,
+      "positive_binary": 0.33698752522468567,
+      "glyph_nonzero_classes": 21
+    },
+    {
+      "index": 47,
+      "key": "e0778a9d15ffd514|18|0",
+      "image_id": "e0778a9d15ffd514",
+      "crop_box": [
+        426,
+        400,
+        505,
+        460
+      ],
+      "hw": [
+        14,
+        19
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 29,
+      "weak_negative_cells": 237,
+      "foreground_fraction": 0.05888250470161438,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1409,
+        923
+      ],
+      "collision_cells": 0,
+      "valid_cells": 83,
+      "foreground_mass": 9.101961135864258,
+      "positive_binary": 0.05888250470161438,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 48,
+      "key": "a4a5af67f9a807c0|1|0",
+      "image_id": "a4a5af67f9a807c0",
+      "crop_box": [
+        46,
+        208,
+        365,
+        768
+      ],
+      "hw": [
+        22,
+        13
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 6,
+      "weak_negative_cells": 280,
+      "foreground_fraction": 0.005690388381481171,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        102,
+        100
+      ],
+      "collision_cells": 0,
+      "valid_cells": 15,
+      "foreground_mass": 0.4784314036369324,
+      "positive_binary": 0.005690388381481171,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 49,
+      "key": "9d4ef50ca4808a80|0|0",
+      "image_id": "9d4ef50ca4808a80",
+      "crop_box": [
+        62,
+        91,
+        405,
+        505
+      ],
+      "hw": [
+        18,
+        15
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 58,
+      "weak_negative_cells": 212,
+      "foreground_fraction": 0.16546116769313812,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1240,
+        6049
+      ],
+      "collision_cells": 0,
+      "valid_cells": 213,
+      "foreground_mass": 31.50980567932129,
+      "positive_binary": 0.16546116769313812,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 50,
+      "key": "3cb0f47ebfe03637|1|0",
+      "image_id": "3cb0f47ebfe03637",
+      "crop_box": [
+        594,
+        154,
+        795,
+        350
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 26,
+      "weak_negative_cells": 246,
+      "foreground_fraction": 0.042387548834085464,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        761,
+        611
+      ],
+      "collision_cells": 0,
+      "valid_cells": 71,
+      "foreground_mass": 5.698040008544922,
+      "positive_binary": 0.042387548834085464,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 51,
+      "key": "2a89a2256448b62e|2|0",
+      "image_id": "2a89a2256448b62e",
+      "crop_box": [
+        104,
+        687,
+        673,
+        793
+      ],
+      "hw": [
+        7,
+        38
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 92,
+      "weak_negative_cells": 174,
+      "foreground_fraction": 0.2348223477602005,
+      "supported_words": 5,
+      "unsupported": {
+        "\u00d3": 1,
+        "\u0112": 1
+      },
+      "visible_pixels_per_word": [
+        1122,
+        2098,
+        5291,
+        956,
+        1065
+      ],
+      "collision_cells": 0,
+      "valid_cells": 297,
+      "foreground_mass": 43.2156867980957,
+      "positive_binary": 0.2348223477602005,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 52,
+      "key": "2fa825765c35128d|2|0",
+      "image_id": "2fa825765c35128d",
+      "crop_box": [
+        254,
+        264,
+        647,
+        451
+      ],
+      "hw": [
+        12,
+        24
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 101,
+      "weak_negative_cells": 187,
+      "foreground_fraction": 0.25522875785827637,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3978,
+        4750,
+        2295
+      ],
+      "collision_cells": 0,
+      "valid_cells": 357,
+      "foreground_mass": 51.588233947753906,
+      "positive_binary": 0.25522875785827637,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 53,
+      "key": "7bec7540f966e2ef|33|0",
+      "image_id": "7bec7540f966e2ef",
+      "crop_box": [
+        496,
+        588,
+        834,
+        736
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 130,
+      "weak_negative_cells": 145,
+      "foreground_fraction": 0.27739036083221436,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3685,
+        831,
+        729,
+        1757,
+        919,
+        1594,
+        906,
+        1436,
+        1241
+      ],
+      "collision_cells": 0,
+      "valid_cells": 410,
+      "foreground_mass": 52.87843322753906,
+      "positive_binary": 0.27739036083221436,
+      "glyph_nonzero_classes": 32
+    },
+    {
+      "index": 54,
+      "key": "f58187ee441aa058|4|0",
+      "image_id": "f58187ee441aa058",
+      "crop_box": [
+        510,
+        402,
+        815,
+        767
+      ],
+      "hw": [
+        18,
+        15
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 107,
+      "weak_negative_cells": 163,
+      "foreground_fraction": 0.2973710894584656,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3521,
+        6055
+      ],
+      "collision_cells": 0,
+      "valid_cells": 385,
+      "foreground_mass": 43.69020080566406,
+      "positive_binary": 0.2973710894584656,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 55,
+      "key": "59ee1c5e20867442|33|0",
+      "image_id": "59ee1c5e20867442",
+      "crop_box": [
+        112,
+        428,
+        679,
+        857
+      ],
+      "hw": [
+        15,
+        20
+      ],
+      "matched_polygons": 40,
+      "positive_cells": 136,
+      "weak_negative_cells": 164,
+      "foreground_fraction": 0.248196080327034,
+      "supported_words": 40,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        24,
+        148,
+        236,
+        1417,
+        142,
+        403,
+        97,
+        343,
+        131,
+        203,
+        77,
+        89,
+        60,
+        138,
+        72,
+        92,
+        93,
+        129,
+        85,
+        168,
+        73,
+        153,
+        145,
+        3449,
+        64,
+        150,
+        84,
+        146,
+        54,
+        187,
+        67,
+        32,
+        43,
+        60,
+        409,
+        479,
+        147,
+        149,
+        105,
+        94
+      ],
+      "collision_cells": 0,
+      "valid_cells": 427,
+      "foreground_mass": 36.25490188598633,
+      "positive_binary": 0.248196080327034,
+      "glyph_nonzero_classes": 47
+    },
+    {
+      "index": 56,
+      "key": "d9eb0b985e62ddce|61|0",
+      "image_id": "d9eb0b985e62ddce",
+      "crop_box": [
+        290,
+        317,
+        360,
+        388
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 98,
+      "weak_negative_cells": 174,
+      "foreground_fraction": 0.28497692942619324,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5398,
+        5636
+      ],
+      "collision_cells": 0,
+      "valid_cells": 357,
+      "foreground_mass": 50.61961364746094,
+      "positive_binary": 0.28497692942619324,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 57,
+      "key": "bbb9319e02ea8577|23|0",
+      "image_id": "bbb9319e02ea8577",
+      "crop_box": [
+        567,
+        527,
+        919,
+        733
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 98,
+      "weak_negative_cells": 175,
+      "foreground_fraction": 0.2508080303668976,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1106,
+        833,
+        394,
+        432,
+        306,
+        4626
+      ],
+      "collision_cells": 0,
+      "valid_cells": 340,
+      "foreground_mass": 32.70587921142578,
+      "positive_binary": 0.2508080303668976,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 58,
+      "key": "0c5962d4903a2faf|12|0",
+      "image_id": "0c5962d4903a2faf",
+      "crop_box": [
+        0,
+        524,
+        559,
+        739
+      ],
+      "hw": [
+        10,
+        26
+      ],
+      "matched_polygons": 15,
+      "positive_cells": 172,
+      "weak_negative_cells": 88,
+      "foreground_fraction": 0.46568629145622253,
+      "supported_words": 14,
+      "unsupported": {
+        "\u00da": 1
+      },
+      "visible_pixels_per_word": [
+        678,
+        2068,
+        220,
+        1351,
+        934,
+        774,
+        2965,
+        952,
+        1688,
+        874,
+        1167,
+        2120,
+        743,
+        80
+      ],
+      "collision_cells": 0,
+      "valid_cells": 547,
+      "foreground_mass": 69.01176452636719,
+      "positive_binary": 0.46568629145622253,
+      "glyph_nonzero_classes": 17
+    },
+    {
+      "index": 59,
+      "key": "554b586879fe1a59|5|0",
+      "image_id": "554b586879fe1a59",
+      "crop_box": [
+        839,
+        8,
+        933,
+        92
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 34,
+      "weak_negative_cells": 238,
+      "foreground_fraction": 0.08447232097387314,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1330,
+        768
+      ],
+      "collision_cells": 0,
+      "valid_cells": 117,
+      "foreground_mass": 8.458824157714844,
+      "positive_binary": 0.08447232097387314,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 60,
+      "key": "5a9220c338950a99|19|0",
+      "image_id": "5a9220c338950a99",
+      "crop_box": [
+        582,
+        290,
+        658,
+        332
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 69,
+      "weak_negative_cells": 195,
+      "foreground_fraction": 0.18247176706790924,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3576,
+        2825,
+        2048
+      ],
+      "collision_cells": 0,
+      "valid_cells": 239,
+      "foreground_mass": 38.811767578125,
+      "positive_binary": 0.18247176706790924,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 61,
+      "key": "6598b3b3b68fe255|6|0",
+      "image_id": "6598b3b3b68fe255",
+      "crop_box": [
+        323,
+        365,
+        463,
+        458
+      ],
+      "hw": [
+        14,
+        20
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 82,
+      "weak_negative_cells": 198,
+      "foreground_fraction": 0.19606442749500275,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2482,
+        1189
+      ],
+      "collision_cells": 0,
+      "valid_cells": 275,
+      "foreground_mass": 16.721569061279297,
+      "positive_binary": 0.19606442749500275,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 62,
+      "key": "435886291669c5c9|28|0",
+      "image_id": "435886291669c5c9",
+      "crop_box": [
+        477,
+        234,
+        599,
+        431
+      ],
+      "hw": [
+        21,
+        13
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 8,
+      "weak_negative_cells": 265,
+      "foreground_fraction": 0.012942614033818245,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        38,
+        70
+      ],
+      "collision_cells": 0,
+      "valid_cells": 30,
+      "foreground_mass": 0.30588236451148987,
+      "positive_binary": 0.012942614033818245,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 63,
+      "key": "ad432e7b1ba62833|0|0",
+      "image_id": "ad432e7b1ba62833",
+      "crop_box": [
+        320,
+        440,
+        668,
+        542
+      ],
+      "hw": [
+        9,
+        30
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 16,
+      "weak_negative_cells": 254,
+      "foreground_fraction": 0.02827886864542961,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        928,
+        305,
+        71,
+        191
+      ],
+      "collision_cells": 0,
+      "valid_cells": 38,
+      "foreground_mass": 4.992157459259033,
+      "positive_binary": 0.02827886864542961,
+      "glyph_nonzero_classes": 19
+    },
+    {
+      "index": 64,
+      "key": "752df9bf6937c60c|5|0",
+      "image_id": "752df9bf6937c60c",
+      "crop_box": [
+        847,
+        38,
+        1024,
+        311
+      ],
+      "hw": [
+        20,
+        13
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 37,
+      "weak_negative_cells": 223,
+      "foreground_fraction": 0.08282051235437393,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1536,
+        1625,
+        304
+      ],
+      "collision_cells": 0,
+      "valid_cells": 113,
+      "foreground_mass": 13.435295104980469,
+      "positive_binary": 0.08282051235437393,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 65,
+      "key": "e81c7c67a472ffd6|0|0",
+      "image_id": "e81c7c67a472ffd6",
+      "crop_box": [
+        0,
+        0,
+        873,
+        566
+      ],
+      "hw": [
+        18,
+        28
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 14,
+      "weak_negative_cells": 490,
+      "foreground_fraction": 0.00819327775388956,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        308,
+        34,
+        75,
+        126,
+        484,
+        100
+      ],
+      "collision_cells": 0,
+      "valid_cells": 36,
+      "foreground_mass": 3.925490379333496,
+      "positive_binary": 0.00819327775388956,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 66,
+      "key": "696c31a0eade6ddc|153|0",
+      "image_id": "696c31a0eade6ddc",
+      "crop_box": [
+        518,
+        232,
+        1001,
+        356
+      ],
+      "hw": [
+        9,
+        32
+      ],
+      "matched_polygons": 19,
+      "positive_cells": 110,
+      "weak_negative_cells": 178,
+      "foreground_fraction": 0.1660403162240982,
+      "supported_words": 19,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        235,
+        680,
+        278,
+        237,
+        246,
+        246,
+        246,
+        332,
+        1013,
+        1041,
+        223,
+        246,
+        524,
+        359,
+        727,
+        187,
+        363,
+        665,
+        267
+      ],
+      "collision_cells": 0,
+      "valid_cells": 307,
+      "foreground_mass": 30.22745132446289,
+      "positive_binary": 0.1660403162240982,
+      "glyph_nonzero_classes": 32
+    },
+    {
+      "index": 67,
+      "key": "54542dbf61b58837|0|0",
+      "image_id": "54542dbf61b58837",
+      "crop_box": [
+        0,
+        68,
+        664,
+        286
+      ],
+      "hw": [
+        10,
+        28
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 135,
+      "weak_negative_cells": 145,
+      "foreground_fraction": 0.3903501629829407,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        18777,
+        86
+      ],
+      "collision_cells": 0,
+      "valid_cells": 479,
+      "foreground_mass": 89.26666259765625,
+      "positive_binary": 0.3903501629829407,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 68,
+      "key": "1f8b514ae008ddcd|5|0",
+      "image_id": "1f8b514ae008ddcd",
+      "crop_box": [
+        273,
+        237,
+        513,
+        323
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 133,
+      "weak_negative_cells": 137,
+      "foreground_fraction": 0.3769208490848541,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        11893
+      ],
+      "collision_cells": 0,
+      "valid_cells": 470,
+      "foreground_mass": 56.40784454345703,
+      "positive_binary": 0.3769208490848541,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 69,
+      "key": "5b1a6168ea986c55|6|0",
+      "image_id": "5b1a6168ea986c55",
+      "crop_box": [
+        269,
+        0,
+        816,
+        537
+      ],
+      "hw": [
+        19,
+        20
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 7,
+      "weak_negative_cells": 373,
+      "foreground_fraction": 0.002703818492591381,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        44,
+        20,
+        37,
+        16,
+        22,
+        35,
+        33,
+        21,
+        31
+      ],
+      "collision_cells": 0,
+      "valid_cells": 15,
+      "foreground_mass": 0.6745098829269409,
+      "positive_binary": 0.002703818492591381,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 70,
+      "key": "0bd5c229a64baea8|25|0",
+      "image_id": "0bd5c229a64baea8",
+      "crop_box": [
+        514,
+        230,
+        683,
+        273
+      ],
+      "hw": [
+        9,
+        32
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 15,
+      "weak_negative_cells": 273,
+      "foreground_fraction": 0.031059371307492256,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1478
+      ],
+      "collision_cells": 0,
+      "valid_cells": 48,
+      "foreground_mass": 6.262745380401611,
+      "positive_binary": 0.031059371307492256,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 71,
+      "key": "fb68ed43ad35da94|64|0",
+      "image_id": "fb68ed43ad35da94",
+      "crop_box": [
+        583,
+        322,
+        749,
+        396
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 11,
+      "positive_cells": 141,
+      "weak_negative_cells": 123,
+      "foreground_fraction": 0.4259358048439026,
+      "supported_words": 11,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        803,
+        1908,
+        1330,
+        2240,
+        2963,
+        497,
+        3794,
+        537,
+        2034,
+        999,
+        2428
+      ],
+      "collision_cells": 0,
+      "valid_cells": 508,
+      "foreground_mass": 79.3176498413086,
+      "positive_binary": 0.4259358048439026,
+      "glyph_nonzero_classes": 22
+    },
+    {
+      "index": 72,
+      "key": "eeb21b5edaee7d34|2|0",
+      "image_id": "eeb21b5edaee7d34",
+      "crop_box": [
+        236,
+        404,
+        364,
+        610
+      ],
+      "hw": [
+        21,
+        13
+      ],
+      "matched_polygons": 7,
+      "positive_cells": 56,
+      "weak_negative_cells": 217,
+      "foreground_fraction": 0.10002154856920242,
+      "supported_words": 7,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        508,
+        522,
+        467,
+        463,
+        1375,
+        349,
+        440
+      ],
+      "collision_cells": 0,
+      "valid_cells": 161,
+      "foreground_mass": 16.086275100708008,
+      "positive_binary": 0.10002154856920242,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 73,
+      "key": "4f6dd92434b041b0|3|0",
+      "image_id": "4f6dd92434b041b0",
+      "crop_box": [
+        720,
+        362,
+        774,
+        496
+      ],
+      "hw": [
+        26,
+        11
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 93,
+      "weak_negative_cells": 193,
+      "foreground_fraction": 0.289249986410141,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2929,
+        4006
+      ],
+      "collision_cells": 0,
+      "valid_cells": 346,
+      "foreground_mass": 32.290199279785156,
+      "positive_binary": 0.289249986410141,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 74,
+      "key": "5ddd2a8a3c2328d6|1|0",
+      "image_id": "5ddd2a8a3c2328d6",
+      "crop_box": [
+        0,
+        137,
+        211,
+        254
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 67,
+      "weak_negative_cells": 197,
+      "foreground_fraction": 0.17904040217399597,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5577
+      ],
+      "collision_cells": 0,
+      "valid_cells": 235,
+      "foreground_mass": 25.99608039855957,
+      "positive_binary": 0.17904040217399597,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 75,
+      "key": "3b436b3de9fbc7b1|0|0",
+      "image_id": "3b436b3de9fbc7b1",
+      "crop_box": [
+        529,
+        332,
+        766,
+        493
+      ],
+      "hw": [
+        14,
+        20
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 127,
+      "weak_negative_cells": 153,
+      "foreground_fraction": 0.33561626076698303,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        7843,
+        2185
+      ],
+      "collision_cells": 0,
+      "valid_cells": 440,
+      "foreground_mass": 45.84706115722656,
+      "positive_binary": 0.33561626076698303,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 76,
+      "key": "4d8a6f7a7a4d0d49|6|0",
+      "image_id": "4d8a6f7a7a4d0d49",
+      "crop_box": [
+        0,
+        80,
+        819,
+        177
+      ],
+      "hw": [
+        6,
+        47
+      ],
+      "matched_polygons": 8,
+      "positive_cells": 18,
+      "weak_negative_cells": 264,
+      "foreground_fraction": 0.027895981445908546,
+      "supported_words": 8,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        92,
+        279,
+        188,
+        458,
+        107,
+        368,
+        66,
+        134
+      ],
+      "collision_cells": 0,
+      "valid_cells": 58,
+      "foreground_mass": 5.1215691566467285,
+      "positive_binary": 0.027895981445908546,
+      "glyph_nonzero_classes": 19
+    },
+    {
+      "index": 77,
+      "key": "0feec0ac441f639b|2|0",
+      "image_id": "0feec0ac441f639b",
+      "crop_box": [
+        277,
+        259,
+        350,
+        315
+      ],
+      "hw": [
+        15,
+        19
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 82,
+      "weak_negative_cells": 203,
+      "foreground_fraction": 0.21386997401714325,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6092
+      ],
+      "collision_cells": 0,
+      "valid_cells": 287,
+      "foreground_mass": 28.137256622314453,
+      "positive_binary": 0.21386997401714325,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 78,
+      "key": "e8152d41bbea1330|1|0",
+      "image_id": "e8152d41bbea1330",
+      "crop_box": [
+        213,
+        342,
+        308,
+        428
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 104,
+      "weak_negative_cells": 168,
+      "foreground_fraction": 0.29620814323425293,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        7386
+      ],
+      "collision_cells": 0,
+      "valid_cells": 361,
+      "foreground_mass": 33.91764831542969,
+      "positive_binary": 0.29620814323425293,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 79,
+      "key": "9b231d782b76cb42|1|0",
+      "image_id": "9b231d782b76cb42",
+      "crop_box": [
+        378,
+        216,
+        657,
+        261
+      ],
+      "hw": [
+        7,
+        40
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 30,
+      "weak_negative_cells": 250,
+      "foreground_fraction": 0.0532492995262146,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1095,
+        984,
+        387
+      ],
+      "collision_cells": 0,
+      "valid_cells": 90,
+      "foreground_mass": 9.937255859375,
+      "positive_binary": 0.0532492995262146,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 80,
+      "key": "7dcbec51837ac092|16|0",
+      "image_id": "7dcbec51837ac092",
+      "crop_box": [
+        298,
+        402,
+        536,
+        470
+      ],
+      "hw": [
+        9,
+        30
+      ],
+      "matched_polygons": 7,
+      "positive_cells": 114,
+      "weak_negative_cells": 156,
+      "foreground_fraction": 0.3005519211292267,
+      "supported_words": 7,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1224,
+        1956,
+        1316,
+        1150,
+        2208,
+        1823,
+        787
+      ],
+      "collision_cells": 0,
+      "valid_cells": 384,
+      "foreground_mass": 41.03529357910156,
+      "positive_binary": 0.3005519211292267,
+      "glyph_nonzero_classes": 20
+    },
+    {
+      "index": 81,
+      "key": "76b8e21a1f2e157a|1|0",
+      "image_id": "76b8e21a1f2e157a",
+      "crop_box": [
+        288,
+        600,
+        357,
+        637
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 81,
+      "weak_negative_cells": 183,
+      "foreground_fraction": 0.2273470163345337,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8483
+      ],
+      "collision_cells": 0,
+      "valid_cells": 275,
+      "foreground_mass": 39.86274719238281,
+      "positive_binary": 0.2273470163345337,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 82,
+      "key": "e68def2a6f6882a1|2|0",
+      "image_id": "e68def2a6f6882a1",
+      "crop_box": [
+        253,
+        0,
+        422,
+        265
+      ],
+      "hw": [
+        21,
+        13
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 78,
+      "weak_negative_cells": 195,
+      "foreground_fraction": 0.19622208178043365,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1903
+      ],
+      "collision_cells": 0,
+      "valid_cells": 261,
+      "foreground_mass": 8.333333969116211,
+      "positive_binary": 0.19622208178043365,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 83,
+      "key": "05aa4aa13ef48c3e|11|0",
+      "image_id": "05aa4aa13ef48c3e",
+      "crop_box": [
+        414,
+        365,
+        878,
+        460
+      ],
+      "hw": [
+        8,
+        36
+      ],
+      "matched_polygons": 8,
+      "positive_cells": 74,
+      "weak_negative_cells": 214,
+      "foreground_fraction": 0.17762799561023712,
+      "supported_words": 8,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1320,
+        533,
+        50,
+        583,
+        544,
+        446,
+        367,
+        304
+      ],
+      "collision_cells": 0,
+      "valid_cells": 249,
+      "foreground_mass": 13.560785293579102,
+      "positive_binary": 0.17762799561023712,
+      "glyph_nonzero_classes": 25
+    },
+    {
+      "index": 84,
+      "key": "9ff0395349176d02|26|0",
+      "image_id": "9ff0395349176d02",
+      "crop_box": [
+        347,
+        223,
+        614,
+        280
+      ],
+      "hw": [
+        8,
+        35
+      ],
+      "matched_polygons": 11,
+      "positive_cells": 93,
+      "weak_negative_cells": 187,
+      "foreground_fraction": 0.21715685725212097,
+      "supported_words": 11,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        212,
+        387,
+        305,
+        422,
+        1395,
+        632,
+        1610,
+        2133,
+        834,
+        805,
+        1185
+      ],
+      "collision_cells": 0,
+      "valid_cells": 317,
+      "foreground_mass": 39.478431701660156,
+      "positive_binary": 0.21715685725212097,
+      "glyph_nonzero_classes": 24
+    },
+    {
+      "index": 85,
+      "key": "74349608d077f8d8|7|0",
+      "image_id": "74349608d077f8d8",
+      "crop_box": [
+        0,
+        533,
+        354,
+        621
+      ],
+      "hw": [
+        8,
+        33
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 23,
+      "weak_negative_cells": 241,
+      "foreground_fraction": 0.030124777927994728,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        165,
+        574,
+        165,
+        578
+      ],
+      "collision_cells": 0,
+      "valid_cells": 53,
+      "foreground_mass": 5.203921794891357,
+      "positive_binary": 0.030124777927994728,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 86,
+      "key": "2e0f367bd1094a8f|52|0",
+      "image_id": "2e0f367bd1094a8f",
+      "crop_box": [
+        325,
+        713,
+        804,
+        791
+      ],
+      "hw": [
+        7,
+        40
+      ],
+      "matched_polygons": 7,
+      "positive_cells": 75,
+      "weak_negative_cells": 205,
+      "foreground_fraction": 0.17973390221595764,
+      "supported_words": 7,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1213,
+        1302,
+        370,
+        2824,
+        1108,
+        818,
+        920
+      ],
+      "collision_cells": 0,
+      "valid_cells": 268,
+      "foreground_mass": 33.87059020996094,
+      "positive_binary": 0.17973390221595764,
+      "glyph_nonzero_classes": 26
+    },
+    {
+      "index": 87,
+      "key": "aa61c1e216b100cf|2|0",
+      "image_id": "aa61c1e216b100cf",
+      "crop_box": [
+        193,
+        619,
+        525,
+        715
+      ],
+      "hw": [
+        9,
+        30
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 141,
+      "weak_negative_cells": 129,
+      "foreground_fraction": 0.4064342975616455,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        9255,
+        3388
+      ],
+      "collision_cells": 0,
+      "valid_cells": 493,
+      "foreground_mass": 57.12549591064453,
+      "positive_binary": 0.4064342975616455,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 88,
+      "key": "9fc21baf6f172743|0|0",
+      "image_id": "9fc21baf6f172743",
+      "crop_box": [
+        305,
+        146,
+        434,
+        540
+      ],
+      "hw": [
+        28,
+        10
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 28,
+      "weak_negative_cells": 252,
+      "foreground_fraction": 0.04481792822480202,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        389
+      ],
+      "collision_cells": 0,
+      "valid_cells": 78,
+      "foreground_mass": 1.5137255191802979,
+      "positive_binary": 0.04481792822480202,
+      "glyph_nonzero_classes": 1
+    },
+    {
+      "index": 89,
+      "key": "9b28ac88915abab7|1|0",
+      "image_id": "9b28ac88915abab7",
+      "crop_box": [
+        371,
+        491,
+        988,
+        663
+      ],
+      "hw": [
+        9,
+        31
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 14,
+      "weak_negative_cells": 265,
+      "foreground_fraction": 0.017527585849165916,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        459,
+        478
+      ],
+      "collision_cells": 0,
+      "valid_cells": 31,
+      "foreground_mass": 3.447058916091919,
+      "positive_binary": 0.017527585849165916,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 90,
+      "key": "3724bbc976e3be7b|0|0",
+      "image_id": "3724bbc976e3be7b",
+      "crop_box": [
+        441,
+        119,
+        526,
+        439
+      ],
+      "hw": [
+        32,
+        9
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 28,
+      "weak_negative_cells": 260,
+      "foreground_fraction": 0.05212418735027313,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        250
+      ],
+      "collision_cells": 0,
+      "valid_cells": 82,
+      "foreground_mass": 0.729411780834198,
+      "positive_binary": 0.05212418735027313,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 91,
+      "key": "109a2065c3ec4ac2|4|0",
+      "image_id": "109a2065c3ec4ac2",
+      "crop_box": [
+        269,
+        445,
+        626,
+        571
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 24,
+      "weak_negative_cells": 246,
+      "foreground_fraction": 0.0609295591711998,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1588,
+        1128
+      ],
+      "collision_cells": 0,
+      "valid_cells": 81,
+      "foreground_mass": 10.580391883850098,
+      "positive_binary": 0.0609295591711998,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 92,
+      "key": "db8b95d1f2a672a1|3|0",
+      "image_id": "db8b95d1f2a672a1",
+      "crop_box": [
+        603,
+        545,
+        737,
+        651
+      ],
+      "hw": [
+        15,
+        18
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 97,
+      "weak_negative_cells": 173,
+      "foreground_fraction": 0.2793028652667999,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        14896
+      ],
+      "collision_cells": 0,
+      "valid_cells": 343,
+      "foreground_mass": 73.04705810546875,
+      "positive_binary": 0.2793028652667999,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 93,
+      "key": "84192cd6a6a85d4a|33|0",
+      "image_id": "84192cd6a6a85d4a",
+      "crop_box": [
+        545,
+        0,
+        978,
+        45
+      ],
+      "hw": [
+        6,
+        50
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 207,
+      "weak_negative_cells": 93,
+      "foreground_fraction": 0.6143529415130615,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6712,
+        19860
+      ],
+      "collision_cells": 0,
+      "valid_cells": 798,
+      "foreground_mass": 123.75294494628906,
+      "positive_binary": 0.6143529415130615,
+      "glyph_nonzero_classes": 13
+    },
+    {
+      "index": 94,
+      "key": "d0a2b2c232a90c75|2|0",
+      "image_id": "d0a2b2c232a90c75",
+      "crop_box": [
+        49,
+        638,
+        613,
+        762
+      ],
+      "hw": [
+        8,
+        35
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 102,
+      "weak_negative_cells": 178,
+      "foreground_fraction": 0.3233753740787506,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        14629
+      ],
+      "collision_cells": 0,
+      "valid_cells": 396,
+      "foreground_mass": 68.92156982421875,
+      "positive_binary": 0.3233753740787506,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 95,
+      "key": "fef3c43e1f355ce3|1|0",
+      "image_id": "fef3c43e1f355ce3",
+      "crop_box": [
+        294,
+        728,
+        378,
+        768
+      ],
+      "hw": [
+        12,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 24,
+      "weak_negative_cells": 264,
+      "foreground_fraction": 0.062268514186143875,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2431
+      ],
+      "collision_cells": 0,
+      "valid_cells": 88,
+      "foreground_mass": 11.188234329223633,
+      "positive_binary": 0.062268514186143875,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 96,
+      "key": "87165389942bce3a|10|0",
+      "image_id": "87165389942bce3a",
+      "crop_box": [
+        0,
+        566,
+        329,
+        1024
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 12,
+      "positive_cells": 54,
+      "weak_negative_cells": 212,
+      "foreground_fraction": 0.08478549867868423,
+      "supported_words": 11,
+      "unsupported": {
+        "\u00e7": 1,
+        "\u0101": 1
+      },
+      "visible_pixels_per_word": [
+        753,
+        125,
+        156,
+        803,
+        1189,
+        315,
+        219,
+        234,
+        92,
+        135,
+        59
+      ],
+      "collision_cells": 0,
+      "valid_cells": 130,
+      "foreground_mass": 14.149020195007324,
+      "positive_binary": 0.08478549867868423,
+      "glyph_nonzero_classes": 33
+    },
+    {
+      "index": 97,
+      "key": "8005974a6a6f8614|18|0",
+      "image_id": "8005974a6a6f8614",
+      "crop_box": [
+        484,
+        557,
+        508,
+        594
+      ],
+      "hw": [
+        20,
+        13
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 88,
+      "weak_negative_cells": 172,
+      "foreground_fraction": 0.26346907019615173,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        13058
+      ],
+      "collision_cells": 0,
+      "valid_cells": 315,
+      "foreground_mass": 62.349021911621094,
+      "positive_binary": 0.26346907019615173,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 98,
+      "key": "68cd5f790d0811c6|5|0",
+      "image_id": "68cd5f790d0811c6",
+      "crop_box": [
+        645,
+        302,
+        689,
+        394
+      ],
+      "hw": [
+        24,
+        12
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 47,
+      "weak_negative_cells": 241,
+      "foreground_fraction": 0.11555010825395584,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6755
+      ],
+      "collision_cells": 0,
+      "valid_cells": 161,
+      "foreground_mass": 32.039215087890625,
+      "positive_binary": 0.11555010825395584,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 99,
+      "key": "703e50e6df3705d8|26|0",
+      "image_id": "703e50e6df3705d8",
+      "crop_box": [
+        510,
+        415,
+        603,
+        514
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 67,
+      "weak_negative_cells": 205,
+      "foreground_fraction": 0.16071222722530365,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        753,
+        3347,
+        2009
+      ],
+      "collision_cells": 0,
+      "valid_cells": 218,
+      "foreground_mass": 26.384313583374023,
+      "positive_binary": 0.16071222722530365,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 100,
+      "key": "00b5d92b79a7990f|1|0",
+      "image_id": "00b5d92b79a7990f",
+      "crop_box": [
+        693,
+        300,
+        763,
+        373
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 133,
+      "weak_negative_cells": 139,
+      "foreground_fraction": 0.393094003200531,
+      "supported_words": 0,
+      "unsupported": {
+        "\u0113": 1
+      },
+      "visible_pixels_per_word": [],
+      "collision_cells": 0,
+      "valid_cells": 0,
+      "foreground_mass": 0.0,
+      "positive_binary": 0.393094003200531,
+      "glyph_nonzero_classes": 0
+    },
+    {
+      "index": 101,
+      "key": "0c3c419136cdd795|87|0",
+      "image_id": "0c3c419136cdd795",
+      "crop_box": [
+        560,
+        115,
+        630,
+        146
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 43,
+      "weak_negative_cells": 232,
+      "foreground_fraction": 0.12265240401029587,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5958
+      ],
+      "collision_cells": 0,
+      "valid_cells": 166,
+      "foreground_mass": 27.929410934448242,
+      "positive_binary": 0.12265240401029587,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 102,
+      "key": "19e041bc0fe1bda2|2|0",
+      "image_id": "19e041bc0fe1bda2",
+      "crop_box": [
+        464,
+        11,
+        669,
+        104
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 31,
+      "weak_negative_cells": 233,
+      "foreground_fraction": 0.06476530432701111,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3597
+      ],
+      "collision_cells": 0,
+      "valid_cells": 94,
+      "foreground_mass": 16.309803009033203,
+      "positive_binary": 0.06476530432701111,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 103,
+      "key": "14e2fb0542e9871f|4|0",
+      "image_id": "14e2fb0542e9871f",
+      "crop_box": [
+        35,
+        500,
+        244,
+        670
+      ],
+      "hw": [
+        15,
+        18
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 49,
+      "weak_negative_cells": 221,
+      "foreground_fraction": 0.09067538380622864,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        750,
+        387,
+        538,
+        524,
+        844,
+        287
+      ],
+      "collision_cells": 0,
+      "valid_cells": 148,
+      "foreground_mass": 13.819608688354492,
+      "positive_binary": 0.09067538380622864,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 104,
+      "key": "3fef1c2bd0a2d187|20|0",
+      "image_id": "3fef1c2bd0a2d187",
+      "crop_box": [
+        645,
+        330,
+        777,
+        392
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 83,
+      "weak_negative_cells": 181,
+      "foreground_fraction": 0.2758467197418213,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        9064,
+        3657
+      ],
+      "collision_cells": 1,
+      "valid_cells": 304,
+      "foreground_mass": 55.58823776245117,
+      "positive_binary": 0.2758467197418213,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 105,
+      "key": "282ba28d15ae9be5|14|0",
+      "image_id": "282ba28d15ae9be5",
+      "crop_box": [
+        201,
+        173,
+        509,
+        208
+      ],
+      "hw": [
+        6,
+        48
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 215,
+      "weak_negative_cells": 73,
+      "foreground_fraction": 0.5561274290084839,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2508,
+        12830,
+        7506
+      ],
+      "collision_cells": 0,
+      "valid_cells": 757,
+      "foreground_mass": 105.17647552490234,
+      "positive_binary": 0.5561274290084839,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 106,
+      "key": "03eaeff92c411541|1|0",
+      "image_id": "03eaeff92c411541",
+      "crop_box": [
+        370,
+        119,
+        1024,
+        477
+      ],
+      "hw": [
+        13,
+        23
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 16,
+      "weak_negative_cells": 283,
+      "foreground_fraction": 0.028303496539592743,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        463,
+        1073
+      ],
+      "collision_cells": 0,
+      "valid_cells": 50,
+      "foreground_mass": 6.3098039627075195,
+      "positive_binary": 0.028303496539592743,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 107,
+      "key": "4881f3c37274006e|2|0",
+      "image_id": "4881f3c37274006e",
+      "crop_box": [
+        138,
+        227,
+        763,
+        877
+      ],
+      "hw": [
+        23,
+        22
+      ],
+      "matched_polygons": 13,
+      "positive_cells": 114,
+      "weak_negative_cells": 392,
+      "foreground_fraction": 0.1247539296746254,
+      "supported_words": 13,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        148,
+        1290,
+        577,
+        568,
+        393,
+        81,
+        592,
+        593,
+        347,
+        618,
+        802,
+        244,
+        34
+      ],
+      "collision_cells": 0,
+      "valid_cells": 358,
+      "foreground_mass": 23.741178512573242,
+      "positive_binary": 0.1247539296746254,
+      "glyph_nonzero_classes": 22
+    },
+    {
+      "index": 108,
+      "key": "00a2ac61646c039e|3|0",
+      "image_id": "00a2ac61646c039e",
+      "crop_box": [
+        75,
+        312,
+        150,
+        539
+      ],
+      "hw": [
+        28,
+        10
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 35,
+      "weak_negative_cells": 245,
+      "foreground_fraction": 0.06952381134033203,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3449
+      ],
+      "collision_cells": 0,
+      "valid_cells": 104,
+      "foreground_mass": 15.247058868408203,
+      "positive_binary": 0.06952381134033203,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 109,
+      "key": "410af52c01a0e198|1|0",
+      "image_id": "410af52c01a0e198",
+      "crop_box": [
+        193,
+        426,
+        406,
+        514
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 12,
+      "weak_negative_cells": 263,
+      "foreground_fraction": 0.0228306595236063,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1007
+      ],
+      "collision_cells": 0,
+      "valid_cells": 36,
+      "foreground_mass": 3.6588237285614014,
+      "positive_binary": 0.0228306595236063,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 110,
+      "key": "74fd0d0f3873b0d6|0|0",
+      "image_id": "74fd0d0f3873b0d6",
+      "crop_box": [
+        248,
+        352,
+        499,
+        475
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 38,
+      "weak_negative_cells": 238,
+      "foreground_fraction": 0.07026144117116928,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        549,
+        523,
+        484,
+        1467
+      ],
+      "collision_cells": 0,
+      "valid_cells": 113,
+      "foreground_mass": 13.09019660949707,
+      "positive_binary": 0.07026144117116928,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 111,
+      "key": "0081a04e410013db|12|0",
+      "image_id": "0081a04e410013db",
+      "crop_box": [
+        312,
+        409,
+        472,
+        502
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 139,
+      "weak_negative_cells": 134,
+      "foreground_fraction": 0.3882640302181244,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1833,
+        8337,
+        2983,
+        3595
+      ],
+      "collision_cells": 0,
+      "valid_cells": 496,
+      "foreground_mass": 76.87451171875,
+      "positive_binary": 0.3882640302181244,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 112,
+      "key": "2d0e90e76634eea5|1|0",
+      "image_id": "2d0e90e76634eea5",
+      "crop_box": [
+        276,
+        313,
+        605,
+        498
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 19,
+      "weak_negative_cells": 245,
+      "foreground_fraction": 0.03149138018488884,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1420,
+        604
+      ],
+      "collision_cells": 0,
+      "valid_cells": 52,
+      "foreground_mass": 8.65882396697998,
+      "positive_binary": 0.03149138018488884,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 113,
+      "key": "10ed478d65439088|0|0",
+      "image_id": "10ed478d65439088",
+      "crop_box": [
+        367,
+        144,
+        462,
+        741
+      ],
+      "hw": [
+        41,
+        7
+      ],
+      "matched_polygons": 8,
+      "positive_cells": 99,
+      "weak_negative_cells": 188,
+      "foreground_fraction": 0.2342829704284668,
+      "supported_words": 8,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        560,
+        113,
+        553,
+        123,
+        61,
+        4458,
+        153,
+        66
+      ],
+      "collision_cells": 0,
+      "valid_cells": 340,
+      "foreground_mass": 27.152942657470703,
+      "positive_binary": 0.2342829704284668,
+      "glyph_nonzero_classes": 16
+    },
+    {
+      "index": 114,
+      "key": "fca5dedc77e53883|2|0",
+      "image_id": "fca5dedc77e53883",
+      "crop_box": [
+        624,
+        312,
+        846,
+        420
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 117,
+      "weak_negative_cells": 159,
+      "foreground_fraction": 0.399161696434021,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        16551,
+        2669,
+        1734
+      ],
+      "collision_cells": 0,
+      "valid_cells": 455,
+      "foreground_mass": 95.86275482177734,
+      "positive_binary": 0.399161696434021,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 115,
+      "key": "6abde9213976b8c5|2|0",
+      "image_id": "6abde9213976b8c5",
+      "crop_box": [
+        459,
+        112,
+        708,
+        229
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 81,
+      "weak_negative_cells": 183,
+      "foreground_fraction": 0.18358588218688965,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        446,
+        2562,
+        1216
+      ],
+      "collision_cells": 0,
+      "valid_cells": 253,
+      "foreground_mass": 17.67058753967285,
+      "positive_binary": 0.18358588218688965,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 116,
+      "key": "b3b85daf3aa48327|3|0",
+      "image_id": "b3b85daf3aa48327",
+      "crop_box": [
+        194,
+        437,
+        418,
+        706
+      ],
+      "hw": [
+        18,
+        15
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 52,
+      "weak_negative_cells": 218,
+      "foreground_fraction": 0.09663036465644836,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        727,
+        471,
+        355,
+        1282,
+        1437
+      ],
+      "collision_cells": 0,
+      "valid_cells": 155,
+      "foreground_mass": 16.937255859375,
+      "positive_binary": 0.09663036465644836,
+      "glyph_nonzero_classes": 13
+    },
+    {
+      "index": 117,
+      "key": "4b2098457e0b29f8|18|0",
+      "image_id": "4b2098457e0b29f8",
+      "crop_box": [
+        491,
+        282,
+        661,
+        362
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 216,
+      "weak_negative_cells": 48,
+      "foreground_fraction": 0.7258021831512451,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2518,
+        4586,
+        11531,
+        9046
+      ],
+      "collision_cells": 0,
+      "valid_cells": 832,
+      "foreground_mass": 127.10980224609375,
+      "positive_binary": 0.7258021831512451,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 118,
+      "key": "f59790fd9d988c30|35|0",
+      "image_id": "f59790fd9d988c30",
+      "crop_box": [
+        277,
+        240,
+        334,
+        318
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 77,
+      "weak_negative_cells": 189,
+      "foreground_fraction": 0.21245762705802917,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5479,
+        6230
+      ],
+      "collision_cells": 0,
+      "valid_cells": 267,
+      "foreground_mass": 54.21961212158203,
+      "positive_binary": 0.21245762705802917,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 119,
+      "key": "7c6d0b771edd60e2|8|0",
+      "image_id": "7c6d0b771edd60e2",
+      "crop_box": [
+        396,
+        63,
+        960,
+        251
+      ],
+      "hw": [
+        10,
+        28
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 108,
+      "weak_negative_cells": 172,
+      "foreground_fraction": 0.25873950123786926,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2369,
+        2280,
+        4369,
+        2397
+      ],
+      "collision_cells": 0,
+      "valid_cells": 330,
+      "foreground_mass": 49.56470489501953,
+      "positive_binary": 0.25873950123786926,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 120,
+      "key": "1d0f2f1cff2be4ab|1|0",
+      "image_id": "1d0f2f1cff2be4ab",
+      "crop_box": [
+        446,
+        945,
+        513,
+        981
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 99,
+      "weak_negative_cells": 165,
+      "foreground_fraction": 0.2825905978679657,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        12391
+      ],
+      "collision_cells": 0,
+      "valid_cells": 335,
+      "foreground_mass": 58.82745361328125,
+      "positive_binary": 0.2825905978679657,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 121,
+      "key": "ed097ac53de446ee|0|0",
+      "image_id": "ed097ac53de446ee",
+      "crop_box": [
+        0,
+        26,
+        754,
+        246
+      ],
+      "hw": [
+        9,
+        30
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 89,
+      "weak_negative_cells": 181,
+      "foreground_fraction": 0.24206243455410004,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        10570
+      ],
+      "collision_cells": 0,
+      "valid_cells": 312,
+      "foreground_mass": 48.60000228881836,
+      "positive_binary": 0.24206243455410004,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 122,
+      "key": "4417b915b0023888|1|0",
+      "image_id": "4417b915b0023888",
+      "crop_box": [
+        84,
+        127,
+        869,
+        447
+      ],
+      "hw": [
+        11,
+        28
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 188,
+      "weak_negative_cells": 120,
+      "foreground_fraction": 0.5400814414024353,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1569,
+        19257,
+        3448
+      ],
+      "collision_cells": 0,
+      "valid_cells": 708,
+      "foreground_mass": 113.27450561523438,
+      "positive_binary": 0.5400814414024353,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 123,
+      "key": "f787cf818d8943c4|3|0",
+      "image_id": "f787cf818d8943c4",
+      "crop_box": [
+        753,
+        624,
+        1024,
+        656
+      ],
+      "hw": [
+        6,
+        47
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 148,
+      "weak_negative_cells": 134,
+      "foreground_fraction": 0.38050341606140137,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1349,
+        6288,
+        9900
+      ],
+      "collision_cells": 0,
+      "valid_cells": 530,
+      "foreground_mass": 77.00784301757812,
+      "positive_binary": 0.38050341606140137,
+      "glyph_nonzero_classes": 18
+    },
+    {
+      "index": 124,
+      "key": "75f8b33dfdae8d2d|17|0",
+      "image_id": "75f8b33dfdae8d2d",
+      "crop_box": [
+        136,
+        317,
+        326,
+        547
+      ],
+      "hw": [
+        18,
+        15
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 128,
+      "weak_negative_cells": 142,
+      "foreground_fraction": 0.44117647409439087,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        15405,
+        336,
+        589
+      ],
+      "collision_cells": 2,
+      "valid_cells": 511,
+      "foreground_mass": 78.35293579101562,
+      "positive_binary": 0.44117647409439087,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 125,
+      "key": "01ab6b284642d087|0|0",
+      "image_id": "01ab6b284642d087",
+      "crop_box": [
+        89,
+        322,
+        861,
+        443
+      ],
+      "hw": [
+        7,
+        41
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 23,
+      "weak_negative_cells": 264,
+      "foreground_fraction": 0.04904010146856308,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2507
+      ],
+      "collision_cells": 0,
+      "valid_cells": 77,
+      "foreground_mass": 10.733333587646484,
+      "positive_binary": 0.04904010146856308,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 126,
+      "key": "13c7d6863f9902c3|4|0",
+      "image_id": "13c7d6863f9902c3",
+      "crop_box": [
+        427,
+        528,
+        1024,
+        806
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 77,
+      "weak_negative_cells": 187,
+      "foreground_fraction": 0.1880570501089096,
+      "supported_words": 1,
+      "unsupported": {
+        "\u2162": 1,
+        "\u2160": 1,
+        "\u2164": 1
+      },
+      "visible_pixels_per_word": [
+        1782
+      ],
+      "collision_cells": 0,
+      "valid_cells": 71,
+      "foreground_mass": 7.91372537612915,
+      "positive_binary": 0.1880570501089096,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 127,
+      "key": "26cc960478fdf78f|11|0",
+      "image_id": "26cc960478fdf78f",
+      "crop_box": [
+        225,
+        78,
+        312,
+        128
+      ],
+      "hw": [
+        13,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 112,
+      "weak_negative_cells": 174,
+      "foreground_fraction": 0.34443986415863037,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        17461
+      ],
+      "collision_cells": 0,
+      "valid_cells": 442,
+      "foreground_mass": 83.77255249023438,
+      "positive_binary": 0.34443986415863037,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 128,
+      "key": "d29ba6ff17c94d4d|5|0",
+      "image_id": "d29ba6ff17c94d4d",
+      "crop_box": [
+        550,
+        169,
+        618,
+        227
+      ],
+      "hw": [
+        15,
+        18
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 59,
+      "weak_negative_cells": 211,
+      "foreground_fraction": 0.15025417506694794,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6813
+      ],
+      "collision_cells": 0,
+      "valid_cells": 198,
+      "foreground_mass": 32.694122314453125,
+      "positive_binary": 0.15025417506694794,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 129,
+      "key": "e8c06c83d1989531|1|0",
+      "image_id": "e8c06c83d1989531",
+      "crop_box": [
+        0,
+        303,
+        517,
+        590
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 60,
+      "weak_negative_cells": 204,
+      "foreground_fraction": 0.1422608494758606,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1631,
+        4168,
+        1252
+      ],
+      "collision_cells": 0,
+      "valid_cells": 194,
+      "foreground_mass": 31.129413604736328,
+      "positive_binary": 0.1422608494758606,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 130,
+      "key": "dc0e9a22751975a7|18|0",
+      "image_id": "dc0e9a22751975a7",
+      "crop_box": [
+        283,
+        281,
+        467,
+        465
+      ],
+      "hw": [
+        16,
+        16
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 42,
+      "weak_negative_cells": 214,
+      "foreground_fraction": 0.08123467862606049,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        550,
+        1300,
+        1099
+      ],
+      "collision_cells": 0,
+      "valid_cells": 123,
+      "foreground_mass": 13.160785675048828,
+      "positive_binary": 0.08123467862606049,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 131,
+      "key": "a9b7ef95e01831de|4|0",
+      "image_id": "a9b7ef95e01831de",
+      "crop_box": [
+        0,
+        19,
+        270,
+        196
+      ],
+      "hw": [
+        13,
+        20
+      ],
+      "matched_polygons": 12,
+      "positive_cells": 150,
+      "weak_negative_cells": 110,
+      "foreground_fraction": 0.4231523275375366,
+      "supported_words": 12,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1738,
+        630,
+        861,
+        1178,
+        1414,
+        906,
+        560,
+        1422,
+        2161,
+        357,
+        332,
+        5805
+      ],
+      "collision_cells": 0,
+      "valid_cells": 516,
+      "foreground_mass": 70.78823852539062,
+      "positive_binary": 0.4231523275375366,
+      "glyph_nonzero_classes": 34
+    },
+    {
+      "index": 132,
+      "key": "1a4dba33b9fafb64|2|0",
+      "image_id": "1a4dba33b9fafb64",
+      "crop_box": [
+        705,
+        394,
+        792,
+        518
+      ],
+      "hw": [
+        20,
+        14
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 72,
+      "weak_negative_cells": 208,
+      "foreground_fraction": 0.16785714030265808,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3501,
+        3776,
+        1331
+      ],
+      "collision_cells": 0,
+      "valid_cells": 241,
+      "foreground_mass": 37.63137435913086,
+      "positive_binary": 0.16785714030265808,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 133,
+      "key": "6dce09aa278dc365|139|0",
+      "image_id": "6dce09aa278dc365",
+      "crop_box": [
+        874,
+        466,
+        1024,
+        737
+      ],
+      "hw": [
+        22,
+        12
+      ],
+      "matched_polygons": 14,
+      "positive_cells": 248,
+      "weak_negative_cells": 16,
+      "foreground_fraction": 0.709343433380127,
+      "supported_words": 14,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        874,
+        580,
+        1360,
+        917,
+        658,
+        966,
+        1119,
+        637,
+        895,
+        740,
+        413,
+        933,
+        1104,
+        292
+      ],
+      "collision_cells": 0,
+      "valid_cells": 910,
+      "foreground_mass": 46.69020080566406,
+      "positive_binary": 0.709343433380127,
+      "glyph_nonzero_classes": 17
+    },
+    {
+      "index": 134,
+      "key": "5517d4059fc9e17d|6|0",
+      "image_id": "5517d4059fc9e17d",
+      "crop_box": [
+        774,
+        53,
+        1008,
+        158
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 51,
+      "weak_negative_cells": 213,
+      "foreground_fraction": 0.12788176536560059,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2095,
+        2157,
+        762
+      ],
+      "collision_cells": 0,
+      "valid_cells": 179,
+      "foreground_mass": 19.9058837890625,
+      "positive_binary": 0.12788176536560059,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 135,
+      "key": "b50f400c46b69edf|3|0",
+      "image_id": "b50f400c46b69edf",
+      "crop_box": [
+        206,
+        206,
+        819,
+        464
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 150,
+      "weak_negative_cells": 125,
+      "foreground_fraction": 0.4056042730808258,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        349,
+        1235,
+        619,
+        9787,
+        478,
+        419
+      ],
+      "collision_cells": 0,
+      "valid_cells": 519,
+      "foreground_mass": 57.0,
+      "positive_binary": 0.4056042730808258,
+      "glyph_nonzero_classes": 20
+    },
+    {
+      "index": 136,
+      "key": "041b97c22e471715|1|0",
+      "image_id": "041b97c22e471715",
+      "crop_box": [
+        472,
+        0,
+        618,
+        54
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 112,
+      "weak_negative_cells": 158,
+      "foreground_fraction": 0.34217867255210876,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        11940
+      ],
+      "collision_cells": 0,
+      "valid_cells": 403,
+      "foreground_mass": 57.22352981567383,
+      "positive_binary": 0.34217867255210876,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 137,
+      "key": "da990db72df07833|10|0",
+      "image_id": "da990db72df07833",
+      "crop_box": [
+        76,
+        592,
+        350,
+        802
+      ],
+      "hw": [
+        15,
+        19
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 65,
+      "weak_negative_cells": 220,
+      "foreground_fraction": 0.156697615981102,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1178,
+        1173,
+        3515,
+        1751
+      ],
+      "collision_cells": 0,
+      "valid_cells": 218,
+      "foreground_mass": 32.17254638671875,
+      "positive_binary": 0.156697615981102,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 138,
+      "key": "aa9fc16c2ad7ceec|2|0",
+      "image_id": "aa9fc16c2ad7ceec",
+      "crop_box": [
+        420,
+        69,
+        498,
+        103
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 96,
+      "weak_negative_cells": 179,
+      "foreground_fraction": 0.255344033241272,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3319,
+        5734
+      ],
+      "collision_cells": 0,
+      "valid_cells": 330,
+      "foreground_mass": 40.086273193359375,
+      "positive_binary": 0.255344033241272,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 139,
+      "key": "1100b066494f69cf|0|0",
+      "image_id": "1100b066494f69cf",
+      "crop_box": [
+        70,
+        0,
+        592,
+        452
+      ],
+      "hw": [
+        16,
+        19
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 54,
+      "weak_negative_cells": 250,
+      "foreground_fraction": 0.08544892072677612,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1700,
+        139
+      ],
+      "collision_cells": 0,
+      "valid_cells": 160,
+      "foreground_mass": 7.996078968048096,
+      "positive_binary": 0.08544892072677612,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 140,
+      "key": "2d6843a684531037|3|0",
+      "image_id": "2d6843a684531037",
+      "crop_box": [
+        736,
+        449,
+        1011,
+        576
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 60,
+      "weak_negative_cells": 204,
+      "foreground_fraction": 0.12433154881000519,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1237,
+        1617,
+        2574
+      ],
+      "collision_cells": 0,
+      "valid_cells": 159,
+      "foreground_mass": 23.807842254638672,
+      "positive_binary": 0.12433154881000519,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 141,
+      "key": "68008b0bbc7be22e|4|0",
+      "image_id": "68008b0bbc7be22e",
+      "crop_box": [
+        641,
+        538,
+        1024,
+        760
+      ],
+      "hw": [
+        13,
+        22
+      ],
+      "matched_polygons": 10,
+      "positive_cells": 254,
+      "weak_negative_cells": 32,
+      "foreground_fraction": 0.7573152780532837,
+      "supported_words": 10,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3280,
+        1091,
+        1127,
+        532,
+        20260,
+        5086,
+        12220,
+        2107,
+        2682,
+        900
+      ],
+      "collision_cells": 37,
+      "valid_cells": 955,
+      "foreground_mass": 220.45492553710938,
+      "positive_binary": 0.7573152780532837,
+      "glyph_nonzero_classes": 30
+    },
+    {
+      "index": 142,
+      "key": "ad7432aeb28a580c|2|0",
+      "image_id": "ad7432aeb28a580c",
+      "crop_box": [
+        354,
+        196,
+        427,
+        253
+      ],
+      "hw": [
+        15,
+        19
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 134,
+      "weak_negative_cells": 151,
+      "foreground_fraction": 0.41660821437835693,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        17359
+      ],
+      "collision_cells": 0,
+      "valid_cells": 519,
+      "foreground_mass": 85.33333587646484,
+      "positive_binary": 0.41660821437835693,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 143,
+      "key": "93134c7a2c11076a|108|0",
+      "image_id": "93134c7a2c11076a",
+      "crop_box": [
+        390,
+        511,
+        940,
+        598
+      ],
+      "hw": [
+        7,
+        41
+      ],
+      "matched_polygons": 12,
+      "positive_cells": 127,
+      "weak_negative_cells": 160,
+      "foreground_fraction": 0.2764091193675995,
+      "supported_words": 12,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1462,
+        969,
+        868,
+        3152,
+        1081,
+        832,
+        339,
+        1185,
+        833,
+        317,
+        148,
+        498
+      ],
+      "collision_cells": 0,
+      "valid_cells": 411,
+      "foreground_mass": 44.95294189453125,
+      "positive_binary": 0.2764091193675995,
+      "glyph_nonzero_classes": 30
+    },
+    {
+      "index": 144,
+      "key": "a759ae4de52010dd|3|0",
+      "image_id": "a759ae4de52010dd",
+      "crop_box": [
+        283,
+        179,
+        391,
+        229
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 12,
+      "weak_negative_cells": 252,
+      "foreground_fraction": 0.03446227312088013,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1708
+      ],
+      "collision_cells": 0,
+      "valid_cells": 45,
+      "foreground_mass": 7.313725471496582,
+      "positive_binary": 0.03446227312088013,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 145,
+      "key": "33723febf95151ae|11|0",
+      "image_id": "33723febf95151ae",
+      "crop_box": [
+        260,
+        96,
+        709,
+        373
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 55,
+      "weak_negative_cells": 218,
+      "foreground_fraction": 0.10697407275438309,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1703,
+        375,
+        507,
+        218,
+        171,
+        718,
+        474,
+        45,
+        33
+      ],
+      "collision_cells": 0,
+      "valid_cells": 174,
+      "foreground_mass": 15.639216423034668,
+      "positive_binary": 0.10697407275438309,
+      "glyph_nonzero_classes": 22
+    },
+    {
+      "index": 146,
+      "key": "b98c596705817a2c|13|0",
+      "image_id": "b98c596705817a2c",
+      "crop_box": [
+        517,
+        428,
+        668,
+        522
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 11,
+      "positive_cells": 199,
+      "weak_negative_cells": 74,
+      "foreground_fraction": 0.5745744705200195,
+      "supported_words": 11,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        851,
+        1407,
+        1227,
+        948,
+        1247,
+        1012,
+        12596,
+        1092,
+        1295,
+        1091,
+        683
+      ],
+      "collision_cells": 0,
+      "valid_cells": 720,
+      "foreground_mass": 105.40000915527344,
+      "positive_binary": 0.5745744705200195,
+      "glyph_nonzero_classes": 26
+    },
+    {
+      "index": 147,
+      "key": "7bb85671f7ddc75b|6|0",
+      "image_id": "7bb85671f7ddc75b",
+      "crop_box": [
+        145,
+        630,
+        800,
+        772
+      ],
+      "hw": [
+        8,
+        35
+      ],
+      "matched_polygons": 8,
+      "positive_cells": 47,
+      "weak_negative_cells": 233,
+      "foreground_fraction": 0.05166666582226753,
+      "supported_words": 8,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        463,
+        484,
+        468,
+        496,
+        151,
+        316,
+        299,
+        342
+      ],
+      "collision_cells": 0,
+      "valid_cells": 113,
+      "foreground_mass": 10.89411735534668,
+      "positive_binary": 0.05166666582226753,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 148,
+      "key": "be7555ed911b5d84|17|0",
+      "image_id": "be7555ed911b5d84",
+      "crop_box": [
+        373,
+        493,
+        541,
+        603
+      ],
+      "hw": [
+        13,
+        20
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 25,
+      "weak_negative_cells": 235,
+      "foreground_fraction": 0.040045250207185745,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        778,
+        1050
+      ],
+      "collision_cells": 0,
+      "valid_cells": 66,
+      "foreground_mass": 6.827451229095459,
+      "positive_binary": 0.040045250207185745,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 149,
+      "key": "48139b284a0a0e7e|3|0",
+      "image_id": "48139b284a0a0e7e",
+      "crop_box": [
+        537,
+        640,
+        623,
+        708
+      ],
+      "hw": [
+        15,
+        18
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 148,
+      "weak_negative_cells": 122,
+      "foreground_fraction": 0.45856210589408875,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        19432
+      ],
+      "collision_cells": 0,
+      "valid_cells": 539,
+      "foreground_mass": 95.12940979003906,
+      "positive_binary": 0.45856210589408875,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 150,
+      "key": "5454bf133ce97234|4|0",
+      "image_id": "5454bf133ce97234",
+      "crop_box": [
+        269,
+        578,
+        346,
+        659
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 41,
+      "weak_negative_cells": 231,
+      "foreground_fraction": 0.10650230199098587,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1935,
+        1530
+      ],
+      "collision_cells": 0,
+      "valid_cells": 141,
+      "foreground_mass": 14.619607925415039,
+      "positive_binary": 0.10650230199098587,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 151,
+      "key": "83f2ab2a212bf931|2|0",
+      "image_id": "83f2ab2a212bf931",
+      "crop_box": [
+        900,
+        316,
+        1024,
+        558
+      ],
+      "hw": [
+        23,
+        12
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 42,
+      "weak_negative_cells": 234,
+      "foreground_fraction": 0.10996021330356598,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2798,
+        858
+      ],
+      "collision_cells": 0,
+      "valid_cells": 143,
+      "foreground_mass": 16.082355499267578,
+      "positive_binary": 0.10996021330356598,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 152,
+      "key": "d8bfce2aeba43df5|49|0",
+      "image_id": "d8bfce2aeba43df5",
+      "crop_box": [
+        462,
+        364,
+        498,
+        412
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 116,
+      "weak_negative_cells": 150,
+      "foreground_fraction": 0.37355154752731323,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2117,
+        6532,
+        5049
+      ],
+      "collision_cells": 3,
+      "valid_cells": 431,
+      "foreground_mass": 62.2156867980957,
+      "positive_binary": 0.37355154752731323,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 153,
+      "key": "7e1ac54b6a25a362|113|0",
+      "image_id": "7e1ac54b6a25a362",
+      "crop_box": [
+        348,
+        0,
+        980,
+        540
+      ],
+      "hw": [
+        19,
+        23
+      ],
+      "matched_polygons": 48,
+      "positive_cells": 120,
+      "weak_negative_cells": 317,
+      "foreground_fraction": 0.11499977856874466,
+      "supported_words": 48,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        541,
+        982,
+        312,
+        47,
+        1539,
+        52,
+        37,
+        31,
+        55,
+        44,
+        45,
+        50,
+        35,
+        36,
+        167,
+        527,
+        114,
+        107,
+        2658,
+        44,
+        38,
+        18,
+        74,
+        33,
+        107,
+        28,
+        25,
+        34,
+        33,
+        27,
+        47,
+        94,
+        1399,
+        36,
+        64,
+        265,
+        271,
+        226,
+        39,
+        63,
+        212,
+        63,
+        37,
+        56,
+        73,
+        68,
+        65,
+        65
+      ],
+      "collision_cells": 0,
+      "valid_cells": 349,
+      "foreground_mass": 42.80784606933594,
+      "positive_binary": 0.11499977856874466,
+      "glyph_nonzero_classes": 35
+    },
+    {
+      "index": 154,
+      "key": "876326dd7cac36dd|9|0",
+      "image_id": "876326dd7cac36dd",
+      "crop_box": [
+        178,
+        544,
+        454,
+        606
+      ],
+      "hw": [
+        8,
+        34
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 103,
+      "weak_negative_cells": 169,
+      "foreground_fraction": 0.24339675903320312,
+      "supported_words": 4,
+      "unsupported": {
+        "\u2162": 2
+      },
+      "visible_pixels_per_word": [
+        1473,
+        1473,
+        2692,
+        1804
+      ],
+      "collision_cells": 0,
+      "valid_cells": 212,
+      "foreground_mass": 29.443138122558594,
+      "positive_binary": 0.24339675903320312,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 155,
+      "key": "3295ea7386f9a9e9|7|0",
+      "image_id": "3295ea7386f9a9e9",
+      "crop_box": [
+        350,
+        869,
+        768,
+        1024
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 106,
+      "weak_negative_cells": 164,
+      "foreground_fraction": 0.26595497131347656,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1623,
+        10698
+      ],
+      "collision_cells": 0,
+      "valid_cells": 320,
+      "foreground_mass": 54.650978088378906,
+      "positive_binary": 0.26595497131347656,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 156,
+      "key": "734cd4f469e19f31|4|0",
+      "image_id": "734cd4f469e19f31",
+      "crop_box": [
+        419,
+        0,
+        960,
+        297
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 50,
+      "weak_negative_cells": 214,
+      "foreground_fraction": 0.10014855116605759,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1245
+      ],
+      "collision_cells": 0,
+      "valid_cells": 148,
+      "foreground_mass": 5.607843399047852,
+      "positive_binary": 0.10014855116605759,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 157,
+      "key": "7438153ff662b730|12|0",
+      "image_id": "7438153ff662b730",
+      "crop_box": [
+        958,
+        193,
+        1020,
+        260
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 194,
+      "weak_negative_cells": 78,
+      "foreground_fraction": 0.6066753268241882,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2821,
+        1205,
+        8886
+      ],
+      "collision_cells": 0,
+      "valid_cells": 704,
+      "foreground_mass": 59.24706268310547,
+      "positive_binary": 0.6066753268241882,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 158,
+      "key": "068d34bd37ed316b|2|0",
+      "image_id": "068d34bd37ed316b",
+      "crop_box": [
+        477,
+        553,
+        672,
+        611
+      ],
+      "hw": [
+        9,
+        30
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 154,
+      "weak_negative_cells": 116,
+      "foreground_fraction": 0.4663906991481781,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        20742
+      ],
+      "collision_cells": 0,
+      "valid_cells": 560,
+      "foreground_mass": 97.12157440185547,
+      "positive_binary": 0.4663906991481781,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 159,
+      "key": "10a24b1a750d8d8e|3|0",
+      "image_id": "10a24b1a750d8d8e",
+      "crop_box": [
+        110,
+        155,
+        487,
+        237
+      ],
+      "hw": [
+        8,
+        35
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 48,
+      "weak_negative_cells": 232,
+      "foreground_fraction": 0.10418767482042313,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1222,
+        501,
+        671,
+        1523
+      ],
+      "collision_cells": 0,
+      "valid_cells": 155,
+      "foreground_mass": 15.592157363891602,
+      "positive_binary": 0.10418767482042313,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 160,
+      "key": "93981065dbb3f833|31|0",
+      "image_id": "93981065dbb3f833",
+      "crop_box": [
+        416,
+        351,
+        756,
+        676
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 32,
+      "weak_negative_cells": 240,
+      "foreground_fraction": 0.032915227115154266,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        78,
+        78,
+        122,
+        151,
+        460
+      ],
+      "collision_cells": 0,
+      "valid_cells": 74,
+      "foreground_mass": 3.1843137741088867,
+      "positive_binary": 0.032915227115154266,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 161,
+      "key": "54a0fe4cab6357aa|10|0",
+      "image_id": "54a0fe4cab6357aa",
+      "crop_box": [
+        611,
+        192,
+        661,
+        302
+      ],
+      "hw": [
+        24,
+        11
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 73,
+      "weak_negative_cells": 191,
+      "foreground_fraction": 0.195023775100708,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2117
+      ],
+      "collision_cells": 0,
+      "valid_cells": 250,
+      "foreground_mass": 9.392156600952148,
+      "positive_binary": 0.195023775100708,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 162,
+      "key": "56d796f07bc7953b|1|0",
+      "image_id": "56d796f07bc7953b",
+      "crop_box": [
+        622,
+        15,
+        778,
+        54
+      ],
+      "hw": [
+        8,
+        32
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 112,
+      "weak_negative_cells": 144,
+      "foreground_fraction": 0.31718748807907104,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4055,
+        3323,
+        1460,
+        3382
+      ],
+      "collision_cells": 0,
+      "valid_cells": 403,
+      "foreground_mass": 53.03529357910156,
+      "positive_binary": 0.31718748807907104,
+      "glyph_nonzero_classes": 13
+    },
+    {
+      "index": 163,
+      "key": "69e1901da33b48fd|0|0",
+      "image_id": "69e1901da33b48fd",
+      "crop_box": [
+        271,
+        508,
+        669,
+        572
+      ],
+      "hw": [
+        7,
+        40
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 12,
+      "weak_negative_cells": 268,
+      "foreground_fraction": 0.027366947382688522,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1036
+      ],
+      "collision_cells": 0,
+      "valid_cells": 40,
+      "foreground_mass": 4.380392551422119,
+      "positive_binary": 0.027366947382688522,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 164,
+      "key": "c19f59421aa3cdec|3|0",
+      "image_id": "c19f59421aa3cdec",
+      "crop_box": [
+        183,
+        150,
+        866,
+        514
+      ],
+      "hw": [
+        13,
+        24
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 163,
+      "weak_negative_cells": 149,
+      "foreground_fraction": 0.43746858835220337,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        14142,
+        547,
+        239,
+        879
+      ],
+      "collision_cells": 0,
+      "valid_cells": 613,
+      "foreground_mass": 71.54510498046875,
+      "positive_binary": 0.43746858835220337,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 165,
+      "key": "d59a3864da65e7e5|2|0",
+      "image_id": "d59a3864da65e7e5",
+      "crop_box": [
+        818,
+        473,
+        1024,
+        613
+      ],
+      "hw": [
+        14,
+        20
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 168,
+      "weak_negative_cells": 112,
+      "foreground_fraction": 0.5121428370475769,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        20953
+      ],
+      "collision_cells": 0,
+      "valid_cells": 631,
+      "foreground_mass": 101.3686294555664,
+      "positive_binary": 0.5121428370475769,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 166,
+      "key": "fee034eee47157fa|11|0",
+      "image_id": "fee034eee47157fa",
+      "crop_box": [
+        880,
+        81,
+        1024,
+        193
+      ],
+      "hw": [
+        15,
+        19
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 65,
+      "weak_negative_cells": 220,
+      "foreground_fraction": 0.1482352912425995,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1077,
+        1215,
+        879,
+        1094,
+        235,
+        338,
+        702,
+        324,
+        1072
+      ],
+      "collision_cells": 0,
+      "valid_cells": 220,
+      "foreground_mass": 27.51764678955078,
+      "positive_binary": 0.1482352912425995,
+      "glyph_nonzero_classes": 23
+    },
+    {
+      "index": 167,
+      "key": "c3799cbf9f2b92c0|64|0",
+      "image_id": "c3799cbf9f2b92c0",
+      "crop_box": [
+        693,
+        442,
+        791,
+        630
+      ],
+      "hw": [
+        23,
+        12
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 101,
+      "weak_negative_cells": 175,
+      "foreground_fraction": 0.22718101739883423,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        449,
+        1694,
+        236,
+        269,
+        460,
+        1187
+      ],
+      "collision_cells": 0,
+      "valid_cells": 329,
+      "foreground_mass": 17.686275482177734,
+      "positive_binary": 0.22718101739883423,
+      "glyph_nonzero_classes": 18
+    },
+    {
+      "index": 168,
+      "key": "e2a9f7b558f116ae|1|0",
+      "image_id": "e2a9f7b558f116ae",
+      "crop_box": [
+        140,
+        94,
+        222,
+        170
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 68,
+      "weak_negative_cells": 204,
+      "foreground_fraction": 0.20268166065216064,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6873
+      ],
+      "collision_cells": 0,
+      "valid_cells": 245,
+      "foreground_mass": 32.65882110595703,
+      "positive_binary": 0.20268166065216064,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 169,
+      "key": "3011ae7b91641ab5|0|0",
+      "image_id": "3011ae7b91641ab5",
+      "crop_box": [
+        349,
+        261,
+        507,
+        297
+      ],
+      "hw": [
+        8,
+        34
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 71,
+      "weak_negative_cells": 201,
+      "foreground_fraction": 0.19019608199596405,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        10870
+      ],
+      "collision_cells": 0,
+      "valid_cells": 245,
+      "foreground_mass": 51.42353057861328,
+      "positive_binary": 0.19019608199596405,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 170,
+      "key": "cccd996a308b41bc|1|0",
+      "image_id": "cccd996a308b41bc",
+      "crop_box": [
+        678,
+        640,
+        835,
+        710
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 70,
+      "weak_negative_cells": 194,
+      "foreground_fraction": 0.1754307746887207,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        7829
+      ],
+      "collision_cells": 0,
+      "valid_cells": 228,
+      "foreground_mass": 34.607845306396484,
+      "positive_binary": 0.1754307746887207,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 171,
+      "key": "324d4d863117ac8c|0|0",
+      "image_id": "324d4d863117ac8c",
+      "crop_box": [
+        961,
+        512,
+        1024,
+        636
+      ],
+      "hw": [
+        23,
+        12
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 41,
+      "weak_negative_cells": 235,
+      "foreground_fraction": 0.08758169412612915,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3080,
+        1950
+      ],
+      "collision_cells": 0,
+      "valid_cells": 131,
+      "foreground_mass": 23.278430938720703,
+      "positive_binary": 0.08758169412612915,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 172,
+      "key": "d041dc26f97a6613|1|0",
+      "image_id": "d041dc26f97a6613",
+      "crop_box": [
+        53,
+        205,
+        223,
+        344
+      ],
+      "hw": [
+        15,
+        18
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 80,
+      "weak_negative_cells": 190,
+      "foreground_fraction": 0.20996370911598206,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        9996
+      ],
+      "collision_cells": 0,
+      "valid_cells": 268,
+      "foreground_mass": 48.26667022705078,
+      "positive_binary": 0.20996370911598206,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 173,
+      "key": "b7abca4f66810597|5|0",
+      "image_id": "b7abca4f66810597",
+      "crop_box": [
+        357,
+        606,
+        457,
+        669
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 131,
+      "weak_negative_cells": 142,
+      "foreground_fraction": 0.32898083329200745,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4080,
+        3443,
+        6123
+      ],
+      "collision_cells": 0,
+      "valid_cells": 425,
+      "foreground_mass": 60.8431396484375,
+      "positive_binary": 0.32898083329200745,
+      "glyph_nonzero_classes": 13
+    },
+    {
+      "index": 174,
+      "key": "08eaa8f18c3a7b9f|0|0",
+      "image_id": "08eaa8f18c3a7b9f",
+      "crop_box": [
+        0,
+        0,
+        843,
+        549
+      ],
+      "hw": [
+        18,
+        28
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 25,
+      "weak_negative_cells": 479,
+      "foreground_fraction": 0.0314970426261425,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1644,
+        323
+      ],
+      "collision_cells": 0,
+      "valid_cells": 88,
+      "foreground_mass": 7.905882835388184,
+      "positive_binary": 0.0314970426261425,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 175,
+      "key": "1a973eb2480a1695|1|0",
+      "image_id": "1a973eb2480a1695",
+      "crop_box": [
+        27,
+        536,
+        325,
+        661
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 75,
+      "weak_negative_cells": 200,
+      "foreground_fraction": 0.1477789729833603,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        921,
+        3805,
+        935,
+        593
+      ],
+      "collision_cells": 0,
+      "valid_cells": 220,
+      "foreground_mass": 25.956863403320312,
+      "positive_binary": 0.1477789729833603,
+      "glyph_nonzero_classes": 16
+    },
+    {
+      "index": 176,
+      "key": "153d45d5c3bf11b3|29|0",
+      "image_id": "153d45d5c3bf11b3",
+      "crop_box": [
+        208,
+        889,
+        334,
+        954
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 73,
+      "weak_negative_cells": 203,
+      "foreground_fraction": 0.2308042198419571,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4887,
+        4192,
+        1166
+      ],
+      "collision_cells": 0,
+      "valid_cells": 281,
+      "foreground_mass": 44.99607849121094,
+      "positive_binary": 0.2308042198419571,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 177,
+      "key": "f3184402bf13cf59|8|0",
+      "image_id": "f3184402bf13cf59",
+      "crop_box": [
+        209,
+        563,
+        407,
+        615
+      ],
+      "hw": [
+        9,
+        32
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 144,
+      "weak_negative_cells": 144,
+      "foreground_fraction": 0.37384259700775146,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        16277
+      ],
+      "collision_cells": 0,
+      "valid_cells": 474,
+      "foreground_mass": 77.58039093017578,
+      "positive_binary": 0.37384259700775146,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 178,
+      "key": "00a108e5e2160b20|3|0",
+      "image_id": "00a108e5e2160b20",
+      "crop_box": [
+        328,
+        500,
+        809,
+        768
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 68,
+      "weak_negative_cells": 196,
+      "foreground_fraction": 0.21559715270996094,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8261,
+        286,
+        345,
+        621,
+        243
+      ],
+      "collision_cells": 0,
+      "valid_cells": 253,
+      "foreground_mass": 42.72157287597656,
+      "positive_binary": 0.21559715270996094,
+      "glyph_nonzero_classes": 16
+    },
+    {
+      "index": 179,
+      "key": "46ceac27276487dd|14|0",
+      "image_id": "46ceac27276487dd",
+      "crop_box": [
+        151,
+        393,
+        640,
+        484
+      ],
+      "hw": [
+        7,
+        38
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 100,
+      "weak_negative_cells": 166,
+      "foreground_fraction": 0.298805832862854,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        693,
+        10049
+      ],
+      "collision_cells": 0,
+      "valid_cells": 381,
+      "foreground_mass": 47.462745666503906,
+      "positive_binary": 0.298805832862854,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 180,
+      "key": "b11eede8b077b2a2|46|0",
+      "image_id": "b11eede8b077b2a2",
+      "crop_box": [
+        905,
+        7,
+        1024,
+        129
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 203,
+      "weak_negative_cells": 69,
+      "foreground_fraction": 0.6550029516220093,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3468,
+        1687,
+        9000,
+        1578,
+        4333,
+        4612
+      ],
+      "collision_cells": 0,
+      "valid_cells": 776,
+      "foreground_mass": 111.59608459472656,
+      "positive_binary": 0.6550029516220093,
+      "glyph_nonzero_classes": 23
+    },
+    {
+      "index": 181,
+      "key": "006b842efa5ea895|0|0",
+      "image_id": "006b842efa5ea895",
+      "crop_box": [
+        290,
+        563,
+        534,
+        683
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 25,
+      "weak_negative_cells": 251,
+      "foreground_fraction": 0.03168513625860214,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        747,
+        390,
+        357,
+        539
+      ],
+      "collision_cells": 0,
+      "valid_cells": 63,
+      "foreground_mass": 7.156863212585449,
+      "positive_binary": 0.03168513625860214,
+      "glyph_nonzero_classes": 16
+    },
+    {
+      "index": 182,
+      "key": "f5acda0336736a26|6|0",
+      "image_id": "f5acda0336736a26",
+      "crop_box": [
+        459,
+        457,
+        553,
+        500
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 22,
+      "weak_negative_cells": 242,
+      "foreground_fraction": 0.05482768639922142,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1554
+      ],
+      "collision_cells": 0,
+      "valid_cells": 73,
+      "foreground_mass": 6.4588236808776855,
+      "positive_binary": 0.05482768639922142,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 183,
+      "key": "63b3b5d34e2b3fd4|14|0",
+      "image_id": "63b3b5d34e2b3fd4",
+      "crop_box": [
+        0,
+        198,
+        683,
+        356
+      ],
+      "hw": [
+        8,
+        34
+      ],
+      "matched_polygons": 7,
+      "positive_cells": 45,
+      "weak_negative_cells": 227,
+      "foreground_fraction": 0.10866493731737137,
+      "supported_words": 7,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        100,
+        144,
+        3631,
+        1231,
+        1003,
+        1368,
+        572
+      ],
+      "collision_cells": 0,
+      "valid_cells": 146,
+      "foreground_mass": 33.0274543762207,
+      "positive_binary": 0.10866493731737137,
+      "glyph_nonzero_classes": 20
+    },
+    {
+      "index": 184,
+      "key": "4e506c1f3a570a5f|3|0",
+      "image_id": "4e506c1f3a570a5f",
+      "crop_box": [
+        235,
+        395,
+        438,
+        526
+      ],
+      "hw": [
+        13,
+        20
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 128,
+      "weak_negative_cells": 132,
+      "foreground_fraction": 0.3941629230976105,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        9005,
+        8684
+      ],
+      "collision_cells": 0,
+      "valid_cells": 457,
+      "foreground_mass": 79.30587768554688,
+      "positive_binary": 0.3941629230976105,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 185,
+      "key": "6f65356d8e3f3d49|40|0",
+      "image_id": "6f65356d8e3f3d49",
+      "crop_box": [
+        666,
+        253,
+        849,
+        290
+      ],
+      "hw": [
+        8,
+        36
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 97,
+      "weak_negative_cells": 191,
+      "foreground_fraction": 0.2542620003223419,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3856,
+        7991,
+        4502
+      ],
+      "collision_cells": 7,
+      "valid_cells": 341,
+      "foreground_mass": 74.4313735961914,
+      "positive_binary": 0.2542620003223419,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 186,
+      "key": "5c7f4f27f1a3de68|0|0",
+      "image_id": "5c7f4f27f1a3de68",
+      "crop_box": [
+        194,
+        508,
+        452,
+        614
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 163,
+      "weak_negative_cells": 112,
+      "foreground_fraction": 0.5213974714279175,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        14766,
+        7472
+      ],
+      "collision_cells": 1,
+      "valid_cells": 607,
+      "foreground_mass": 102.16470336914062,
+      "positive_binary": 0.5213974714279175,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 187,
+      "key": "584a17205c8a7bfe|0|0",
+      "image_id": "584a17205c8a7bfe",
+      "crop_box": [
+        480,
+        183,
+        744,
+        387
+      ],
+      "hw": [
+        15,
+        19
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 7,
+      "weak_negative_cells": 278,
+      "foreground_fraction": 0.00948056485503912,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        113,
+        350
+      ],
+      "collision_cells": 0,
+      "valid_cells": 22,
+      "foreground_mass": 1.2509804964065552,
+      "positive_binary": 0.00948056485503912,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 188,
+      "key": "53f9f2a21cf1d33d|18|0",
+      "image_id": "53f9f2a21cf1d33d",
+      "crop_box": [
+        488,
+        976,
+        751,
+        1006
+      ],
+      "hw": [
+        6,
+        48
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 51,
+      "weak_negative_cells": 237,
+      "foreground_fraction": 0.11568626761436462,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        387,
+        518,
+        2026,
+        2091
+      ],
+      "collision_cells": 0,
+      "valid_cells": 162,
+      "foreground_mass": 18.56863021850586,
+      "positive_binary": 0.11568626761436462,
+      "glyph_nonzero_classes": 19
+    },
+    {
+      "index": 189,
+      "key": "f994cb0698a5573f|7|0",
+      "image_id": "f994cb0698a5573f",
+      "crop_box": [
+        465,
+        389,
+        611,
+        435
+      ],
+      "hw": [
+        9,
+        29
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 106,
+      "weak_negative_cells": 155,
+      "foreground_fraction": 0.3105401396751404,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        7662,
+        4326,
+        4086
+      ],
+      "collision_cells": 0,
+      "valid_cells": 378,
+      "foreground_mass": 74.58824157714844,
+      "positive_binary": 0.3105401396751404,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 190,
+      "key": "497e0901c61b2ad1|27|0",
+      "image_id": "497e0901c61b2ad1",
+      "crop_box": [
+        0,
+        0,
+        709,
+        1024
+      ],
+      "hw": [
+        27,
+        18
+      ],
+      "matched_polygons": 28,
+      "positive_cells": 124,
+      "weak_negative_cells": 362,
+      "foreground_fraction": 0.09967724233865738,
+      "supported_words": 28,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        70,
+        27,
+        126,
+        43,
+        77,
+        359,
+        89,
+        64,
+        258,
+        47,
+        719,
+        1067,
+        925,
+        185,
+        72,
+        127,
+        27,
+        30,
+        181,
+        164,
+        32,
+        47,
+        66,
+        240,
+        732,
+        108,
+        310,
+        207
+      ],
+      "collision_cells": 0,
+      "valid_cells": 351,
+      "foreground_mass": 22.113727569580078,
+      "positive_binary": 0.09967724233865738,
+      "glyph_nonzero_classes": 33
+    },
+    {
+      "index": 191,
+      "key": "07a2683ec5384999|6|0",
+      "image_id": "07a2683ec5384999",
+      "crop_box": [
+        347,
+        317,
+        519,
+        396
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 195,
+      "weak_negative_cells": 69,
+      "foreground_fraction": 0.5203654766082764,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4599,
+        1740,
+        3372,
+        2959,
+        5190
+      ],
+      "collision_cells": 0,
+      "valid_cells": 674,
+      "foreground_mass": 78.07450866699219,
+      "positive_binary": 0.5203654766082764,
+      "glyph_nonzero_classes": 17
+    },
+    {
+      "index": 192,
+      "key": "119373efce1b1a85|0|0",
+      "image_id": "119373efce1b1a85",
+      "crop_box": [
+        164,
+        516,
+        476,
+        932
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 144,
+      "weak_negative_cells": 122,
+      "foreground_fraction": 0.48074600100517273,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1390,
+        9437,
+        2517,
+        498
+      ],
+      "collision_cells": 0,
+      "valid_cells": 533,
+      "foreground_mass": 63.670589447021484,
+      "positive_binary": 0.48074600100517273,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 193,
+      "key": "171ee99a679d86b6|19|0",
+      "image_id": "171ee99a679d86b6",
+      "crop_box": [
+        218,
+        389,
+        297,
+        514
+      ],
+      "hw": [
+        21,
+        13
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 60,
+      "weak_negative_cells": 213,
+      "foreground_fraction": 0.16052573919296265,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4627,
+        3831
+      ],
+      "collision_cells": 0,
+      "valid_cells": 203,
+      "foreground_mass": 39.623531341552734,
+      "positive_binary": 0.16052573919296265,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 194,
+      "key": "bf3bcdcdfe21ae60|7|0",
+      "image_id": "bf3bcdcdfe21ae60",
+      "crop_box": [
+        0,
+        34,
+        1024,
+        523
+      ],
+      "hw": [
+        15,
+        32
+      ],
+      "matched_polygons": 10,
+      "positive_cells": 20,
+      "weak_negative_cells": 460,
+      "foreground_fraction": 0.008937908336520195,
+      "supported_words": 10,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        31,
+        28,
+        21,
+        308,
+        325,
+        34,
+        28,
+        38,
+        30,
+        74
+      ],
+      "collision_cells": 0,
+      "valid_cells": 47,
+      "foreground_mass": 2.5490198135375977,
+      "positive_binary": 0.008937908336520195,
+      "glyph_nonzero_classes": 24
+    },
+    {
+      "index": 195,
+      "key": "d714e21747e131c7|2|0",
+      "image_id": "d714e21747e131c7",
+      "crop_box": [
+        218,
+        175,
+        272,
+        195
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 152,
+      "weak_negative_cells": 118,
+      "foreground_fraction": 0.4448947012424469,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        21171
+      ],
+      "collision_cells": 0,
+      "valid_cells": 514,
+      "foreground_mass": 102.57254791259766,
+      "positive_binary": 0.4448947012424469,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 196,
+      "key": "eb34a38e10f395b4|31|0",
+      "image_id": "eb34a38e10f395b4",
+      "crop_box": [
+        468,
+        3,
+        628,
+        51
+      ],
+      "hw": [
+        9,
+        30
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 26,
+      "weak_negative_cells": 244,
+      "foreground_fraction": 0.06402324140071869,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        674,
+        1871
+      ],
+      "collision_cells": 0,
+      "valid_cells": 94,
+      "foreground_mass": 10.027451515197754,
+      "positive_binary": 0.06402324140071869,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 197,
+      "key": "0119301a01cee4e8|0|0",
+      "image_id": "0119301a01cee4e8",
+      "crop_box": [
+        450,
+        117,
+        1024,
+        226
+      ],
+      "hw": [
+        7,
+        37
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 36,
+      "weak_negative_cells": 223,
+      "foreground_fraction": 0.10676054656505585,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4264
+      ],
+      "collision_cells": 0,
+      "valid_cells": 136,
+      "foreground_mass": 18.988235473632812,
+      "positive_binary": 0.10676054656505585,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 198,
+      "key": "769aae4df315ddf7|0|0",
+      "image_id": "769aae4df315ddf7",
+      "crop_box": [
+        620,
+        425,
+        789,
+        466
+      ],
+      "hw": [
+        8,
+        33
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 62,
+      "weak_negative_cells": 202,
+      "foreground_fraction": 0.16038325428962708,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8973
+      ],
+      "collision_cells": 0,
+      "valid_cells": 205,
+      "foreground_mass": 40.086273193359375,
+      "positive_binary": 0.16038325428962708,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 199,
+      "key": "73db6439b8b9aa38|1|0",
+      "image_id": "73db6439b8b9aa38",
+      "crop_box": [
+        13,
+        453,
+        324,
+        682
+      ],
+      "hw": [
+        14,
+        19
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 12,
+      "weak_negative_cells": 254,
+      "foreground_fraction": 0.0189591646194458,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        888
+      ],
+      "collision_cells": 0,
+      "valid_cells": 28,
+      "foreground_mass": 3.5686275959014893,
+      "positive_binary": 0.0189591646194458,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 200,
+      "key": "e5d8b8e399534087|3|0",
+      "image_id": "e5d8b8e399534087",
+      "crop_box": [
+        191,
+        681,
+        325,
+        714
+      ],
+      "hw": [
+        8,
+        33
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 30,
+      "weak_negative_cells": 234,
+      "foreground_fraction": 0.06140820309519768,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        838,
+        1219,
+        1127
+      ],
+      "collision_cells": 0,
+      "valid_cells": 104,
+      "foreground_mass": 12.517647743225098,
+      "positive_binary": 0.06140820309519768,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 201,
+      "key": "8e05ec4837a49ba2|1|0",
+      "image_id": "8e05ec4837a49ba2",
+      "crop_box": [
+        204,
+        103,
+        439,
+        176
+      ],
+      "hw": [
+        9,
+        29
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 102,
+      "weak_negative_cells": 159,
+      "foreground_fraction": 0.2999474108219147,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        14972
+      ],
+      "collision_cells": 0,
+      "valid_cells": 362,
+      "foreground_mass": 71.75686645507812,
+      "positive_binary": 0.2999474108219147,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 202,
+      "key": "9aa0e3eefab619da|0|0",
+      "image_id": "9aa0e3eefab619da",
+      "crop_box": [
+        473,
+        285,
+        552,
+        307
+      ],
+      "hw": [
+        9,
+        31
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 59,
+      "weak_negative_cells": 220,
+      "foreground_fraction": 0.15575234591960907,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5761
+      ],
+      "collision_cells": 0,
+      "valid_cells": 201,
+      "foreground_mass": 27.48235321044922,
+      "positive_binary": 0.15575234591960907,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 203,
+      "key": "0c59f697a9e3b219|2|0",
+      "image_id": "0c59f697a9e3b219",
+      "crop_box": [
+        324,
+        209,
+        653,
+        301
+      ],
+      "hw": [
+        9,
+        31
+      ],
+      "matched_polygons": 7,
+      "positive_cells": 76,
+      "weak_negative_cells": 203,
+      "foreground_fraction": 0.16189470887184143,
+      "supported_words": 7,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1507,
+        1309,
+        3259,
+        378,
+        569,
+        419,
+        318
+      ],
+      "collision_cells": 0,
+      "valid_cells": 261,
+      "foreground_mass": 31.43921661376953,
+      "positive_binary": 0.16189470887184143,
+      "glyph_nonzero_classes": 16
+    },
+    {
+      "index": 204,
+      "key": "e65b28aa03c9d801|0|0",
+      "image_id": "e65b28aa03c9d801",
+      "crop_box": [
+        558,
+        257,
+        716,
+        314
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 99,
+      "weak_negative_cells": 171,
+      "foreground_fraction": 0.2736673951148987,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8706
+      ],
+      "collision_cells": 0,
+      "valid_cells": 328,
+      "foreground_mass": 40.9058837890625,
+      "positive_binary": 0.2736673951148987,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 205,
+      "key": "0716bb43509ee885|0|0",
+      "image_id": "0716bb43509ee885",
+      "crop_box": [
+        799,
+        594,
+        1013,
+        651
+      ],
+      "hw": [
+        9,
+        32
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 168,
+      "weak_negative_cells": 120,
+      "foreground_fraction": 0.4829521179199219,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        17868
+      ],
+      "collision_cells": 0,
+      "valid_cells": 598,
+      "foreground_mass": 83.72549438476562,
+      "positive_binary": 0.4829521179199219,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 206,
+      "key": "01a56abd2f39e143|0|0",
+      "image_id": "01a56abd2f39e143",
+      "crop_box": [
+        65,
+        210,
+        331,
+        352
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 7,
+      "weak_negative_cells": 257,
+      "foreground_fraction": 0.010279263369739056,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        624
+      ],
+      "collision_cells": 0,
+      "valid_cells": 19,
+      "foreground_mass": 2.3411765098571777,
+      "positive_binary": 0.010279263369739056,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 207,
+      "key": "7fe1c504a473764f|1|0",
+      "image_id": "7fe1c504a473764f",
+      "crop_box": [
+        308,
+        36,
+        589,
+        220
+      ],
+      "hw": [
+        13,
+        20
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 24,
+      "weak_negative_cells": 236,
+      "foreground_fraction": 0.046138763427734375,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1174
+      ],
+      "collision_cells": 0,
+      "valid_cells": 60,
+      "foreground_mass": 5.274509429931641,
+      "positive_binary": 0.046138763427734375,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 208,
+      "key": "f15ce9950ae74b3f|17|0",
+      "image_id": "f15ce9950ae74b3f",
+      "crop_box": [
+        315,
+        45,
+        522,
+        145
+      ],
+      "hw": [
+        12,
+        24
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 89,
+      "weak_negative_cells": 199,
+      "foreground_fraction": 0.22814543545246124,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3458,
+        649,
+        2839,
+        1344,
+        698
+      ],
+      "collision_cells": 0,
+      "valid_cells": 316,
+      "foreground_mass": 38.27450942993164,
+      "positive_binary": 0.22814543545246124,
+      "glyph_nonzero_classes": 14
+    },
+    {
+      "index": 209,
+      "key": "100df65d0b62c99f|14|0",
+      "image_id": "100df65d0b62c99f",
+      "crop_box": [
+        489,
+        769,
+        705,
+        931
+      ],
+      "hw": [
+        14,
+        19
+      ],
+      "matched_polygons": 8,
+      "positive_cells": 23,
+      "weak_negative_cells": 243,
+      "foreground_fraction": 0.021037887781858444,
+      "supported_words": 8,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        176,
+        74,
+        31,
+        31,
+        46,
+        210,
+        86,
+        353
+      ],
+      "collision_cells": 0,
+      "valid_cells": 54,
+      "foreground_mass": 3.5921571254730225,
+      "positive_binary": 0.021037887781858444,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 210,
+      "key": "6e39199fda8a19c4|1|0",
+      "image_id": "6e39199fda8a19c4",
+      "crop_box": [
+        291,
+        152,
+        620,
+        545
+      ],
+      "hw": [
+        18,
+        15
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 68,
+      "weak_negative_cells": 202,
+      "foreground_fraction": 0.16387800872325897,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1688,
+        3119,
+        816
+      ],
+      "collision_cells": 0,
+      "valid_cells": 218,
+      "foreground_mass": 25.505882263183594,
+      "positive_binary": 0.16387800872325897,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 211,
+      "key": "94fdd7961c55fe6e|13|0",
+      "image_id": "94fdd7961c55fe6e",
+      "crop_box": [
+        183,
+        708,
+        683,
+        745
+      ],
+      "hw": [
+        5,
+        59
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 83,
+      "weak_negative_cells": 212,
+      "foreground_fraction": 0.19663676619529724,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4048,
+        1122,
+        664,
+        414
+      ],
+      "collision_cells": 0,
+      "valid_cells": 279,
+      "foreground_mass": 25.749021530151367,
+      "positive_binary": 0.19663676619529724,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 212,
+      "key": "b58a5b90843f5c2c|6|0",
+      "image_id": "b58a5b90843f5c2c",
+      "crop_box": [
+        379,
+        459,
+        848,
+        565
+      ],
+      "hw": [
+        8,
+        34
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 57,
+      "weak_negative_cells": 215,
+      "foreground_fraction": 0.11348038911819458,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2592,
+        2719
+      ],
+      "collision_cells": 0,
+      "valid_cells": 185,
+      "foreground_mass": 20.14902114868164,
+      "positive_binary": 0.11348038911819458,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 213,
+      "key": "8d0e8d47ae7e58f8|2|0",
+      "image_id": "8d0e8d47ae7e58f8",
+      "crop_box": [
+        73,
+        680,
+        262,
+        760
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 116,
+      "weak_negative_cells": 159,
+      "foreground_fraction": 0.34129056334495544,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        13027,
+        1657,
+        1495
+      ],
+      "collision_cells": 0,
+      "valid_cells": 419,
+      "foreground_mass": 73.35686492919922,
+      "positive_binary": 0.34129056334495544,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 214,
+      "key": "4d9282b72f83bce1|0|0",
+      "image_id": "4d9282b72f83bce1",
+      "crop_box": [
+        0,
+        299,
+        1024,
+        447
+      ],
+      "hw": [
+        7,
+        43
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 120,
+      "weak_negative_cells": 181,
+      "foreground_fraction": 0.375962495803833,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        13589
+      ],
+      "collision_cells": 0,
+      "valid_cells": 460,
+      "foreground_mass": 63.20784378051758,
+      "positive_binary": 0.375962495803833,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 215,
+      "key": "b5d528814318ec54|8|0",
+      "image_id": "b5d528814318ec54",
+      "crop_box": [
+        307,
+        568,
+        482,
+        710
+      ],
+      "hw": [
+        15,
+        18
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 73,
+      "weak_negative_cells": 197,
+      "foreground_fraction": 0.17726942896842957,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1689,
+        3647,
+        2560,
+        664
+      ],
+      "collision_cells": 0,
+      "valid_cells": 242,
+      "foreground_mass": 36.98039627075195,
+      "positive_binary": 0.17726942896842957,
+      "glyph_nonzero_classes": 13
+    },
+    {
+      "index": 216,
+      "key": "75abd89790812733|6|0",
+      "image_id": "75abd89790812733",
+      "crop_box": [
+        336,
+        296,
+        451,
+        380
+      ],
+      "hw": [
+        14,
+        19
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 52,
+      "weak_negative_cells": 214,
+      "foreground_fraction": 0.14315199851989746,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2027,
+        1649,
+        1054
+      ],
+      "collision_cells": 0,
+      "valid_cells": 181,
+      "foreground_mass": 19.803922653198242,
+      "positive_binary": 0.14315199851989746,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 217,
+      "key": "b2d16035d5b1ee90|77|0",
+      "image_id": "b2d16035d5b1ee90",
+      "crop_box": [
+        88,
+        336,
+        250,
+        367
+      ],
+      "hw": [
+        7,
+        37
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 88,
+      "weak_negative_cells": 171,
+      "foreground_fraction": 0.22928306460380554,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        4903,
+        5990
+      ],
+      "collision_cells": 0,
+      "valid_cells": 282,
+      "foreground_mass": 49.400001525878906,
+      "positive_binary": 0.22928306460380554,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 218,
+      "key": "5d5659e5227afd04|0|0",
+      "image_id": "5d5659e5227afd04",
+      "crop_box": [
+        23,
+        105,
+        265,
+        193
+      ],
+      "hw": [
+        10,
+        27
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 158,
+      "weak_negative_cells": 112,
+      "foreground_fraction": 0.46037763357162476,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        19518
+      ],
+      "collision_cells": 0,
+      "valid_cells": 543,
+      "foreground_mass": 94.49019622802734,
+      "positive_binary": 0.46037763357162476,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 219,
+      "key": "e9d16f601e75fdb7|46|0",
+      "image_id": "e9d16f601e75fdb7",
+      "crop_box": [
+        541,
+        683,
+        680,
+        768
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 156,
+      "weak_negative_cells": 117,
+      "foreground_fraction": 0.443740576505661,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        6741,
+        2318,
+        9337
+      ],
+      "collision_cells": 0,
+      "valid_cells": 560,
+      "foreground_mass": 83.94902038574219,
+      "positive_binary": 0.443740576505661,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 220,
+      "key": "d44148249cdf42a3|25|0",
+      "image_id": "d44148249cdf42a3",
+      "crop_box": [
+        221,
+        457,
+        348,
+        576
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 65,
+      "weak_negative_cells": 207,
+      "foreground_fraction": 0.15333044528961182,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3938
+      ],
+      "collision_cells": 0,
+      "valid_cells": 210,
+      "foreground_mass": 19.16470718383789,
+      "positive_binary": 0.15333044528961182,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 221,
+      "key": "e70feabeca219c96|41|0",
+      "image_id": "e70feabeca219c96",
+      "crop_box": [
+        328,
+        590,
+        579,
+        768
+      ],
+      "hw": [
+        14,
+        19
+      ],
+      "matched_polygons": 17,
+      "positive_cells": 187,
+      "weak_negative_cells": 79,
+      "foreground_fraction": 0.5241485834121704,
+      "supported_words": 17,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        757,
+        1234,
+        379,
+        2195,
+        812,
+        960,
+        418,
+        1122,
+        1936,
+        1346,
+        2733,
+        2277,
+        319,
+        329,
+        332,
+        2838,
+        915
+      ],
+      "collision_cells": 0,
+      "valid_cells": 713,
+      "foreground_mass": 82.85882568359375,
+      "positive_binary": 0.5241485834121704,
+      "glyph_nonzero_classes": 27
+    },
+    {
+      "index": 222,
+      "key": "2f2ff78adbd93c85|0|0",
+      "image_id": "2f2ff78adbd93c85",
+      "crop_box": [
+        357,
+        352,
+        407,
+        496
+      ],
+      "hw": [
+        28,
+        10
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 139,
+      "weak_negative_cells": 141,
+      "foreground_fraction": 0.39137253165245056,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2385
+      ],
+      "collision_cells": 0,
+      "valid_cells": 488,
+      "foreground_mass": 10.290197372436523,
+      "positive_binary": 0.39137253165245056,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 223,
+      "key": "7222c8fac8720dee|2|0",
+      "image_id": "7222c8fac8720dee",
+      "crop_box": [
+        281,
+        225,
+        522,
+        270
+      ],
+      "hw": [
+        7,
+        38
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 140,
+      "weak_negative_cells": 126,
+      "foreground_fraction": 0.35857290029525757,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        16367
+      ],
+      "collision_cells": 0,
+      "valid_cells": 432,
+      "foreground_mass": 75.18431854248047,
+      "positive_binary": 0.35857290029525757,
+      "glyph_nonzero_classes": 9
+    },
+    {
+      "index": 224,
+      "key": "43eaea9770caa521|17|0",
+      "image_id": "43eaea9770caa521",
+      "crop_box": [
+        310,
+        563,
+        845,
+        697
+      ],
+      "hw": [
+        9,
+        32
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 15,
+      "weak_negative_cells": 273,
+      "foreground_fraction": 0.0145560996606946,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        427,
+        272,
+        138,
+        137
+      ],
+      "collision_cells": 0,
+      "valid_cells": 38,
+      "foreground_mass": 3.4196078777313232,
+      "positive_binary": 0.0145560996606946,
+      "glyph_nonzero_classes": 12
+    },
+    {
+      "index": 225,
+      "key": "af642bd01537b8c8|11|0",
+      "image_id": "af642bd01537b8c8",
+      "crop_box": [
+        10,
+        131,
+        473,
+        380
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 6,
+      "positive_cells": 49,
+      "weak_negative_cells": 215,
+      "foreground_fraction": 0.11320558935403824,
+      "supported_words": 6,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        467,
+        3200,
+        166,
+        117,
+        296,
+        617
+      ],
+      "collision_cells": 0,
+      "valid_cells": 171,
+      "foreground_mass": 18.443138122558594,
+      "positive_binary": 0.11320558935403824,
+      "glyph_nonzero_classes": 22
+    },
+    {
+      "index": 226,
+      "key": "612420dfc53e3223|15|0",
+      "image_id": "612420dfc53e3223",
+      "crop_box": [
+        809,
+        209,
+        868,
+        350
+      ],
+      "hw": [
+        25,
+        11
+      ],
+      "matched_polygons": 3,
+      "positive_cells": 108,
+      "weak_negative_cells": 167,
+      "foreground_fraction": 0.28956863284111023,
+      "supported_words": 3,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2141,
+        1862,
+        1233
+      ],
+      "collision_cells": 0,
+      "valid_cells": 373,
+      "foreground_mass": 22.61960792541504,
+      "positive_binary": 0.28956863284111023,
+      "glyph_nonzero_classes": 11
+    },
+    {
+      "index": 227,
+      "key": "6ae2c0c761192696|59|0",
+      "image_id": "6ae2c0c761192696",
+      "crop_box": [
+        273,
+        325,
+        627,
+        484
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 9,
+      "positive_cells": 54,
+      "weak_negative_cells": 210,
+      "foreground_fraction": 0.09953951835632324,
+      "supported_words": 9,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        421,
+        197,
+        757,
+        250,
+        12,
+        474,
+        166,
+        120,
+        787
+      ],
+      "collision_cells": 0,
+      "valid_cells": 161,
+      "foreground_mass": 13.054903030395508,
+      "positive_binary": 0.09953951835632324,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 228,
+      "key": "5e05754297e6b2cd|4|0",
+      "image_id": "5e05754297e6b2cd",
+      "crop_box": [
+        69,
+        169,
+        137,
+        212
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 65,
+      "weak_negative_cells": 208,
+      "foreground_fraction": 0.1825612187385559,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8120
+      ],
+      "collision_cells": 0,
+      "valid_cells": 230,
+      "foreground_mass": 38.54509735107422,
+      "positive_binary": 0.1825612187385559,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 229,
+      "key": "656a144ad66425de|4|0",
+      "image_id": "656a144ad66425de",
+      "crop_box": [
+        454,
+        384,
+        681,
+        546
+      ],
+      "hw": [
+        14,
+        19
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 8,
+      "weak_negative_cells": 258,
+      "foreground_fraction": 0.005572755355387926,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        138,
+        154
+      ],
+      "collision_cells": 0,
+      "valid_cells": 16,
+      "foreground_mass": 1.0862746238708496,
+      "positive_binary": 0.005572755355387926,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 230,
+      "key": "81ffeb4dbd6f287e|7|0",
+      "image_id": "81ffeb4dbd6f287e",
+      "crop_box": [
+        157,
+        412,
+        248,
+        461
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 18,
+      "weak_negative_cells": 246,
+      "foreground_fraction": 0.035843733698129654,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1200
+      ],
+      "collision_cells": 0,
+      "valid_cells": 51,
+      "foreground_mass": 5.047059059143066,
+      "positive_binary": 0.035843733698129654,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 231,
+      "key": "020c3a6ab62e4020|26|0",
+      "image_id": "020c3a6ab62e4020",
+      "crop_box": [
+        180,
+        249,
+        226,
+        274
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 73,
+      "weak_negative_cells": 191,
+      "foreground_fraction": 0.20619429647922516,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8622
+      ],
+      "collision_cells": 0,
+      "valid_cells": 252,
+      "foreground_mass": 40.71372604370117,
+      "positive_binary": 0.20619429647922516,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 232,
+      "key": "a0cf843d918ab4e9|5|0",
+      "image_id": "a0cf843d918ab4e9",
+      "crop_box": [
+        165,
+        811,
+        218,
+        835
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 112,
+      "weak_negative_cells": 152,
+      "foreground_fraction": 0.33672013878822327,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        16781
+      ],
+      "collision_cells": 0,
+      "valid_cells": 401,
+      "foreground_mass": 80.89804077148438,
+      "positive_binary": 0.33672013878822327,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 233,
+      "key": "54b309df74190a9b|5|0",
+      "image_id": "54b309df74190a9b",
+      "crop_box": [
+        147,
+        838,
+        256,
+        896
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 62,
+      "weak_negative_cells": 202,
+      "foreground_fraction": 0.1687314361333847,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8260
+      ],
+      "collision_cells": 0,
+      "valid_cells": 208,
+      "foreground_mass": 38.24313735961914,
+      "positive_binary": 0.1687314361333847,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 234,
+      "key": "4f5b57009c9d193c|20|0",
+      "image_id": "4f5b57009c9d193c",
+      "crop_box": [
+        374,
+        178,
+        476,
+        286
+      ],
+      "hw": [
+        17,
+        16
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 22,
+      "weak_negative_cells": 250,
+      "foreground_fraction": 0.04702999070286751,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2019
+      ],
+      "collision_cells": 0,
+      "valid_cells": 71,
+      "foreground_mass": 9.133333206176758,
+      "positive_binary": 0.04702999070286751,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 235,
+      "key": "e5a7685fe2d8686c|16|0",
+      "image_id": "e5a7685fe2d8686c",
+      "crop_box": [
+        840,
+        482,
+        888,
+        528
+      ],
+      "hw": [
+        16,
+        17
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 143,
+      "weak_negative_cells": 129,
+      "foreground_fraction": 0.4230248034000397,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        17273
+      ],
+      "collision_cells": 0,
+      "valid_cells": 483,
+      "foreground_mass": 84.062744140625,
+      "positive_binary": 0.4230248034000397,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 236,
+      "key": "a95bf6f53759100c|0|0",
+      "image_id": "a95bf6f53759100c",
+      "crop_box": [
+        329,
+        554,
+        476,
+        628
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 50,
+      "weak_negative_cells": 226,
+      "foreground_fraction": 0.13955669105052948,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3462,
+        3101
+      ],
+      "collision_cells": 0,
+      "valid_cells": 184,
+      "foreground_mass": 29.27843475341797,
+      "positive_binary": 0.13955669105052948,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 237,
+      "key": "930cc65eb190531c|0|0",
+      "image_id": "930cc65eb190531c",
+      "crop_box": [
+        465,
+        66,
+        635,
+        142
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 118,
+      "weak_negative_cells": 146,
+      "foreground_fraction": 0.36622104048728943,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        8196,
+        8675
+      ],
+      "collision_cells": 0,
+      "valid_cells": 434,
+      "foreground_mass": 79.30196380615234,
+      "positive_binary": 0.36622104048728943,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 238,
+      "key": "0a623bc78056163d|9|0",
+      "image_id": "0a623bc78056163d",
+      "crop_box": [
+        587,
+        337,
+        696,
+        386
+      ],
+      "hw": [
+        11,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 111,
+      "weak_negative_cells": 153,
+      "foreground_fraction": 0.3057338297367096,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        10122
+      ],
+      "collision_cells": 0,
+      "valid_cells": 369,
+      "foreground_mass": 45.929412841796875,
+      "positive_binary": 0.3057338297367096,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 239,
+      "key": "cec113b5b5ebff01|16|0",
+      "image_id": "cec113b5b5ebff01",
+      "crop_box": [
+        482,
+        722,
+        679,
+        838
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 74,
+      "weak_negative_cells": 199,
+      "foreground_fraction": 0.17751921713352203,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1884,
+        2517,
+        2166,
+        2992
+      ],
+      "collision_cells": 0,
+      "valid_cells": 250,
+      "foreground_mass": 41.694122314453125,
+      "positive_binary": 0.17751921713352203,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 240,
+      "key": "3d1d740711f5116f|7|0",
+      "image_id": "3d1d740711f5116f",
+      "crop_box": [
+        0,
+        0,
+        374,
+        515
+      ],
+      "hw": [
+        19,
+        14
+      ],
+      "matched_polygons": 5,
+      "positive_cells": 24,
+      "weak_negative_cells": 242,
+      "foreground_fraction": 0.03508772328495979,
+      "supported_words": 5,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        450,
+        188,
+        242,
+        322,
+        310
+      ],
+      "collision_cells": 0,
+      "valid_cells": 74,
+      "foreground_mass": 5.109804153442383,
+      "positive_binary": 0.03508772328495979,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 241,
+      "key": "d59afa7320be14aa|15|0",
+      "image_id": "d59afa7320be14aa",
+      "crop_box": [
+        869,
+        251,
+        1024,
+        354
+      ],
+      "hw": [
+        14,
+        20
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 36,
+      "weak_negative_cells": 244,
+      "foreground_fraction": 0.0846218466758728,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2823
+      ],
+      "collision_cells": 0,
+      "valid_cells": 118,
+      "foreground_mass": 12.827451705932617,
+      "positive_binary": 0.0846218466758728,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 242,
+      "key": "e6f00cf435e8f2f8|6|0",
+      "image_id": "e6f00cf435e8f2f8",
+      "crop_box": [
+        517,
+        145,
+        747,
+        274
+      ],
+      "hw": [
+        12,
+        22
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 51,
+      "weak_negative_cells": 213,
+      "foreground_fraction": 0.10659536719322205,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2214,
+        1393
+      ],
+      "collision_cells": 0,
+      "valid_cells": 154,
+      "foreground_mass": 15.705883026123047,
+      "positive_binary": 0.10659536719322205,
+      "glyph_nonzero_classes": 7
+    },
+    {
+      "index": 243,
+      "key": "0ccf8b07282381f4|2|0",
+      "image_id": "0ccf8b07282381f4",
+      "crop_box": [
+        82,
+        329,
+        225,
+        346
+      ],
+      "hw": [
+        6,
+        47
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 77,
+      "weak_negative_cells": 205,
+      "foreground_fraction": 0.2149631381034851,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        9385
+      ],
+      "collision_cells": 0,
+      "valid_cells": 272,
+      "foreground_mass": 41.91764831542969,
+      "positive_binary": 0.2149631381034851,
+      "glyph_nonzero_classes": 8
+    },
+    {
+      "index": 244,
+      "key": "92b398b811359bd3|0|0",
+      "image_id": "92b398b811359bd3",
+      "crop_box": [
+        284,
+        0,
+        673,
+        245
+      ],
+      "hw": [
+        13,
+        21
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 37,
+      "weak_negative_cells": 236,
+      "foreground_fraction": 0.08062917739152908,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        3001,
+        2147
+      ],
+      "collision_cells": 0,
+      "valid_cells": 119,
+      "foreground_mass": 22.898040771484375,
+      "positive_binary": 0.08062917739152908,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 245,
+      "key": "2b133f90207f3fa6|72|0",
+      "image_id": "2b133f90207f3fa6",
+      "crop_box": [
+        492,
+        229,
+        527,
+        279
+      ],
+      "hw": [
+        20,
+        14
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 63,
+      "weak_negative_cells": 217,
+      "foreground_fraction": 0.14619047939777374,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        5944,
+        751
+      ],
+      "collision_cells": 0,
+      "valid_cells": 203,
+      "foreground_mass": 30.57647132873535,
+      "positive_binary": 0.14619047939777374,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 246,
+      "key": "b8b0a9074b594835|9|0",
+      "image_id": "b8b0a9074b594835",
+      "crop_box": [
+        605,
+        460,
+        708,
+        496
+      ],
+      "hw": [
+        10,
+        28
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 115,
+      "weak_negative_cells": 165,
+      "foreground_fraction": 0.3173249363899231,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        13051
+      ],
+      "collision_cells": 0,
+      "valid_cells": 388,
+      "foreground_mass": 62.83921813964844,
+      "positive_binary": 0.3173249363899231,
+      "glyph_nonzero_classes": 4
+    },
+    {
+      "index": 247,
+      "key": "763c2193e7b3e780|0|0",
+      "image_id": "763c2193e7b3e780",
+      "crop_box": [
+        682,
+        556,
+        954,
+        640
+      ],
+      "hw": [
+        9,
+        29
+      ],
+      "matched_polygons": 2,
+      "positive_cells": 13,
+      "weak_negative_cells": 248,
+      "foreground_fraction": 0.02468634955585003,
+      "supported_words": 2,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        551,
+        474
+      ],
+      "collision_cells": 0,
+      "valid_cells": 37,
+      "foreground_mass": 3.529411792755127,
+      "positive_binary": 0.02468634955585003,
+      "glyph_nonzero_classes": 6
+    },
+    {
+      "index": 248,
+      "key": "5490764f638b34ce|23|0",
+      "image_id": "5490764f638b34ce",
+      "crop_box": [
+        446,
+        192,
+        909,
+        417
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 11,
+      "positive_cells": 48,
+      "weak_negative_cells": 228,
+      "foreground_fraction": 0.06025859713554382,
+      "supported_words": 11,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        215,
+        186,
+        79,
+        215,
+        452,
+        85,
+        224,
+        215,
+        800,
+        325,
+        215
+      ],
+      "collision_cells": 0,
+      "valid_cells": 118,
+      "foreground_mass": 10.572549819946289,
+      "positive_binary": 0.06025859713554382,
+      "glyph_nonzero_classes": 10
+    },
+    {
+      "index": 249,
+      "key": "93f754953dc8249a|3|0",
+      "image_id": "93f754953dc8249a",
+      "crop_box": [
+        398,
+        768,
+        640,
+        884
+      ],
+      "hw": [
+        12,
+        24
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 150,
+      "weak_negative_cells": 138,
+      "foreground_fraction": 0.41267701983451843,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        16788
+      ],
+      "collision_cells": 0,
+      "valid_cells": 536,
+      "foreground_mass": 80.80392456054688,
+      "positive_binary": 0.41267701983451843,
+      "glyph_nonzero_classes": 3
+    },
+    {
+      "index": 250,
+      "key": "621126bbfca71c1b|22|0",
+      "image_id": "621126bbfca71c1b",
+      "crop_box": [
+        214,
+        468,
+        572,
+        575
+      ],
+      "hw": [
+        9,
+        30
+      ],
+      "matched_polygons": 11,
+      "positive_cells": 63,
+      "weak_negative_cells": 207,
+      "foreground_fraction": 0.1282062530517578,
+      "supported_words": 11,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2094,
+        985,
+        429,
+        155,
+        815,
+        706,
+        461,
+        147,
+        198,
+        103,
+        433
+      ],
+      "collision_cells": 0,
+      "valid_cells": 200,
+      "foreground_mass": 23.749019622802734,
+      "positive_binary": 0.1282062530517578,
+      "glyph_nonzero_classes": 32
+    },
+    {
+      "index": 251,
+      "key": "a4fd8f6a2e0d0878|7|0",
+      "image_id": "a4fd8f6a2e0d0878",
+      "crop_box": [
+        72,
+        354,
+        316,
+        480
+      ],
+      "hw": [
+        12,
+        23
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 6,
+      "weak_negative_cells": 270,
+      "foreground_fraction": 0.006351236253976822,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        341
+      ],
+      "collision_cells": 0,
+      "valid_cells": 12,
+      "foreground_mass": 1.2039215564727783,
+      "positive_binary": 0.006351236253976822,
+      "glyph_nonzero_classes": 2
+    },
+    {
+      "index": 252,
+      "key": "5c70978185d787ad|11|0",
+      "image_id": "5c70978185d787ad",
+      "crop_box": [
+        534,
+        781,
+        594,
+        853
+      ],
+      "hw": [
+        18,
+        15
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 53,
+      "weak_negative_cells": 217,
+      "foreground_fraction": 0.12803195416927338,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2037
+      ],
+      "collision_cells": 0,
+      "valid_cells": 174,
+      "foreground_mass": 8.937254905700684,
+      "positive_binary": 0.12803195416927338,
+      "glyph_nonzero_classes": 5
+    },
+    {
+      "index": 253,
+      "key": "46eb6860ed850610|116|0",
+      "image_id": "46eb6860ed850610",
+      "crop_box": [
+        168,
+        359,
+        347,
+        433
+      ],
+      "hw": [
+        11,
+        25
+      ],
+      "matched_polygons": 24,
+      "positive_cells": 197,
+      "weak_negative_cells": 78,
+      "foreground_fraction": 0.5636363625526428,
+      "supported_words": 24,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        2179,
+        1320,
+        1479,
+        888,
+        2114,
+        1673,
+        1601,
+        703,
+        1310,
+        1276,
+        1450,
+        1572,
+        393,
+        844,
+        603,
+        1261,
+        1728,
+        1025,
+        2245,
+        424,
+        1428,
+        460,
+        467,
+        161
+      ],
+      "collision_cells": 0,
+      "valid_cells": 726,
+      "foreground_mass": 117.24314880371094,
+      "positive_binary": 0.5636363625526428,
+      "glyph_nonzero_classes": 31
+    },
+    {
+      "index": 254,
+      "key": "0a09fa63a3ff1cc9|2|0",
+      "image_id": "0a09fa63a3ff1cc9",
+      "crop_box": [
+        441,
+        158,
+        1024,
+        544
+      ],
+      "hw": [
+        14,
+        21
+      ],
+      "matched_polygons": 4,
+      "positive_cells": 21,
+      "weak_negative_cells": 273,
+      "foreground_fraction": 0.01473922934383154,
+      "supported_words": 4,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        342,
+        254,
+        188,
+        272
+      ],
+      "collision_cells": 0,
+      "valid_cells": 42,
+      "foreground_mass": 3.17254900932312,
+      "positive_binary": 0.01473922934383154,
+      "glyph_nonzero_classes": 15
+    },
+    {
+      "index": 255,
+      "key": "1bd6fc30c042c4c6|1|0",
+      "image_id": "1bd6fc30c042c4c6",
+      "crop_box": [
+        0,
+        600,
+        122,
+        681
+      ],
+      "hw": [
+        14,
+        20
+      ],
+      "matched_polygons": 1,
+      "positive_cells": 15,
+      "weak_negative_cells": 265,
+      "foreground_fraction": 0.02413165383040905,
+      "supported_words": 1,
+      "unsupported": {},
+      "visible_pixels_per_word": [
+        1204
+      ],
+      "collision_cells": 0,
+      "valid_cells": 44,
+      "foreground_mass": 5.396078586578369,
+      "positive_binary": 0.02413165383040905,
+      "glyph_nonzero_classes": 3
+    }
+  ]
+}

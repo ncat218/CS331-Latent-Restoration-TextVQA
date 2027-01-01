@@ -1,0 +1,1 @@
+Historical configs are retained per experiment under ../experiments/NB*/configs and notebook18b_blur_vs_lr4. This avoids merging incompatible notebooks into a fabricated common config. Local paths belong in ../../configs/paths.local.json.

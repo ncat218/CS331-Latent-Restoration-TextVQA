@@ -1,0 +1,112 @@
+[
+  {
+    "category": "inside",
+    "qid": 13929,
+    "image_id": "fda446d101d78b33",
+    "answer": "shuffle",
+    "roi": [
+      266.084,
+      224.528,
+      506.856,
+      408.29200000000003
+    ],
+    "resized_wh": [
+      532,
+      392
+    ],
+    "token_hw": [
+      14,
+      19
+    ],
+    "answer_token_count": 6,
+    "n_exact_boxes": 1
+  },
+  {
+    "category": "clipped",
+    "qid": 24414,
+    "image_id": "fb0f494a2e128f55",
+    "answer": "32",
+    "roi": [
+      415.926,
+      270.002,
+      479.584,
+      316.46799999999996
+    ],
+    "resized_wh": [
+      532,
+      392
+    ],
+    "token_hw": [
+      14,
+      19
+    ],
+    "answer_token_count": 252,
+    "n_exact_boxes": 1
+  },
+  {
+    "category": "outside",
+    "qid": 34372,
+    "image_id": "841f5ebf82965c1f",
+    "answer": "glico",
+    "roi": [
+      480.85999999999996,
+      689.722,
+      680.0,
+      864.078
+    ],
+    "resized_wh": [
+      504,
+      420
+    ],
+    "token_hw": [
+      15,
+      18
+    ],
+    "answer_token_count": 0,
+    "n_exact_boxes": 1
+  },
+  {
+    "category": "multiple",
+    "qid": 5893,
+    "image_id": "43b1c61ec2be76b4",
+    "answer": "chic",
+    "roi": [
+      174.16,
+      45.922,
+      359.59000000000003,
+      179.608
+    ],
+    "resized_wh": [
+      532,
+      392
+    ],
+    "token_hw": [
+      14,
+      19
+    ],
+    "answer_token_count": 150,
+    "n_exact_boxes": 2
+  },
+  {
+    "category": "unmatched",
+    "qid": 7451,
+    "image_id": "1046d88e09ab13e3",
+    "answer": "7",
+    "roi": [
+      476.81,
+      303.542,
+      584.75,
+      347.628
+    ],
+    "resized_wh": [
+      728,
+      308
+    ],
+    "token_hw": [
+      11,
+      26
+    ],
+    "answer_token_count": 0,
+    "n_exact_boxes": 0
+  }
+]

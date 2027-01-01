@@ -1,0 +1,4188 @@
+{
+  "scope": "Local static/CLI checks only. No training, model inference or Slurm submission.",
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "syntax": [
+    {
+      "path": "demo/server.py",
+      "ok": true
+    },
+    {
+      "path": "demo/start.py",
+      "ok": true
+    },
+    {
+      "path": "tools/configuration.py",
+      "ok": true
+    },
+    {
+      "path": "tools/prepare_notebook.py",
+      "ok": true
+    },
+    {
+      "path": "tools/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/scripts/infer.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/scripts/train.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/run_final_demo.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/run_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_checkpoint_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_final_demo.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_latent_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_recover_training.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/run_s1_crop_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-crossdeg/core.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-crossdeg/run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-crossdeg/selector.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-crossdeg/test_core.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-crossdeg/workflow.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_final_demo.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_latent_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/run_s1_crop_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/compute_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/convergence_policy.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/crop_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/crop_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/crop_fusion.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/crop_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/crop_oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/crop_replay.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/crop_restore_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/dbnet_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/final_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/final_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/followup_common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/fusion_confirm.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/latent_methods.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/latent_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/prepare_s1_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/pre_11305.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/restoration_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/restoration_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/s1_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/sdrpn_backend.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/sdrpn_runtime.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/sdrpn_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/selector_assets.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/verify_final_artifacts.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/vicrop_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/scripts/visionrl2_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_crop_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_crop_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_crop_fusion.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_feature_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_identity_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_run_integrity.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_s0_reporting.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_s1.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-s1-crop-81bcfd0/tests/test_s1_expanded.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/cpu_checks.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/cpu_checks_pilot.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/cpu_checks_srmatrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/gate_vr.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/loss_pilot.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/sr.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/sr_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/summarize.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/swinir_arch.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/timm_compat.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/train_vitlora.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/vit_lora.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-restore2/r2/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/analyze_crop_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/checkpoint_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/checkpoint_matrix_plan.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/compute_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/convergence_policy.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/crop_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/crop_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/crop_fusion.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/crop_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/crop_oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/crop_replay.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/crop_restore_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/dbnet_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/final_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/final_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/followup_common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/fusion_confirm.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/latent_methods.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/latent_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/prepare_s1_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/pre_11305.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/restoration_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/restoration_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/resume_recovery.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/s1_a2_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/s1_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/sdrpn_backend.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/sdrpn_runtime.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/sdrpn_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/selector_assets.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/verify_final_artifacts.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/vicrop_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/scripts/visionrl2_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_checkpoint_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_crop_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_crop_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_crop_fusion.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_feature_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_identity_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_resume_recovery.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_run_integrity.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_s0_reporting.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_s1.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_s1_a2_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/qlrg-checkpoint-matrix-3ca5992/tests/test_s1_expanded.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/scripts/check_s1_cache.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/scripts/prepare_s1_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/tests/test_feature_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/tests/test_identity_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/tests/test_run_integrity.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/tests/test_s0_reporting.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/tests/test_s1.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/tests/test_s1_expanded.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/Q-LRG-Robust-Scene-Text-VQA/tests/test_s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/check_s1_cache.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/compute_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/final_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/final_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/followup_common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/prepare_s1_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/pre_11305.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_feature_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_identity_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_run_integrity.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_s0_reporting.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_s1.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_s1_expanded.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/src/snapshots/final-tooling-xszFH1L0/tests/test_s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_checkpoint_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_final_demo.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_latent_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_recover_training.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_s1_crop_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/run_semantic_restoration.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/analyze_crop_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/checkpoint_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/checkpoint_matrix_plan.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/compute_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/convergence_policy.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/crop_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/crop_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/crop_fusion.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/crop_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/crop_oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/crop_replay.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/crop_restore_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/dbnet_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/final_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/final_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/followup_common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/fusion_confirm.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/latent_methods.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/latent_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/prepare_s1_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/pre_11305.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/restoration_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/restoration_followup.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/resume_recovery.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/s1_a2_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/s1_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/sdrpn_backend.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/sdrpn_runtime.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/sdrpn_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/selector_assets.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/semantic_losses.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/semantic_restoration.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/verify_final_artifacts.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/vicrop_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/scripts/visionrl2_select.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_checkpoint_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_crop_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_crop_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_crop_fusion.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_feature_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_final_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_identity_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_resume_recovery.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_run_integrity.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_s0_reporting.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_s1.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_s1_a2_convergence.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_s1_expanded.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/semantic_source/tests/test_semantic_losses.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/run_final_demo.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/scripts/check_s1_cache.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/scripts/compute_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/scripts/final_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/scripts/final_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/scripts/followup_common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/scripts/prepare_s1_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/tests/test_feature_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/tests/test_identity_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/tests/test_run_integrity.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/tests/test_s0_reporting.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/tests/test_s1.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/tests/test_s1_expanded.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/results/official_52963/code/tests/test_s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/pre_11305.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/scripts/check_s1_cache.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/scripts/prepare_s1_study.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/tests/test_feature_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/tests/test_identity_injection.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/tests/test_run_integrity.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/tests/test_s0_reporting.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/tests/test_s1.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/tests/test_s1_expanded.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/pre_48633/code/tests/test_s1_storage.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/completion-bench-v1/completion_bench.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/completion-bench-v1/fusion_live_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/completion-bench-v1/run_completion.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/fusion-cost-recovery-v1/analyze.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/fusion-cost-recovery-v1/fusion_live_cost.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/fusion-cost-recovery-v1/resume.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/fusion-cost-recovery-v1/test_two_images.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/mixture-20261214/source/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/mixture-20261214/source/launch.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/mixture-20261214/source/mixture.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/mixture-20261214/source/selective.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/mixture-20261214/source/support.py",
+      "ok": true
+    },
+    {
+      "path": "LR4/experiments/post_report/mixture-20261214/source/test_protocol.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/scripts/infer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/architecture08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/fakes02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/fakes_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_02b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_data_fetch_roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_data_loaders.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_llm_reader.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_notebook01_smoke.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_notebook02_smoke.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_out_of_charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_task_1_24.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_task_1_25.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_task_3.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/tests/test_task_4.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/preflight.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/prepare_inputs.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/run_cells.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/diagnose_failure.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/diagnostics08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/experiment08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/postprocess08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/preflight08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/prepare_inputs08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/run_cells.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/verify_checkpoint08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/build_notebook09.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/eval09.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/postprocess09.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/preflight09.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/prepare_inputs09.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/run_cells.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/build_notebook10.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/eval10.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/postprocess10.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/preflight10.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/prepare_inputs10.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/run_cells.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/train10.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/training_examples10.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/attention11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/audit_attention11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/build_notebook11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/calibrate11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/checkpoint_gc11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/distill11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/eval11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/postprocess11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/preflight11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/prepare_inputs11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/test_distill11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/train11.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/build_notebook12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/calibrate12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/cam12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/context12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/eval12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/evaluate_targets12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/g2_feasibility12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/losses12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/objective12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/parameter_counts12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/postprocess12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/preflight12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/prepare_inputs12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/targets12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/train12.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/train12_recovery.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/common13.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/eval13.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/film13.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/postprocess13.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/train13.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/common13b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/eval13b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/film13b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/postprocess13b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/train13b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/common15.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/postprocess15.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/run15.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/analyze.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/audit_exposure.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/confirm_eval.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/image_control.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/lock_image_control.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/maybe_analyze.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/roi_generate.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_confirmation_v1/status.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/architecture_preflight16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/best_postprocess16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/clean_eval16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/clean_postprocess16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/common16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/data_audit16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/eval16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/eval_best16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/postprocess16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/probe16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/subgroups16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/train16.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/scripts/build_matched_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/analyze_A.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/analyze_C.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/annotation_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/audit_18b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/eval_A.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/eval_C.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/eval_OCR.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/trainer18b.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/trainer_nb06.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/train_pair.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/scripts/common14.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/scripts/postprocess14.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/scripts/run14.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB14/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13b/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/audit/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/audit/geometry_check.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/audit/polygon_gallery.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/audit/processor_grid_check.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/film/CLEVR_eval_with_q_type.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/film/vr/data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/film/vr/embedding.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/film/vr/preprocess.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/film/vr/programs.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/film/vr/utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/film/vr/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/cell_pointer/code/eval.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/cell_pointer/code/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/cell_pointer/code/utils/data_loader.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/cell_pointer/code/utils/utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/cell_pointer/code/utils/yolo_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB13/references/cell_pointer/code/utils/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB12/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB11/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB10/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB09/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/helpers/evaluator.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/architecture08.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB08/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/_upload/build_server_notebook.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/_upload/preflight.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/_upload/prepare_inputs.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/_upload/run_cells.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/_upload/stage_local.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/analysis02.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/blur.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/charset.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/checkpoint.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/config.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/data_audit.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/data_fetch.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/data_textocr.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/data_textvqa.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/enhancer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/env_utils.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/eval03.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/eval04.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/eval05.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/eval_runner.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/gates.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/manifest.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/metrics.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/nb02b_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/nb02_viz.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/qwen_wrap.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/roi.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/roi_gen.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/roi_report.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/split.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/supervision.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/train.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/train_data.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/train_llm.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/source/src/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/helpers/evaluator.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/src/joint07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/src/joint07_trainer.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/src/memory07.py",
+      "ok": true
+    },
+    {
+      "path": "GaussianBlur/experiments/NB07/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/src/roi_audit07.py",
+      "ok": true
+    },
+    {
+      "path": "demo/historical/cost_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "demo/historical/server.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/run_all.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/run_s1_crop_study.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/a0_audit.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/case_review.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/cli.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/common.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/data.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/evaluation.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/experiment.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/feature_injection.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/grid_alignment.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/grounding.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/oracle.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/qwen_wrapper.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/s1_data.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/s1_evaluate.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/s1_manifests.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/s1_model.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/s1_report.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/s1_run.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/qlrg/__init__.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/compute_cost.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/crop_benchmark.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/crop_followup.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/crop_fusion.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/crop_matrix.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/crop_replay.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/crop_restore_followup.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/dbnet_crop.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/followup_common.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/fusion_confirm.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/query_crop.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/sdrpn_backend.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/sdrpn_runtime.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/selector_assets.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/submit.py",
+      "ok": true
+    },
+    {
+      "path": "demo/dependencies/workflow_A_reference/scripts/vicrop_select.py",
+      "ok": true
+    }
+  ],
+  "cli": [
+    {
+      "path": "LR4/scripts/infer.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "path": "LR4/scripts/train.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "path": "GaussianBlur/scripts/infer.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "path": "demo/start.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "path": "tools/prepare_notebook.py",
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ],
+  "index_issues": [],
+  "syntax_total": 1032,
+  "syntax_failed": 0,
+  "notebooks": 25,
+  "source_hash_records": 541,
+  "source_hash_matches": 528,
+  "runtime_limitations": [
+    "GPU runtime not executed by export",
+    "Transformers/CUDA reader dependency stack not installed in export host",
+    "Own trained weights have no supplied public URLs",
+    "Some original source identifiers/runtime fingerprints missing",
+    "Original checkpoints are external; full end-to-end replay requires datasets and weights"
+  ],
+  "cpu_module_imports": {
+    "S1b_parameters": 1029152,
+    "no_PSU_Enhancer_parameters": 12900353,
+    "note": "Imported original modules and instantiated on CPU; no forward pass, optimizer update or model weights loaded."
+  },
+  "credential_scan": {
+    "checked_patterns": [
+      "Hugging Face token",
+      "GitHub token",
+      "SSH/RSA/EC private key header"
+    ],
+    "matches": 0,
+    "limitation": "Pattern scan is not a guarantee against every possible secret format."
+  }
+}

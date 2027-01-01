@@ -1,0 +1,14 @@
+{
+  "ocr_only": {
+    "arm": "ocr_only",
+    "step": 300,
+    "complete": true,
+    "reference_hash": "4f3f60efe5e4426cd04cac12a05cbf1cfb8543b1f54cdbecbbf2e340c4a18952"
+  },
+  "joint": {
+    "arm": "joint",
+    "step": 300,
+    "complete": true,
+    "reference_hash": "4f3f60efe5e4426cd04cac12a05cbf1cfb8543b1f54cdbecbbf2e340c4a18952"
+  }
+}

@@ -1,0 +1,9 @@
+# Notebook 14 feasibility audit
+
+- CPU preflight completed: 1,000 QA, 1,000 unique images and 1,000 unique ROI geometries. Every image exists, ROI is within image bounds, blur radius is 2, and frozen Qwen grounding fallback is the ROI source.
+- NB06 reference is no-PSU step 300, SHA256 `57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54`. All source scripts, copied helper source, manifests and checkpoint are locked by run hash `53b84f0fe92836e53433203f92fbbc95fa36cb542112a0e4001a080415829e10`.
+- TextOCR val annotations contain image metadata for 987/1,000 QA and usable word boxes for 984/1,000 QA. This is text geometry only; no answer-region labels were verified by a human. Answer-region interventions, oracle ROI, answer-specific OCR and transcription oracle are excluded.
+- Main 5 configurations require 5,000 Qwen generation calls. Separate general OCR diagnostic adds 600 calls. Feature diagnostics use 200 QA x 2 frozen vision forwards. Runtime estimate from prior 1,000-question evaluations is several hours, within the 16-hour job request, but this is an estimate, not a measured guarantee.
+- On the same 35 GB MIG slice, the earlier Notebook 13b Qwen load used 9.37 GB reserved and 8.85 GB allocated. NB14 uses the same model and one small frozen Enhancer; actual peak VRAM will be logged by Slurm. Prediction JSONL is expected to use under 20 MB, while no full feature tensor cache is retained. This trades extra compute for avoiding large disk storage and cross-geometry cache mistakes.
+- Main five arms preserve two image slots; per-question image-token parity is asserted. Clean and blurred images have identical pixel dimensions, with grid equality checked on 20 images before inference. The full 1,000-question parity check runs during the job. Main experiment will halt on mismatch.
+- No new training, checkpoint modification, historical artifact overwrite, or human-label fabrication.

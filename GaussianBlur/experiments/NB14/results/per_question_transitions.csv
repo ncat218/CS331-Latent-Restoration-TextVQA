@@ -1,0 +1,1001 @@
+question_id,image_id,raw_soft,enh_soft,clean_roi_soft,raw_pred,enh_pred,clean_roi_pred,groups
+34602,003a8ae2ef43b901,1.0,0.9,0.9,Dakota,Dakota Digital,Dakota Digital,raw_correct_enh_regression|clean_roi_no_gain
+34603,b9dc400eb20bad64,1.0,1.0,1.0,COPENHAGEN,COPENHAGEN,COPENHAGEN,clean_roi_no_gain
+34605,831bcec304a17054,1.0,1.0,1.0,BOWMORE,bowmore,BOWMORE,clean_roi_no_gain
+34607,94ad4aad01e27a32,1.0,1.0,1.0,22,22,22,clean_roi_no_gain
+34614,fa9ffd5aca1e4e51,1.0,1.0,1.0,Bud Light,Bud Light,Bud Light,clean_roi_no_gain
+34616,5ce862cbefd8458f,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+34618,270ee71a340f50e8,0.0,0.0,0.0,Jim Beam,Jim Beam,Jim Beam,clean_roi_no_gain
+34619,7de24c1c61b63f52,0.3,0.3,0.3,0%,0%,0%,clean_roi_no_gain
+34627,7b0112f7f5f096c5,0.0,0.0,0.0,2017,2015,2017,clean_roi_no_gain
+34628,71e2433bfd38a9dc,1.0,1.0,1.0,Willis,willis,Willis,clean_roi_no_gain
+34632,c8616652f54577f4,0.0,0.0,0.0,Jorge Mejia Peralta,Jorge Mejia Peralta,Jorge Mejia Peralta,clean_roi_no_gain
+34637,012372cab6855b83,0.0,0.0,1.0,your mum,your mum,your mom,raw_wrong_clean_rescues_enh_misses
+34647,48d92481756020a8,0.0,0.0,1.0,L'Oreal,L'Oreal,Honghe,raw_wrong_clean_rescues_enh_misses
+34651,ef00f12063be7b07,1.0,1.0,1.0,California,california,California,clean_roi_no_gain
+34653,015782fa093545e0,0.0,0.0,0.0,50,50,50,clean_roi_no_gain
+34656,5ec0ffdfeccccc28,0.0,1.0,0.0,New York,YORK,New York,clean_roi_no_gain|enh_better_than_clean_roi
+34657,c80a03bda5046286,1.0,1.0,1.0,Life cycle,Life Cycle,Life cycle,clean_roi_no_gain
+34671,b3def51bbc6c1af8,1.0,1.0,1.0,Ray Kurzweil,Ray Kurzweil,Ray Kurzweil,clean_roi_no_gain
+34685,9742c58a933a5a1e,1.0,1.0,1.0,secrets of a ruthless tycoon,secrets of a ruthless tycoon,secrets of a ruthless tycoon,clean_roi_no_gain
+34689,2986fd7e368ba4b6,1.0,1.0,1.0,Coca-Cola,Coca-Cola,Coca-Cola,clean_roi_no_gain
+34691,bfb4e541ec1f3912,0.6,0.6,1.0,bear,bear,koala,raw_wrong_clean_rescues_enh_misses
+34702,9dbf0225475ea1ae,0.0,0.0,0.0,0,0,020 513 76 89,clean_roi_no_gain
+34706,39c6a622805a6e69,1.0,1.0,1.0,15:08:25,15:08:25,15:08:25,clean_roi_no_gain
+34707,a1d4b9307484b676,0.0,0.0,0.0,big,big,big,clean_roi_no_gain
+34709,0138cfa682ce8f81,0.0,0.0,0.0,ГРМ,PM,PM,clean_roi_no_gain
+34713,1a8a818d9135b1f8,1.0,1.0,1.0,Clemson,Clemson,Clemson,clean_roi_no_gain
+34714,981e06b58e3babde,0.0,0.0,1.0,14,145,78,raw_wrong_clean_rescues_enh_misses
+34719,c7bf380fc62ecca9,0.0,0.0,0.0,南館,南館,南館,clean_roi_no_gain
+34726,9bf5082c0219d773,0.8999999999999998,0.8999999999999998,1.0,Gallery 4,gallery 4,4,raw_wrong_clean_rescues_enh_misses
+34734,b958e104a7f85527,0.0,0.3,0.3,london underground blogspot.com,london-underground.blogspot.com,london-underground.blogspot.com,raw_wrong_clean_and_enh_improve
+34741,25776b27892b7b6a,0.3,0.3,0.6,Underwood,Underwood,olivetti underwood,raw_wrong_clean_rescues_enh_misses
+34745,073f8898c62f14c1,1.0,1.0,1.0,12,12,12,clean_roi_no_gain
+34752,927895f465fd2bbf,1.0,1.0,1.0,Stahls,Stahls,Stahls,clean_roi_no_gain
+34756,0cfcc3e95732bf8d,0.0,0.0,0.0,Portland,Portland,Portland,clean_roi_no_gain
+34757,0160f87d5e672ea7,1.0,1.0,1.0,Tennessee,tennessee,tennessee,clean_roi_no_gain
+34760,7b5260c602c2842b,1.0,1.0,1.0,Mike Lee,Mike Lee,Mike Lee,clean_roi_no_gain
+34764,50be703594e44150,1.0,1.0,1.0,UMD,UMD,UMD,clean_roi_no_gain
+34766,913bcca774e2bbc2,1.0,1.0,1.0,Rosebud,rosebud,Rosebud,clean_roi_no_gain
+34767,691234b428df94f5,1.0,1.0,1.0,5,5,5,clean_roi_no_gain
+34770,a3a0dc3be10723b3,1.0,1.0,1.0,Samsung,samsung,Samsung,clean_roi_no_gain
+34772,01df220cc71e07af,0.9,0.9,0.9,STTTGRT,STTTGRT,STTTGRT,clean_roi_no_gain
+34777,de16e970e8c0adbe,1.0,1.0,0.0,Dolce Vita,Dolce Vita,Dolce & Gabbana,clean_roi_no_gain|enh_better_than_clean_roi
+34782,c2e01a58f2826ab0,1.0,1.0,1.0,390,390,390,clean_roi_no_gain
+34783,793ba098bee162eb,0.0,0.0,0.0,FUSION,CUMARIN,CUMAR,clean_roi_no_gain
+34784,7f10703e71676f05,0.0,0.0,1.0,no title,the way,second part,raw_wrong_clean_rescues_enh_misses
+34802,886ced65b4959bf5,1.0,1.0,1.0,baseball,baseball,baseball,clean_roi_no_gain
+34803,dfa67f40988e73b5,0.0,1.0,0.0,HIGHERWAY BUS,JR HIGHWAY BUS,HIGHWAY BUS,clean_roi_no_gain|enh_better_than_clean_roi
+34805,14e0ea396adc7cca,0.0,0.0,1.0,0350,0350,9350,raw_wrong_clean_rescues_enh_misses
+34810,1b7fb0afdbc30ad0,1.0,1.0,1.0,FLOUR,FLOUR,FLOUR,clean_roi_no_gain
+34816,1f54ecbe84b9805f,1.0,1.0,1.0,schin,schin,schin,clean_roi_no_gain
+34836,7a78d24f2568f19c,1.0,1.0,1.0,no,no,no,clean_roi_no_gain
+34838,0058241de1f2e430,1.0,1.0,1.0,29,29,29,clean_roi_no_gain
+34840,e40e055d35247e1d,1.0,1.0,1.0,007,007,007,clean_roi_no_gain
+34841,c47fe679bc59349b,0.0,0.0,1.0,Rasszaf,Rasszaf,Russia!,raw_wrong_clean_rescues_enh_misses
+34849,3f29c81295834db8,1.0,1.0,1.0,59,59,59,clean_roi_no_gain
+34852,096c5a920933f198,0.9,0.9,0.9,all malt,all malt,all malt,clean_roi_no_gain
+34856,cb59631efbbeeadc,0.6,0.6,0.6,radiance,radiance,radiance,clean_roi_no_gain
+34860,ed404dc8608c3c7b,1.0,1.0,1.0,corona,corona,corona,clean_roi_no_gain
+34874,b13cc5f7ef2110be,1.0,1.0,1.0,Silicon Graphics,silicon graphics,Silicon Graphics,clean_roi_no_gain
+34876,fadf7ca2cc49d232,1.0,1.0,1.0,1 oz,1 oz,1 oz,clean_roi_no_gain
+34879,11afa3b96187cd36,0.0,0.0,0.0,SALSA,unanswerable,RC1150,clean_roi_no_gain
+34881,2b442a38fc2ac697,1.0,1.0,1.0,Office,Office,Office,clean_roi_no_gain
+34888,cdce00e90d1030b2,0.3,0.3,0.3,Portaria,Portaria,Portaria,clean_roi_no_gain
+34891,e2a04ac53d89a4e4,1.0,1.0,0.8999999999999998,1234567890,1234567890,1 2 3 4 5 6 7 8 9 0,clean_roi_no_gain|enh_better_than_clean_roi
+34904,c3e59f3c4c59ed09,1.0,1.0,1.0,Boston-Tokyo,Boston-Tokyo,Boston-Tokyo,clean_roi_no_gain
+34906,f850dc4a39ecc58c,1.0,1.0,1.0,ONLY,only,ONLY,clean_roi_no_gain
+34911,940024b12f59207d,1.0,1.0,1.0,february 2012,february 2012,february 2012,clean_roi_no_gain
+34916,55120ce9bd18b5d9,1.0,0.3,1.0,squatting,crouching,squatting,raw_correct_enh_regression|clean_roi_no_gain
+34924,d5ccd36c19120929,0.0,0.0,0.0,Zashii,Zagat,Zaglue,clean_roi_no_gain
+34934,d85af6144fc80f43,1.0,1.0,1.0,right,right,right,clean_roi_no_gain
+34943,fcbf3690bb2c1049,1.0,1.0,1.0,1 million,1 million,1 million,clean_roi_no_gain
+34945,0cea2ec3b42a7e66,1.0,1.0,1.0,Meijer,Meijer,Meijer,clean_roi_no_gain
+34948,32ef1c4fd6663175,1.0,1.0,1.0,HBA,HBA,HBA,clean_roi_no_gain
+34949,a060f9c5f7e7428a,1.0,1.0,1.0,slide:ology,slide:ology,Slide:ology,clean_roi_no_gain
+34954,0d510e343e205774,0.0,0.0,0.0,no address,1234567890,no address,clean_roi_no_gain
+34959,030fd24af593dcc8,0.0,0.0,0.0,74,alt,74,clean_roi_no_gain
+34963,c5d01db7976d7704,0.3,0.3,0.3,Microsoft,Microsoft,Microsoft,clean_roi_no_gain
+34966,d843ff5df246c166,1.0,1.0,1.0,100% good for you,100% good for you,100% good for you,clean_roi_no_gain
+34969,301668e27f9354b8,1.0,1.0,1.0,energy drink,energy,energy drink,clean_roi_no_gain
+34971,d8800354e8ab991e,0.9,0.9,0.9,no,no,no,clean_roi_no_gain
+34974,20a25c9b8eb3cc50,1.0,1.0,1.0,HTC,htc,HTC,clean_roi_no_gain
+34976,3a0310534176b044,1.0,1.0,1.0,ferry,ferry,ferry,clean_roi_no_gain
+34984,b907e08fbf0e6897,0.0,0.0,0.0,Barnes,Barnes,Aldred,clean_roi_no_gain
+34987,0632337aeecc9696,1.0,1.0,1.0,926,926,926g,clean_roi_no_gain
+34996,747b11a93ff71751,0.0,0.0,0.0,7/10,7/10,7/10,clean_roi_no_gain
+34999,df37e8d8ac872966,1.0,1.0,1.0,Whitecaps,Whitecaps,Whitecaps,clean_roi_no_gain
+35004,c6a6b58f829cf11f,0.0,0.0,0.0,JINGDEZHEN,Jolt,Jolt,clean_roi_no_gain
+35006,ea36655fdf84f6e6,1.0,1.0,1.0,In,In,In,clean_roi_no_gain
+35010,2c8f93aa9a48bdc3,1.0,1.0,1.0,MUFFINS,muffins,MUFFINS,clean_roi_no_gain
+35014,23bba43be6924f6e,1.0,1.0,1.0,07/10/2012,07/10/2012,07/10/2012,clean_roi_no_gain
+35015,1598ac1613e25ed4,1.0,1.0,1.0,BENTLEY UNIVERSITY,BENTLEY UNIVERSITY,BENTLEY UNIVERSITY,clean_roi_no_gain
+35018,51e76f2e91fdbe96,1.0,1.0,0.0,13.0%,13.0%,15.0%,clean_roi_no_gain|enh_better_than_clean_roi
+35026,5d5a83b94e931568,1.0,1.0,1.0,Sheppy's,Sheppy's,Sheppy's,clean_roi_no_gain
+35029,17f184cad1ba4d19,1.0,1.0,1.0,70,70,70,clean_roi_no_gain
+35033,4ac8c61529ae4e44,0.0,0.0,0.0,bitter,bitter,bitter,clean_roi_no_gain
+35039,df96ed2ac714a9db,0.0,0.0,0.0,Bacardi,Bacardi,Bacardi,clean_roi_no_gain
+35041,a826571d72815d08,1.0,1.0,1.0,Deep water,deep water,Deep water,clean_roi_no_gain
+35043,13ff6bdce7db9094,1.0,1.0,1.0,1848.co.il,1848.co.il,1848.co.il,clean_roi_no_gain
+35048,3bd698fbb57028c2,0.0,0.0,0.0,Nuk,Nuk,Nuk,clean_roi_no_gain
+35049,bb00fe08f620a367,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+35052,46715680cd7dd1b9,1.0,1.0,1.0,Google,Google,Google,clean_roi_no_gain
+35058,357b8de55f8cd38a,0.6,0.6,0.0,LIFT,LIFT,ballet,clean_roi_no_gain|enh_better_than_clean_roi
+35062,970631402c548b5f,1.0,1.0,1.0,Power Monger,power monger,Power Monger,clean_roi_no_gain
+35065,d26f0d74fcedf564,0.0,0.0,0.0,10:25,10:25,10:25,clean_roi_no_gain
+35072,00780778116614e0,0.0,0.3,0.0,toilet and ladies,toilet,male and female toilet,clean_roi_no_gain|enh_better_than_clean_roi
+35074,55b56c4a07efc92c,1.0,1.0,1.0,FAIL,FAIL,FAIL,clean_roi_no_gain
+35075,516faf5bb4aab258,1.0,1.0,1.0,Pizza & Subs,Pizza & Subs,Pizza & Subs,clean_roi_no_gain
+35083,8cbd7005380d7ff4,0.0,0.0,0.0,Artistas,artistas,ARTISTAS,clean_roi_no_gain
+35084,17592424b0aa8930,0.0,0.0,0.0,10:10,10:10,10:10,clean_roi_no_gain
+35088,b56256c27908d1f7,1.0,1.0,1.0,Rx,rx,Rx,clean_roi_no_gain
+35096,19216f9956a62af4,1.0,1.0,1.0,Margaret Macmillan,Margaret Macmillan,Margaret Macmillan,clean_roi_no_gain
+35098,e44141458340f372,0.9,0.9,0.9,Coco Chanel,Coco Chanel,COCO CHANEL,clean_roi_no_gain
+35104,3ad13328fbbd63be,1.0,1.0,1.0,Stevie Ray Vaughan,Stevie Ray Vaughan,Stevie Ray Vaughan,clean_roi_no_gain
+35109,cc6f5ffd7ec306d4,1.0,1.0,1.0,HF 24314,HF 24314,HF 24314,clean_roi_no_gain
+35110,fe0871d67ced0701,1.0,1.0,1.0,Steve,Steve,Steve,clean_roi_no_gain
+35127,8e767faa989e366d,1.0,1.0,1.0,Lone Star,Lone Star,Lone Star,clean_roi_no_gain
+35136,2b92ce942467f122,1.0,1.0,1.0,TSINGTAO,TSINGTAO,Tsingtao,clean_roi_no_gain
+35146,357f4bbdbf0dafa9,1.0,1.0,1.0,weaver,weaver,Weaver,clean_roi_no_gain
+35148,2429c36cd49ddd03,1.0,1.0,1.0,"2, 3, 4","2, 3, 4","2, 3, 4",clean_roi_no_gain
+35156,0787f5c493031226,1.0,1.0,1.0,Steel,Steel,Steel,clean_roi_no_gain
+35158,fede1a5c4d9ca272,0.0,0.0,0.0,the wiggles 30-47,the wiggles 30-47,the wiggles,clean_roi_no_gain
+35169,c519f4e1f3c47673,1.0,1.0,1.0,marking ink,marking ink,marking ink,clean_roi_no_gain
+35176,26ed8c2b8053be22,0.0,1.0,1.0,carolina railhawks,railhawks,railhawks,raw_wrong_clean_and_enh_improve
+35178,31ea74d67a685249,1.0,1.0,1.0,Health Products Distribution Co.,Health Products Distribution Co.,Health Products Distribution Co.,clean_roi_no_gain
+35181,66bca3f1ba87da77,0.6,0.0,0.8999999999999998,unanswerable,green bottle,glenlivet,raw_wrong_clean_rescues_enh_misses|raw_wrong_clean_rescues_enh_worsens
+35183,9af15887b3175468,1.0,1.0,1.0,12:45,12:45,12:45,clean_roi_no_gain
+35190,28f229c738626467,0.0,0.0,1.0,1,1,10,raw_wrong_clean_rescues_enh_misses
+35191,099edb8b52a7adbd,1.0,1.0,1.0,5,5,5,clean_roi_no_gain
+35193,d7399c496b57791b,1.0,1.0,1.0,What,What,What,clean_roi_no_gain
+35195,2d51ec1f9aaf81e6,1.0,1.0,1.0,bigup!,bigup,bigup,clean_roi_no_gain
+35197,cbf63fa904a81837,0.0,0.0,0.0,rohson,rohson,robinson,clean_roi_no_gain
+35205,082f5ae635a90152,1.0,1.0,1.0,Karazy,karazy,Karazy,clean_roi_no_gain
+35211,89d1211e69c867b9,1.0,1.0,1.0,The nightmare thief,the nightmare thief,The Nightmare Thief,clean_roi_no_gain
+35218,eaa57dc95659150c,1.0,1.0,1.0,23,23,23,clean_roi_no_gain
+35223,60626c92b1b6de26,0.0,0.0,0.3,12%vol,12%vol,12%,raw_wrong_clean_rescues_enh_misses
+35225,3479992c4af65055,1.0,1.0,1.0,Yes,yes,yes,clean_roi_no_gain
+35226,901b349a190211a6,1.0,1.0,1.0,"March 19, 2015","March 19, 2015","March 19, 2015",clean_roi_no_gain
+35241,23b808129d025f6d,0.0,0.0,0.0,VOLTSWAL,VOLTSWAL,FISCHER,clean_roi_no_gain
+35264,657bcc1c27cacad8,0.0,0.0,1.0,london,london,Madrid,raw_wrong_clean_rescues_enh_misses
+35265,73552f3b927ebc7b,1.0,1.0,1.0,Great Oakley,Great Oakley,Great Oakley,clean_roi_no_gain
+35277,07dbecf305f6f229,0.0,0.0,1.0,182,182,107,raw_wrong_clean_rescues_enh_misses
+35282,0396372a872294c2,1.0,1.0,1.0,35,35,35,clean_roi_no_gain
+35290,ee5193a6f58478a8,1.0,1.0,1.0,Maine,maine,Maine,clean_roi_no_gain
+35300,afb0de7efbb6f177,1.0,1.0,1.0,Hacker Pschorr,Hacker Pschorr,Hacker Pschorr,clean_roi_no_gain
+35301,638a5e961a218f20,1.0,1.0,1.0,white,white,white,clean_roi_no_gain
+35309,87b83cbdade3ab4d,1.0,1.0,1.0,10,10,10,clean_roi_no_gain
+35318,eeeef5268b31530b,0.0,0.0,0.0,hormones,hormones,hormones,clean_roi_no_gain
+35324,e0a7927884f6ad97,0.0,0.0,0.0,G-SHOCK,G-SHOCK,G-SHOCK,clean_roi_no_gain
+35331,e4abf9b3912d5934,1.0,1.0,1.0,RESTAURANT,RESTAURANT,RESTAURANT,clean_roi_no_gain
+35336,2d73a69fa8177dd6,1.0,1.0,1.0,pepsi,pepsi,pepsi,clean_roi_no_gain
+35345,0c7213bc3ba24e4e,1.0,1.0,1.0,STAIRWELL,stairwell,STAIRWELL,clean_roi_no_gain
+35357,e0623c6bc38acbe0,0.0,0.0,0.0,whisky,whisky,JP Wisers,clean_roi_no_gain
+35359,3b9b02bcd3f99c1a,1.0,1.0,1.0,No,no,No,clean_roi_no_gain
+35363,6729ebc67bc1aadd,1.0,0.3,0.3,R,I,I,raw_correct_enh_regression|clean_roi_no_gain
+35368,337e9a86e8028447,1.0,1.0,1.0,St. Peter's,St. Peter's,St. Peter's,clean_roi_no_gain
+35377,11187a50e7a54ce2,0.0,0.0,0.0,FLEXIBLE DUCT CONNECTOR,FLEXIBLE DUCT CONNECTOR,FLEXIBLE DUCT CONNECTOR,clean_roi_no_gain
+35379,d92d8a020969a2d3,1.0,1.0,1.0,1,1,1,clean_roi_no_gain
+35383,7062110933af05c6,1.0,1.0,1.0,FIRE,FIRE,FIRE,clean_roi_no_gain
+35392,09633b5033c39b07,1.0,1.0,1.0,15,15,15,clean_roi_no_gain
+35394,16f467e6724072eb,1.0,1.0,1.0,Dreyer's,Dreyer's,Dreyer's,clean_roi_no_gain
+35399,aea7fa8d423390e1,1.0,1.0,1.0,France,France,France,clean_roi_no_gain
+35401,2242acae1e24ca18,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+35402,e1026e0c4b1c6a3b,0.0,0.0,0.0,677.2367,677.2367,677.2367,clean_roi_no_gain
+35417,02b7ad89c803532f,1.0,1.0,1.0,face,face,face,clean_roi_no_gain
+35419,004b75d1299e653c,1.0,1.0,0.6,Sheriff,sheriff,SHERIFF'S,clean_roi_no_gain|enh_better_than_clean_roi
+35424,3eb794a6490d3096,1.0,1.0,1.0,Getac,Getac,Getac,clean_roi_no_gain
+35427,32131e7f073db97d,0.0,0.0,0.0,Starobrno,Starobrno,Starobrno,clean_roi_no_gain
+35428,0ca52edcaf78bacd,0.0,0.0,0.0,RIO,RIO,Rap,clean_roi_no_gain
+35429,02ef6de789b37127,1.0,1.0,1.0,33,33,33,clean_roi_no_gain
+35440,0677710c25164882,0.3,0.3,0.3,El Ingenioso Hidalgo Don Quixote de la Mancha,el ingenioso hidalgo don quixote de la mancha,El Ingenioso Hidalgo Don Quixote de la Mancha,clean_roi_no_gain
+35464,de67d772a6b93f98,1.0,1.0,1.0,No,no,No,clean_roi_no_gain
+35467,b24c7024a6d15d66,0.0,0.0,0.0,March,june,March,clean_roi_no_gain
+35472,22a3a4bbb363fb59,0.6,0.6,0.6,Identity Matrix,Identity Matrix,Identity Matrix,clean_roi_no_gain
+35475,1f3374e1854b31ac,1.0,1.0,1.0,Dover Books,Dover Books,Dover Books,clean_roi_no_gain
+35476,fb8def9936391f5c,1.0,1.0,1.0,markus zusak,markus zusak,markus zusak,clean_roi_no_gain
+35478,3441bbf19a60fb55,1.0,1.0,0.0,KICKSTARTER,KICKSTARTER,agic,clean_roi_no_gain|enh_better_than_clean_roi
+35482,85f29c68a4452628,1.0,1.0,1.0,usua,usua,Usua,clean_roi_no_gain
+35490,db4a19279c88afdd,0.0,1.0,1.0,Sharp,CASIO,CASIO,raw_wrong_clean_and_enh_improve
+35492,0d79859306e692c2,0.0,0.0,0.0,10:35,10:35,10:35,clean_roi_no_gain
+35509,234f7bf1beaa0f4f,1.0,1.0,1.0,WMHS,wmhs,WMHS,clean_roi_no_gain
+35511,771b3977cca5d468,0.0,0.0,0.0,8620153749200,8620153749,8717024536922,clean_roi_no_gain
+35512,ea06c699fbebf914,1.0,1.0,1.0,installation & licensing,installation & licensing,installation & licensing,clean_roi_no_gain
+35514,59ed3cbd7abaffc5,1.0,1.0,1.0,Southern Comfort,Southern Comfort,Southern Comfort,clean_roi_no_gain
+35523,f34b8601eb875a8d,1.0,1.0,1.0,LM,LM,LM,clean_roi_no_gain
+35533,a6f11b421cd58ca3,0.9,0.9,0.9,785,785,785,clean_roi_no_gain
+35535,239ad3ea05915adc,1.0,1.0,1.0,Rolex,Rolex,Rolex,clean_roi_no_gain
+35536,0521b09c0444ef29,1.0,1.0,1.0,"LIQUOR, BEER",LIQUOR BEER,"LIQUOR, BEER",clean_roi_no_gain
+35542,91f383e314227712,0.6,0.6,0.6,chemical and engineering news,chemical and engineering news,chemical and engineering news,clean_roi_no_gain
+35544,996137f933ef63c2,1.0,1.0,1.0,MACHADO,MACHADO,MACHADO,clean_roi_no_gain
+35548,be27c234315caca1,1.0,1.0,1.0,6,6,6,clean_roi_no_gain
+35550,6c1a040b7a91d116,0.0,0.0,0.0,JPAG,amazon,JPAG,clean_roi_no_gain
+35552,60fd879040955560,1.0,1.0,1.0,samsung,samsung,Samsung,clean_roi_no_gain
+35553,ef45a7b16461aa19,1.0,1.0,1.0,ELIZABETH MOON,ELIZABETH MOON,Elizabeth Moon,clean_roi_no_gain
+35559,6826dfc884d7dea9,1.0,1.0,0.0,LFF 880,LFF 880,19 USA 42 LFF 880 WLA 65,clean_roi_no_gain|enh_better_than_clean_roi
+35567,a6d195e879492326,0.0,0.0,0.0,S.,SCHÖNBERG,SCHÖNBERG,clean_roi_no_gain
+35571,8f4ac02ff9b45bdf,0.6,0.6,0.6,15,15,15,clean_roi_no_gain
+35576,14221cd00f847018,0.0,0.0,0.0,E-10,e,E-10,clean_roi_no_gain
+35586,5e4b47f14aaf1772,1.0,1.0,1.0,valhalla golden ale,valhalla golden ale,valhalla golden ale,clean_roi_no_gain
+35594,b5872f9e752efd8c,1.0,1.0,1.0,Kites,kites,Kites,clean_roi_no_gain
+35600,495144fb662cfcce,1.0,1.0,1.0,16,16,16,clean_roi_no_gain
+35601,00792db6bb86e0e2,0.0,0.0,0.0,ice hockey rink,ice hockey rink,ice hockey rink,clean_roi_no_gain
+35610,afb4bdaab3ea89e7,1.0,1.0,1.0,spanish,spanish,spanish,clean_roi_no_gain
+35612,d9326e5ca4a41dd7,1.0,1.0,1.0,bus and coach,bus and coach,bus and coach,clean_roi_no_gain
+35614,4b93fd7b25d278a6,0.0,0.0,0.8999999999999998,adidas,adidas,Casas Geo,raw_wrong_clean_rescues_enh_misses
+35617,1409961a28ec7db5,1.0,1.0,1.0,Cocraft,Cocraft,Cocraft,clean_roi_no_gain
+35624,d3637f148c5612e4,1.0,1.0,1.0,12,12,12,clean_roi_no_gain
+35636,7f4fdaca6ad86560,0.6,0.6,0.6,beer,beer,beer,clean_roi_no_gain
+35641,857cae473e0914e7,0.0,0.0,0.0,Mike Aldax,Mike Aldax,Mike Aldax,clean_roi_no_gain
+35643,03b11fe3fb428ae4,1.0,1.0,1.0,Thai,Thai,Thai,clean_roi_no_gain
+35646,e1ad82ad7b00d0dc,1.0,1.0,1.0,The Networked Nonprofit,The Networked Nonprofit,The Networked Nonprofit,clean_roi_no_gain
+35650,3cef7233584d4608,1.0,1.0,1.0,Dr Pepper,dr pepper,Dr Pepper,clean_roi_no_gain
+35653,d3a3150761068f75,1.0,1.0,1.0,Rolex,Rolex,Rolex,clean_roi_no_gain
+35658,47261692d3858889,1.0,1.0,1.0,ROSE MARIE,ROSE MARIE,Rose-Marie,clean_roi_no_gain
+35659,b6829d71b31aa1e0,0.0,0.0,0.0,"menu, enter, vol, rec, ch","menu, enter, vol, rec, ch","menu, enter, vol, rec, ch",clean_roi_no_gain
+35666,a94f5e596927ebea,1.0,1.0,1.0,2,2,2,clean_roi_no_gain
+35669,52349c90893294f6,0.0,0.0,0.0,645,645,645,clean_roi_no_gain
+35678,a4dfd4dbffa11503,0.0,0.0,0.0,yankees,yankees,yankees,clean_roi_no_gain
+35682,edff45c02561d54d,1.0,1.0,1.0,3,3,3,clean_roi_no_gain
+35685,dc1c745f77d7900c,0.6,0.6,0.6,2,2,2,clean_roi_no_gain
+35686,988657a12423091e,0.0,0.0,0.0,UUM-415,uum-415,UUM-415,clean_roi_no_gain
+35693,dd970b6095ee6740,1.0,1.0,1.0,Barbers,Barbers,Barbers,clean_roi_no_gain
+35701,01a79e8e9040a40a,1.0,1.0,1.0,brian k vaughan,brian k vaughan,brian k vaughan,clean_roi_no_gain
+35705,f409fb247d2dae35,1.0,1.0,1.0,21,21,21,clean_roi_no_gain
+35707,4dfdd0b1830888b5,1.0,1.0,1.0,and all the stars a stage,and all the stars a stage,and all the stars a stage,clean_roi_no_gain
+35717,18425568d6047c4a,1.0,1.0,1.0,Rachel Kramer Bussel,Rachel Kramer Bussel,Rachel Kramer Bussel,clean_roi_no_gain
+35726,63dccc49f5dc260f,1.0,1.0,1.0,RL-93,RL-93,RL-93,clean_roi_no_gain
+35728,1cb540eb21d1389e,1.0,1.0,1.0,2011,2011,2011,clean_roi_no_gain
+35733,c188032115a0ba1e,1.0,1.0,1.0,Fit,Fit,Fit,clean_roi_no_gain
+35734,7a0f135aabc5b67f,0.6,0.6,0.6,64-bit,64-bit,64-bit,clean_roi_no_gain
+35743,f985b7d836206302,1.0,1.0,1.0,Manzanita Sol,manzanita sol,Manzanita Sol,clean_roi_no_gain
+35746,0c0a22bfd0da315a,0.9,0.9,0.9,Mitsubishi Electric,Mitsubishi Electric,Mitsubishi Electric,clean_roi_no_gain
+35753,00c3108d5e110b8a,1.0,1.0,1.0,50,50,50,clean_roi_no_gain
+35754,5a2ee530e4978787,1.0,1.0,1.0,VH-BAR,vh-bar,VH-BAR,clean_roi_no_gain
+35770,8d9a8547825d645e,1.0,1.0,1.0,the dark tower vii,the dark tower vii,the dark tower vii,clean_roi_no_gain
+35774,6e3e73d00ace5478,1.0,1.0,1.0,1961,1961,1961,clean_roi_no_gain
+35777,0c07e2a99c5e169b,0.0,0.0,0.0,17,17,17,clean_roi_no_gain
+35784,a98c9ce07aaabf5f,1.0,1.0,1.0,Apple Store,Apple Store,Apple Store,clean_roi_no_gain
+35792,a270d5964a5c1ce0,1.0,1.0,1.0,24,24,24,clean_roi_no_gain
+35795,da0b3724106ec078,0.0,0.0,0.0,$1988,$1988,$1988,clean_roi_no_gain
+35798,2d11832afbb08adc,0.0,0.0,1.0,NORTHWEST PADDLING CO.,NORTHWEST PADDLING CO,Northwest Rafting Co,raw_wrong_clean_rescues_enh_misses
+35800,ccb5a79ab85660c2,0.3,0.3,0.3,80,80,80,clean_roi_no_gain
+35801,004e627c688b6000,0.0,0.0,0.9,chinese,chinese,graffiti,raw_wrong_clean_rescues_enh_misses
+35806,481e3c4dda43cd7b,1.0,1.0,1.0,Melissa Keil,melissa keil,Melissa Keil,clean_roi_no_gain
+35807,b20db61b8a4b0e88,0.3,0.3,0.3,Huntington Beach Inline,HUNTINGTON BEACH INLINE,Huntington Beach Inline,clean_roi_no_gain
+35809,b608394619d226e9,1.0,1.0,1.0,1895,1895,1895,clean_roi_no_gain
+35819,457505d8d1103421,1.0,1.0,1.0,Yes,Yes,Yes,clean_roi_no_gain
+35826,11887ea3372dd4c7,1.0,1.0,1.0,Yes,Yes,Yes,clean_roi_no_gain
+35839,a8194229237ab0c2,1.0,0.0,1.0,AERO PRESS,AERO,AERO PRESS,raw_correct_enh_regression|clean_roi_no_gain
+35849,5d411d97c0f033c7,1.0,1.0,1.0,COMMAND,COMMAND,COMMAND,clean_roi_no_gain
+35850,23cac1d031dba9e7,0.3,0.3,0.3,Accent Arts Picture Framing,Accent Arts Picture Framing,Accent Arts Picture Framing,clean_roi_no_gain
+35851,8808ca873bf70550,0.0,0.0,0.0,CCFD,CVD,CCFD,clean_roi_no_gain
+35854,0f93407aa9c41b11,1.0,1.0,1.0,Normal,normal,Normal,clean_roi_no_gain
+35855,66e3646d65bf2b9a,1.0,1.0,1.0,windows,windows,windows,clean_roi_no_gain
+35857,15bba876413769d2,0.0,1.0,1.0,Hotel,terrace,Terrace Hotel,raw_wrong_clean_and_enh_improve
+35859,d87f51217798fc41,0.0,0.0,0.0,Cyprus,Cyprus,Cyprus,clean_roi_no_gain
+35864,f8356984577dff65,1.0,1.0,1.0,16,16,16,clean_roi_no_gain
+35876,79a426b4e73bfb17,1.0,1.0,1.0,Punk,punk,Punk,clean_roi_no_gain
+35880,fddb29c9153b9c02,0.0,0.0,0.0,restaurant,restaurant,restaurant,clean_roi_no_gain
+35887,4ce1f2ee42b89068,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+35895,f49e3c24b7b79ab2,1.0,1.0,1.0,8,8,8,clean_roi_no_gain
+35900,88704dd3f8399f4f,0.0,0.0,1.0,2017,2017,2007,raw_wrong_clean_rescues_enh_misses
+35903,63496ba03dae4e82,0.0,0.0,0.0,750,750,750,clean_roi_no_gain
+35906,fcf8b0b0a66a03a6,1.0,1.0,1.0,seeds,seeds,seeds,clean_roi_no_gain
+35910,ec01eaf185559102,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+35912,140b8645b5e41a8a,0.6,0.6,0.6,Ernest Hemingway,Ernest Hemingway,Ernest Hemingway,clean_roi_no_gain
+35915,1763135fd85e993d,0.0,1.0,0.0,Château,Chateau,Château,clean_roi_no_gain|enh_better_than_clean_roi
+35922,2262bca4b9aee416,1.0,1.0,1.0,Enter,enter,Enter,clean_roi_no_gain
+35928,1807102148ab8667,1.0,1.0,1.0,Baco Pop,baco pop,Baco Pop,clean_roi_no_gain
+35939,9b1b29d9a6ba9716,1.0,1.0,1.0,Auburn,Auburn,Auburn,clean_roi_no_gain
+35943,394932daa95bad63,0.9,0.9,0.9,17,17,17,clean_roi_no_gain
+35945,5b18d48da05842dd,0.0,0.0,1.0,Oster,Oster,Virtuoso,raw_wrong_clean_rescues_enh_misses
+35946,72c8a486a220571c,1.0,1.0,1.0,Red Bull,Red Bull,Red Bull,clean_roi_no_gain
+35948,65c0fe7e0f03c085,1.0,1.0,1.0,Network,network,Network,clean_roi_no_gain
+35950,9d85d260f22be0c8,1.0,1.0,1.0,triathlon,triathlon,triathlon,clean_roi_no_gain
+35951,244c6e5f1e327cde,1.0,1.0,1.0,globalscale,globalscale,globalscale,clean_roi_no_gain
+35961,e0b89185459f5478,1.0,0.0,1.0,4,1,4,raw_correct_enh_regression|clean_roi_no_gain
+35962,020aba3fb6452ba2,0.3,0.3,0.3,cookery,cookery,cookery,clean_roi_no_gain
+35964,2112bb1e3d73eb01,1.0,1.0,1.0,www.alterelectra.com,www.alterelectra.com,www.alterelectra.com,clean_roi_no_gain
+35973,8d6990a01efd059a,1.0,1.0,1.0,BAYARD,BAYARD,BAYARD,clean_roi_no_gain
+35992,020a30ada37ca2d4,0.0,0.3,0.0,A,T,A,clean_roi_no_gain|enh_better_than_clean_roi
+35995,0d6f40c60c794ece,1.0,1.0,1.0,Lorina,Lorina,Lorina,clean_roi_no_gain
+36002,7f07e3f04f8df39a,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+36005,e2a07d672d34e092,0.9,0.9,0.9,chocolate,chocolate,chocolate,clean_roi_no_gain
+36023,16dc9c57eeb1b8f8,1.0,1.0,1.0,chicago,chicago,chicago,clean_roi_no_gain
+36032,56f186cea7554f90,1.0,1.0,1.0,2006,2006,2006,clean_roi_no_gain
+36034,77c09a3f0f652889,1.0,1.0,1.0,Tennessee,Tennessee,Tennessee,clean_roi_no_gain
+36040,89fbd8dd5560dfce,1.0,1.0,1.0,50,50,50,clean_roi_no_gain
+36043,0112d7f151517f35,0.0,0.0,1.0,612,612,60,raw_wrong_clean_rescues_enh_misses
+36046,f0256606e601cf21,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+36048,00ecc16a9eb4a5ed,1.0,1.0,1.0,SR1 18,SR1 18,SR1 18,clean_roi_no_gain
+36052,bc7ffa8306e1befe,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+36054,6b73d849db7a79aa,0.8999999999999998,0.8999999999999998,0.8999999999999998,cheerleading,cheerleading,cheerleading,clean_roi_no_gain
+36064,a0750277d403952b,0.0,0.0,0.0,name tag,name tag,name tag,clean_roi_no_gain
+36069,9dbf06489aee8b0c,1.0,1.0,1.0,Citibank,Citibank,Citibank,clean_roi_no_gain
+36071,4f0e46cf9f9872a6,1.0,1.0,1.0,Dark,Dark,Dark,clean_roi_no_gain
+36077,8b3628a43cf6f668,1.0,1.0,1.0,LaRusso,LaRusso,LaRusso,clean_roi_no_gain
+36080,ba14b10507c76058,1.0,1.0,1.0,hotter,hotter,hotter,clean_roi_no_gain
+36088,4c220f64ae574947,0.3,0.3,0.3,USA,USA,USA,clean_roi_no_gain
+36096,002cc8bb1d50cde0,1.0,1.0,1.0,New York,new york,New York,clean_roi_no_gain
+36097,f335846dbb1da743,1.0,1.0,1.0,New Jersey,new jersey,New Jersey,clean_roi_no_gain
+36106,34f3a01640f75937,1.0,1.0,1.0,La revista triodos,la revista triodos,La revista triodos,clean_roi_no_gain
+36118,83818088fbce0880,1.0,1.0,1.0,Kenya loses 5.6 million trees daily,Kenya loses 5.6 million trees daily,Kenya loses 5.6 million trees daily,clean_roi_no_gain
+36130,04924b243ce19811,1.0,1.0,1.0,44.99,44.99,44.99,clean_roi_no_gain
+36134,00efdc3a911667f2,1.0,1.0,1.0,yellow,yellow,yellow,clean_roi_no_gain
+36140,a6d7668cf8a57563,0.0,1.0,0.0,Rolex,yes,Rolex,clean_roi_no_gain|enh_better_than_clean_roi
+36142,9bc104f99bf3d018,1.0,1.0,1.0,1,1,1,clean_roi_no_gain
+36144,bab809da334ef2b4,1.0,1.0,1.0,Los Locos,los locos,Los Locos,clean_roi_no_gain
+36147,883e1b8ce96b712e,1.0,1.0,1.0,1,1,1,clean_roi_no_gain
+36150,5797a011421a293d,0.0,0.0,0.0,10:30,10:30,10:30,clean_roi_no_gain
+36153,670d362cf2c5128a,0.0,0.0,0.0,m,m,M,clean_roi_no_gain
+36164,1c419ba5057ba752,1.0,1.0,1.0,forbidden eye,forbidden eye,forbidden eye,clean_roi_no_gain
+36165,01540c1de38cc907,0.0,0.0,1.0,Klondike,Klondike,Kiandra,raw_wrong_clean_rescues_enh_misses
+36167,4bd90299af40d46d,1.0,1.0,1.0,yes,yes,Yes,clean_roi_no_gain
+36169,455e93f799044a86,0.0,0.0,0.0,Rathbun,Rathbun,Shiner,clean_roi_no_gain
+36179,e1d4162436e3616e,1.0,1.0,1.0,Sunday,sunday,Sunday,clean_roi_no_gain
+36182,434af46a99f114a9,1.0,1.0,1.0,West,west,West,clean_roi_no_gain
+36188,066f5833cd78c07a,1.0,1.0,1.0,1-888-867-2757,1-888-867-2757,1-888-867-2757,clean_roi_no_gain
+36193,053776773c24ca6a,0.0,0.0,0.0,Elephants,Elephants,Elephants,clean_roi_no_gain
+36194,2c57a5e5739ce3cc,1.0,1.0,0.3,"James Fisk, Jr.","James Fisk, Jr.",James Fisk,clean_roi_no_gain|enh_better_than_clean_roi
+36206,521474e946df99a6,0.0,0.0,0.0,LONDON CURIOUSITIES,LONDON CURIOUSITIES,TOWER OF LONDON,clean_roi_no_gain
+36211,e8f2dc06f4eca44f,0.0,1.0,1.0,Windows 9,windows,Windows,raw_wrong_clean_and_enh_improve
+36215,e44a8f4a6e23f811,1.0,1.0,1.0,iMac,iMac,iMac,clean_roi_no_gain
+36218,4d8b319c630866f8,1.0,1.0,1.0,Paddypower.com,paddypower.com,Paddypower.com,clean_roi_no_gain
+36238,01b54ac75f9e41e9,1.0,0.0,0.0,A delicate truth,English,Tinker Tailor Soldier Spy,raw_correct_enh_regression|clean_roi_no_gain
+36247,929914233691e992,1.0,1.0,1.0,1062,1062,1062,clean_roi_no_gain
+36270,7a59dba3e2b42d4d,1.0,1.0,1.0,welcome,welcome,welcome,clean_roi_no_gain
+36273,34797238e7cb2996,1.0,1.0,1.0,101.5,101.5,101.5,clean_roi_no_gain
+36275,325517b1f132e195,0.0,0.0,0.0,Cristina,Cristina,Cristina,clean_roi_no_gain
+36279,aab582e28551b4ae,1.0,1.0,1.0,Millennial Women,millennial women,Millennial Women,clean_roi_no_gain
+36280,815ac87838259167,0.0,0.0,0.0,Museum,Museum,Museum,clean_roi_no_gain
+36287,1aa2ef4ecee9a6b7,0.0,0.0,0.0,1%,1%,1%,clean_roi_no_gain
+36292,2f4815177dc543be,1.0,1.0,1.0,3,3,3,clean_roi_no_gain
+36299,c55b8176180ad921,1.0,1.0,1.0,Limitless Society,limitless society,limitless society,clean_roi_no_gain
+36305,ff92bdd5d68ddca6,0.0,0.0,0.0,water,stroboscope,water,clean_roi_no_gain
+36310,44cfe62c7f85a269,0.0,1.0,1.0,0,1,1,raw_wrong_clean_and_enh_improve
+36320,0c3db9bec09056a6,1.0,1.0,1.0,2001,2001,2001,clean_roi_no_gain
+36324,3a824834ad2ad774,1.0,0.6,1.0,viaduct lookout,viaduct,viaduct lookout,raw_correct_enh_regression|clean_roi_no_gain
+36325,6638a8c113349664,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+36327,1585cc71c6867751,1.0,1.0,1.0,13:18,13:18,13:18,clean_roi_no_gain
+36338,0748104eb11ef902,1.0,1.0,1.0,4-way,4-way,4-way,clean_roi_no_gain
+36343,f861545168d6c88d,1.0,1.0,1.0,The Lisa DeBenedictis Band,The Lisa DeBenedictis Band,The Lisa DeBenedictis Band,clean_roi_no_gain
+36346,abc2cd9469f6795b,0.6,0.0,0.6,VICK'S LINIMENT,Vicks Liniment,VICK'S LINIMENT,clean_roi_no_gain
+36356,18d06cdc3aef9386,0.0,0.0,0.0,TMobile,T mobile,TMobile,clean_roi_no_gain
+36358,de37d4819233d6dc,1.0,1.0,1.0,asshole,asshole,asshole,clean_roi_no_gain
+36361,57384ebb857e5a7c,1.0,1.0,1.0,Fepasa,Fepasa,Fepasa,clean_roi_no_gain
+36368,23aa67fffa5930eb,0.0,0.0,0.0,1,1,1,clean_roi_no_gain
+36371,756dc4aa7f9f110a,1.0,1.0,1.0,bush,bush,bush,clean_roi_no_gain
+36379,9cdef54acc03e6fd,1.0,1.0,1.0,Chambord,chambord,Chambord,clean_roi_no_gain
+36381,faf47627827b0b39,0.0,0.0,0.0,5%,5%,5%,clean_roi_no_gain
+36394,1b5672fadf307e88,0.0,0.0,0.0,1962,1962,1962,clean_roi_no_gain
+36400,c2d8f29a82ec36a3,0.0,0.0,1.0,85,85,88,raw_wrong_clean_rescues_enh_misses
+36401,dd3eaed3ab17e4f1,1.0,1.0,1.0,Texas,Texas,Texas,clean_roi_no_gain
+36404,d1e9dedab1a57636,0.0,0.0,0.0,"The passage of the bottom book, first paragraph, is not visible in the provided images.",data adapter,A.,clean_roi_no_gain
+36405,10937c5b75fb5883,0.6,0.6,0.6,Arduino,arduino,Arduino,clean_roi_no_gain
+36418,5e46742c4dd18e37,1.0,1.0,1.0,2010,2010,2010,clean_roi_no_gain
+36423,cbc82d6dbafa5966,1.0,1.0,1.0,Ballantine's,Ballantine's,Ballantine's,clean_roi_no_gain
+36426,abb34c6b91164a58,0.3,0.3,0.3,LED TV,LED TV,LED TV,clean_roi_no_gain
+36432,b35885b1e21bff2a,0.3,0.3,0.3,No,no,No,clean_roi_no_gain
+36437,0d82d144e4815c73,0.9,0.9,0.9,08,08,08,clean_roi_no_gain
+36439,16c12e0d27099899,0.8999999999999998,0.8999999999999998,0.8999999999999998,milk,milk,milk,clean_roi_no_gain
+36447,652d92e78bd3402c,0.0,0.0,0.0,1,1,1,clean_roi_no_gain
+36451,0affdf85ae6f4fa6,0.0,0.0,0.0,UBank,Bank of America,UJ Bank,clean_roi_no_gain
+36459,33cff3fa3fc256bf,1.0,1.0,1.0,virginia,virginia,virginia,clean_roi_no_gain
+36461,e5b4b52987e90319,0.0,0.0,0.0,1:50,1:50,1:50,clean_roi_no_gain
+36468,f17a51c65907b6f2,1.0,1.0,1.0,hydrilla,hydrilla,hydrilla,clean_roi_no_gain
+36477,0d6f54c1a331d990,1.0,1.0,1.0,technology on your time,technology on your time,technology on your time,clean_roi_no_gain
+36483,0448fd2dcc67e8d7,1.0,1.0,1.0,4,4,4,clean_roi_no_gain
+36487,0867d093240389ef,1.0,1.0,1.0,CALCULUS,CALCULUS,CALCULUS,clean_roi_no_gain
+36492,fe1f2382d66996da,1.0,1.0,1.0,14,14,14,clean_roi_no_gain
+36496,4e777bab829117de,0.0,0.0,0.0,12 hours,12 hours,12 hours,clean_roi_no_gain
+36498,869e952825ebc285,0.8999999999999998,0.8999999999999998,0.8999999999999998,schizophrenia & civilization,schizophrenia & civilization,schizophrenia & civilization,clean_roi_no_gain
+36503,121d24793f0ef1fd,1.0,1.0,1.0,34007,34007,34007,clean_roi_no_gain
+36508,6d9c180202219918,0.0,0.0,0.0,STOP,STOP,STOP,clean_roi_no_gain
+36512,986ecc217fb89bc7,1.0,1.0,1.0,15,15,15,clean_roi_no_gain
+36516,21760ff5ea1158ee,1.0,1.0,1.0,58,58,58,clean_roi_no_gain
+36520,01d5dfec05d9e47f,0.8999999999999998,0.8999999999999998,0.8999999999999998,Beth Israel Deaconess Medical Center,Beth Israel Deaconess Medical Center,Beth Israel Deaconess Medical Center,clean_roi_no_gain
+36522,1d9197504e228f43,1.0,1.0,1.0,Scotland,Scotland,Scotland,clean_roi_no_gain
+36523,4f69467e7c1046f2,0.9,1.0,1.0,New York City,nyc,nyc,raw_wrong_clean_and_enh_improve
+36525,d1b1285e7c9170fc,1.0,1.0,1.0,St. Vincent de Paul,St. Vincent de Paul,St. Vincent de Paul,clean_roi_no_gain
+36529,55a327379bc5038b,0.0,0.0,0.0,Capitale,Capitale,Capitale,clean_roi_no_gain
+36533,839179e9747b4390,1.0,1.0,1.0,banca transilvania,banca transilvania,Banca Transilvania,clean_roi_no_gain
+36538,281b45bb46be691b,1.0,1.0,1.0,Samsung,Samsung,Samsung,clean_roi_no_gain
+36543,016b57639f13e1dc,0.8999999999999998,0.8999999999999998,0.8999999999999998,Dark Star,Dark Star,Dark Star,clean_roi_no_gain
+36545,616c4bf636e12dbd,0.0,0.0,0.9,left turn,left turn,left turns,raw_wrong_clean_rescues_enh_misses
+36546,abb4f05c1cd83374,0.9,0.9,0.9,"Quick, schedule a meeting! Your Business Cards have arrived.","Quick, schedule a meeting! Your Business Cards have arrived.","Quick, schedule a meeting! Your Business Cards have arrived.",clean_roi_no_gain
+36550,664e94213a2b0b1b,1.0,1.0,1.0,50%,50%,50%,clean_roi_no_gain
+36551,92e3de591083a4b3,1.0,1.0,1.0,Philips,Philips,PHILIPS,clean_roi_no_gain
+36560,62388cf504d0a9f7,1.0,1.0,1.0,"Largest in the world, even this creature you can see.","Largest in the world, even this creature you can see.","Largest in the world, even this creature you can see.",clean_roi_no_gain
+36561,16a2efa447e3c7ed,1.0,1.0,1.0,49,49,49,clean_roi_no_gain
+36563,c425c8d6a0f7aff3,0.3,0.3,0.3,1,1,1,clean_roi_no_gain
+36581,f6c612d3cfa76fe2,1.0,1.0,1.0,Mariners,Mariners,Mariners,clean_roi_no_gain
+36586,92e578dd7e9dccd3,1.0,1.0,1.0,Dodgers,Dodgers,Dodgers,clean_roi_no_gain
+36591,66d3e8d06a0a1588,0.0,1.0,1.0,AQUILA,aquafina,aquafina,raw_wrong_clean_and_enh_improve
+36595,80efcfa3623377a7,1.0,1.0,1.0,Bishops Finger,Bishops Finger,Bishops Finger,clean_roi_no_gain
+36602,53abc3545e4b9b22,1.0,1.0,1.0,19,19,19,clean_roi_no_gain
+36606,294d71aafff175b5,1.0,1.0,1.0,Johnson & Johnson,Johnson & Johnson,Johnson & Johnson,clean_roi_no_gain
+36609,22155dc392f06ef2,0.6,0.6,0.6,http://BookWormLaser.com,http://bookwormlaser.com,http://BookWormLaser.com,clean_roi_no_gain
+36614,77759f316dbc4201,1.0,1.0,1.0,Wells,Wells,Wells,clean_roi_no_gain
+36615,bd91ea245cc76c1e,1.0,1.0,1.0,21,21,21,clean_roi_no_gain
+36616,01ac4614e02a4967,1.0,1.0,1.0,ale,ale,ale,clean_roi_no_gain
+36619,821b5664142bc1b2,0.0,0.0,0.0,AIBA,RIZZI,Balla,clean_roi_no_gain
+36621,032dcf3f768e3259,1.0,1.0,1.0,hot,hot,Hot Sauce,clean_roi_no_gain
+36624,efed24eaa45c8f63,1.0,1.0,1.0,Foundation's Edge,Foundation's Edge,Foundation's Edge,clean_roi_no_gain
+36632,06ef84b6db9ca86d,0.6,0.6,0.6,Beer,Beer,Beer,clean_roi_no_gain
+36661,38b6026faf6ea9d1,0.3,0.3,0.3,Coke,a coke,Coke,clean_roi_no_gain
+36662,c8dc32aa8ad274a6,1.0,1.0,1.0,SAB MILLER,SAB MILLER,SAB MILLER,clean_roi_no_gain
+36664,ef7060f902075ba6,0.0,0.0,0.0,Martha Foley and David Bunnett,Martha Foley and David Bunnett,Martha Foley and David Bumett,clean_roi_no_gain
+36666,e0901be5d8497e7e,1.0,1.0,1.0,ThinkPad,Thinkpad,ThinkPad,clean_roi_no_gain
+36673,9469e682447efc81,1.0,1.0,1.0,Apple,apple,Apple,clean_roi_no_gain
+36680,81062394db202f4c,1.0,1.0,1.0,Web Accessibility,web accessibility,Web Accessibility,clean_roi_no_gain
+36681,e237a557ee9e7916,1.0,1.0,1.0,King,King,King,clean_roi_no_gain
+36685,6abddbef746c81d1,1.0,0.0,0.0,MacBook,macbook pro,MacBook Pro,raw_correct_enh_regression|clean_roi_no_gain
+36686,07e8b3f57c28c069,0.0,0.0,0.0,10:15,10:25,10:15,clean_roi_no_gain
+36702,01824d2e57c99aad,1.0,0.0,0.0,Enter,esc,esc,raw_correct_enh_regression|clean_roi_no_gain
+36704,0c0f40dde4a4e770,1.0,1.0,1.0,LANEIGE,LANEIGE,LANEIGE,clean_roi_no_gain
+36711,9550f172ccfe9291,1.0,1.0,1.0,Cingular,cingular,Cingular,clean_roi_no_gain
+36712,a99bb1af434349a4,1.0,1.0,1.0,800-603-9213,800-603-9213,800-603-9213,clean_roi_no_gain
+36715,cd1fa6fd5eb2c99f,0.6,0.6,0.6,Jobs,jobs,Jobs,clean_roi_no_gain
+36717,10f50e9e1e2bacd3,0.3,0.3,0.3,12:20 AM,12:20 AM,12:20 AM,clean_roi_no_gain
+36721,4c5fa952d1391d3b,0.0,0.0,0.0,Rangers,GAT,Rangers,clean_roi_no_gain
+36723,001512d120e1e800,1.0,1.0,1.0,No,no,No,clean_roi_no_gain
+36726,3f2d13c846eb4541,1.0,1.0,1.0,100,100,100,clean_roi_no_gain
+36727,49b58f93e7cf4732,0.0,0.0,0.0,10:25,10:25,10:25,clean_roi_no_gain
+36728,3ca63ec0db2f5762,1.0,1.0,1.0,N. Pushpasheva RUS,N. PUSHPASHEVA RUS,N. Pushpasheva RUS,clean_roi_no_gain
+36730,082d5ca9987693f3,1.0,1.0,1.0,balloonworks.co.uk,balloonworks.co.uk,balloonworks.co.uk,clean_roi_no_gain
+36734,e3f513d80be62837,1.0,1.0,1.0,2012,2012,2012,clean_roi_no_gain
+36740,f7ea84135e0c86f5,0.0,0.0,1.0,2,2,5,raw_wrong_clean_rescues_enh_misses
+36742,07e029c216b7c91f,0.0,0.0,0.0,0,12:00,5:41,clean_roi_no_gain
+36745,6fb9d3b5f5412c25,0.0,0.0,0.9,14th st,14th st,Madison Av,raw_wrong_clean_rescues_enh_misses
+36754,8d25f4f5651d7151,1.0,1.0,1.0,sun,sun,sun,clean_roi_no_gain
+36759,0a2e7e1ac12be6fe,0.8999999999999998,0.8999999999999998,0.8999999999999998,3,3,3,clean_roi_no_gain
+36769,04b04e347704f9c7,0.0,0.0,1.0,Floyd,Floyd,Yes,raw_wrong_clean_rescues_enh_misses
+36774,6e18b90ea71b6c3f,0.0,0.0,1.0,PERU,peru,Peoria,raw_wrong_clean_rescues_enh_misses
+36777,f6af9470b2185cb5,1.0,1.0,1.0,men,men,Men,clean_roi_no_gain
+36778,7169d4b27387ed73,0.0,0.0,0.0,class,class,CLASSIC,clean_roi_no_gain
+36780,d42cd6e2dc38b62f,1.0,1.0,1.0,Blue Jays,Blue Jays,Blue Jays,clean_roi_no_gain
+36785,27cd3c07c0c5ff46,0.3,0.3,1.0,1994,1994,1992,raw_wrong_clean_rescues_enh_misses
+36789,ea43052275fb10ff,1.0,1.0,1.0,it's locked,it's locked,it's locked,clean_roi_no_gain
+36797,26d9378d1d055421,0.0,0.6,0.0,Ctrl,alt,Ctrl,clean_roi_no_gain|enh_better_than_clean_roi
+36801,10165e8bac12b804,0.6,0.6,0.6,Nanjing Massacre,Nanjing Massacre,Nanjing Massacre,clean_roi_no_gain
+36804,b9077002279a85a8,1.0,1.0,1.0,81,81,81,clean_roi_no_gain
+36813,48a188ef0f203048,1.0,1.0,1.0,Nikon,Nikon,Nikon,clean_roi_no_gain
+36814,758dbc8a0749404b,0.3,0.0,1.0,ARCOM,aricom,AECOM,raw_wrong_clean_rescues_enh_misses|raw_wrong_clean_rescues_enh_worsens
+36823,de6c60548526861a,1.0,1.0,1.0,94043,94043,94043,clean_roi_no_gain
+36824,a122a9aa839dd2da,0.0,0.0,0.0,flick,flickr,flickr,clean_roi_no_gain
+36831,88f4ce44737175a4,0.6,0.6,0.6,AirAsia zest,airasia zest,AirAsia zest,clean_roi_no_gain
+36833,8999410486fed918,1.0,1.0,1.0,kirin ichiban,kirin ichiban,kirin ichiban,clean_roi_no_gain
+36835,9fb9f2eb73dcaa43,0.0,0.0,0.0,music,music,music,clean_roi_no_gain
+36838,0eb568fd8064edc1,1.0,1.0,1.0,Colorado,colorado,Colorado,clean_roi_no_gain
+36842,b10370e5b29e423f,0.3,1.0,1.0,No,yes,Yes,raw_wrong_clean_and_enh_improve
+36844,decc68cb92878ee1,0.0,0.0,0.0,200,200,200,clean_roi_no_gain
+36851,6e216247183421fd,0.3,0.3,0.3,soda,soda,soda,clean_roi_no_gain
+36854,07bb439545f503f0,1.0,1.0,1.0,aperol,aperol,aperol,clean_roi_no_gain
+36857,0b1b4f0d929b4ec3,1.0,1.0,1.0,Qobo,qobo,Qobo,clean_roi_no_gain
+36858,77fb9a747f4a0f39,0.0,0.0,0.0,train with grain,train with grain,train with grain,clean_roi_no_gain
+36881,8cf5bb178a625922,0.3,0.3,0.3,December,december,December,clean_roi_no_gain
+36885,c95288460e3f1a35,0.0,0.0,0.0,040 304 0177,040 304 0177,040 304 0177,clean_roi_no_gain
+36892,0040aa9c1660068e,0.0,0.0,0.0,www.directshorthaul.com,www.directshorthaul.com,www.directtrailservices.com,clean_roi_no_gain
+36899,2727f42deec9c31b,1.0,1.0,1.0,Introduction,Introduction,Introduction,clean_roi_no_gain
+36903,c0c4f86d21584dd4,1.0,1.0,1.0,2015,2015,2015,clean_roi_no_gain
+36908,f29a434ee3d5c06c,1.0,1.0,1.0,Disney,disney,Disney,clean_roi_no_gain
+36910,6262c8bcd05dc110,1.0,1.0,1.0,154-JDX,154-JDX,154-JDX,clean_roi_no_gain
+36911,dfe0949a435a65e6,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+36914,bbbf087a3b1e2951,1.0,1.0,1.0,convex,convex,convex,clean_roi_no_gain
+36920,01d05a7d19f5a921,1.0,1.0,1.0,cobra,cobra,COBRA,clean_roi_no_gain
+36942,00458395ec2ae964,0.0,0.0,0.0,10,10,10,clean_roi_no_gain
+36945,0611069bfe97ef91,0.3,0.3,0.0,Town Centre,Town Centre,Centru,clean_roi_no_gain|enh_better_than_clean_roi
+36949,0bfd8d9d21774a40,1.0,1.0,1.0,x,x,x,clean_roi_no_gain
+36951,d39d71d4a0287360,0.0,0.0,0.0,La dominacion masculina y otros ensayos,La dominacion masculina y otros ensayos,La dominacion masculina y otros ensayos,clean_roi_no_gain
+36952,2a8e1b18b5838812,0.0,0.0,0.0,12,12,12,clean_roi_no_gain
+36953,2bf11ddb80fddef5,0.6,0.0,0.6,CTS STADIUM,CTS TADIUM,CTS STADIUM,clean_roi_no_gain
+36957,4c79aab76aba13b6,1.0,1.0,1.0,PEAS,peas,PEAS,clean_roi_no_gain
+36966,c90664f10fd88078,0.0,0.0,0.0,45,45,45,clean_roi_no_gain
+36970,7d9d4fd05ab3720b,1.0,1.0,1.0,Strawberry Hill,Strawberry Hill,Strawberry Hill,clean_roi_no_gain
+36971,e2f912248846a7ae,1.0,1.0,1.0,allure,allure,allure,clean_roi_no_gain
+36977,00a96e7f361d71e2,0.0,0.0,0.3,Diet Coke,diet coke,sugar free,raw_wrong_clean_rescues_enh_misses
+36983,734a4887f5ff0029,1.0,1.0,1.0,Absinth,Absinth,Absinth,clean_roi_no_gain
+36987,76b45f2ac0e8d898,1.0,1.0,1.0,DVD SET,DVD SET,DVD SET,clean_roi_no_gain
+36994,af7aaac7abe0a4af,0.0,0.0,1.0,03:02,03:02,03:03,raw_wrong_clean_rescues_enh_misses
+36995,7a4e8a539464ccfd,1.0,1.0,1.0,5,5,5,clean_roi_no_gain
+36999,0516b96f324d3185,1.0,1.0,1.0,tearfund uk,tearfund uk,tearfund uk,clean_roi_no_gain
+37013,8897e87eba020dc4,1.0,1.0,1.0,81,81,81,clean_roi_no_gain
+37014,24300d72296f30c8,1.0,1.0,1.0,Coca-Cola,Coca-Cola,Coca-Cola,clean_roi_no_gain
+37024,75c43709b21af8ae,1.0,1.0,1.0,good,good,good,clean_roi_no_gain
+37030,6a895268f06332ec,0.0,0.0,0.0,Blue Band,Blue Band,Blue Band,clean_roi_no_gain
+37032,988b2fa56cdd7702,1.0,1.0,1.0,Unnaer,Unnaer,Unnaer,clean_roi_no_gain
+37036,72d7db8ca956e3da,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+37055,f6c0f9282064585a,1.0,1.0,1.0,Lightfoots,Lightfoots,Lightfoots,clean_roi_no_gain
+37061,596e22039f86eaf0,0.0,0.0,0.0,left side,left,not visible,clean_roi_no_gain
+37068,a0258ea87dd50239,1.0,1.0,1.0,No,no,No,clean_roi_no_gain
+37069,c9eed1ca5bccf637,1.0,1.0,1.0,MOJITO,mojito,MOJITO,clean_roi_no_gain
+37072,f548c875258111b7,0.0,0.0,0.0,15,12,30,clean_roi_no_gain
+37074,84475c6a6bacc361,0.0,0.0,0.0,12 fl oz,16 oz,12 fl oz,clean_roi_no_gain
+37077,b5eb5c9107d2587f,1.0,1.0,1.0,UC San Diego,UC San Diego,UC San Diego,clean_roi_no_gain
+37080,529abfbfcadac2b0,1.0,1.0,1.0,DESERT BELLE,DESERT BELLE,DESERT BELLE,clean_roi_no_gain
+37088,d5c8c24cf6729da4,0.0,0.0,0.0,Every day is the beginning.,Every day is the beginning.,THE BEGINNING.,clean_roi_no_gain
+37093,003679d4dc2e6856,0.0,0.0,0.8999999999999998,Phillies,Phillies,FIREKEEPERS,raw_wrong_clean_rescues_enh_misses
+37102,785ef8ce412e023e,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+37103,dd7d764e8d5251e5,1.0,1.0,1.0,Present,Present,Present,clean_roi_no_gain
+37107,5b80ee3e3c246186,0.0,0.0,0.0,J,J,J,clean_roi_no_gain
+37108,666769ea470ccb5c,1.0,1.0,1.0,Busy Bee,Busy Bee,Busy Bee,clean_roi_no_gain
+37121,1d0c959cdfb5f87e,1.0,1.0,0.0,acer,acer,acg,clean_roi_no_gain|enh_better_than_clean_roi
+37124,7a0ab04677000cfb,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37148,9e1b8725af836e9c,1.0,1.0,1.0,61,61,61,clean_roi_no_gain
+37152,a20e42f07882a622,1.0,1.0,1.0,29,29,29,clean_roi_no_gain
+37156,2109dd250058bfa9,1.0,1.0,1.0,www.planeteclipse.com,www.planeteclipse.com,www.planeteclipse.com,clean_roi_no_gain
+37164,33e472cfe8651cd9,0.0,0.0,0.0,MON.MAR.30,MON.MAR.30,MON.MAR.30,clean_roi_no_gain
+37165,f8c758bc3d0a925c,1.0,1.0,1.0,Asahi,Asahi,Asahi,clean_roi_no_gain
+37166,acc2a6c28a356b86,1.0,1.0,1.0,Papa,papa,Papa,clean_roi_no_gain
+37173,c26864934f1ce5f6,1.0,1.0,1.0,OCT,october,OCT,clean_roi_no_gain
+37174,4e8b6086bac76392,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37178,acf3e290378d9ff6,0.0,0.0,0.0,9:57,9:57,4:35,clean_roi_no_gain
+37185,514a12971a3affc5,0.0,1.0,0.0,Microsoft,google,Microsoft,clean_roi_no_gain|enh_better_than_clean_roi
+37190,135d8bdeb41c19e5,0.0,0.0,0.0,3047,3047,3047,clean_roi_no_gain
+37194,73d7037f8bf2812a,1.0,1.0,1.0,Out,Out,Out,clean_roi_no_gain
+37203,200ba9ec8d4cf1ae,0.0,0.0,0.0,GREAT BRITAIN,GREAT BRITAIN 1970,GREAT BRITAIN 1970,clean_roi_no_gain
+37208,4625b91150946824,0.0,0.0,0.0,"Carnie Furriss, Evans",Eva,Carrie Pennell Evans,clean_roi_no_gain
+37213,994732d4686ff3a2,1.0,0.3,1.0,Pulitzer Prize,pulitzer,Pulitzer Prize,raw_correct_enh_regression|clean_roi_no_gain
+37218,7b7d6c9f38d21995,1.0,1.0,1.0,woods cross,woods cross,woods cross,clean_roi_no_gain
+37220,177df4b3ed04b320,1.0,1.0,1.0,Evil Twin,Evil Twin,Evil Twin,clean_roi_no_gain
+37226,5076e3a8d799658d,1.0,1.0,1.0,Ben,Ben,Ben,clean_roi_no_gain
+37230,aec66d724f5a24a0,0.0,0.0,0.0,17:11,17:11,17:31,clean_roi_no_gain
+37234,e7d63255fad3e1ca,1.0,1.0,1.0,Killing Lincoln,Killing Lincoln,Killing Lincoln,clean_roi_no_gain
+37236,48f54514302d1298,0.0,0.0,0.0,go straight,go straight,go straight,clean_roi_no_gain
+37240,2ab7a1a9993e8827,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+37242,6ca0ac1f6ecf957d,1.0,1.0,1.0,ANGEL,angel,ANGEL,clean_roi_no_gain
+37244,86856a39764d24ee,1.0,1.0,1.0,Fly emirates,Fly Emirates,Fly emirates,clean_roi_no_gain
+37251,02c185403a032781,1.0,1.0,1.0,TREK,TREK,TREK,clean_roi_no_gain
+37252,a19398891ccbd859,1.0,1.0,1.0,4,4,4,clean_roi_no_gain
+37256,1a79766429ca0bbf,1.0,1.0,1.0,AHL,AHL,AHL,clean_roi_no_gain
+37258,fee241e6fa6bc0ec,0.3,0.3,0.9,Bulls,Bulls,Gulls Field Hockey,raw_wrong_clean_rescues_enh_misses
+37260,68fbb8b73918d5b5,1.0,0.0,1.0,Canon Cat,cat,Canon Cat,raw_correct_enh_regression|clean_roi_no_gain
+37266,df25faa4662bac60,0.3,0.3,0.3,Rug House,Rug House,Rug House,clean_roi_no_gain
+37269,8ddb8e440d06d296,1.0,1.0,1.0,Starbucks,starbucks,Starbucks,clean_roi_no_gain
+37284,981633c755384f58,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37296,d127ebae32aae39a,1.0,1.0,1.0,black bush,black bush,black bush,clean_roi_no_gain
+37298,7e9e126586bc525f,1.0,1.0,1.0,JAVA HOUSE,JAVA HOUSE,JAVA HOUSE,clean_roi_no_gain
+37300,0a9e38ebdc5bbbf4,1.0,1.0,1.0,Shift,shift,Shift,clean_roi_no_gain
+37302,56cd9566896837d5,0.9,1.0,0.9,Health club,health,Health club,clean_roi_no_gain|enh_better_than_clean_roi
+37309,5fd5467a48340ea7,0.0,0.0,0.0,Stuck Sweet's Goodies,sunshine,TASTY TIME,clean_roi_no_gain
+37313,258a78bedd48d930,0.0,0.0,0.0,vietnam.com,vietnam.com,vna.com,clean_roi_no_gain
+37316,70fbac7e1cf4c585,1.0,1.0,1.0,data,data,data,clean_roi_no_gain
+37318,a0af7571d8d4ac64,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37319,3b3ada7d1c90eb0c,0.3,0.3,0.3,80%,80%,80%,clean_roi_no_gain
+37321,86799f776598382b,1.0,1.0,1.0,Samsung,Samsung,Samsung,clean_roi_no_gain
+37331,66d0b98c45fff752,1.0,1.0,1.0,Candy,Candy,Candy,clean_roi_no_gain
+37338,19f3889aa7056ccb,0.0,0.0,0.0,000,000,000,clean_roi_no_gain
+37339,04c2634b073c5bfb,1.0,1.0,1.0,2010,2010,2010,clean_roi_no_gain
+37341,5918ab1cdea54f23,0.0,0.0,0.0,victorinox,victorinox,victoria,clean_roi_no_gain
+37343,d7ba2a258521e8cf,1.0,1.0,1.0,Be happy,Be happy,Be happy,clean_roi_no_gain
+37348,60a0b637c61c30d2,1.0,1.0,1.0,Down,down,Down,clean_roi_no_gain
+37356,dcd273cc9e81afed,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37370,71afaeadc3c4eeb8,1.0,1.0,1.0,Yes,Yes,Yes,clean_roi_no_gain
+37373,376e3c65515a81d5,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37374,116c3847d6caa6d9,0.0,0.0,1.0,Stewart Macleod,Stewart Macleod,Stewart Medford,raw_wrong_clean_rescues_enh_misses
+37375,47db25b2e161f784,1.0,1.0,1.0,t,t,t,clean_roi_no_gain
+37380,8b96da3d0bf836c1,1.0,1.0,1.0,A,A,A,clean_roi_no_gain
+37387,e49f2bbeb3661824,0.0,0.0,0.0,50,50,50,clean_roi_no_gain
+37392,4d12c26483ddad12,0.3,0.3,0.3,Tanger Outlets,Tanger Outlets,Tanger Outlets,clean_roi_no_gain
+37393,e1741f781d306a3c,1.0,1.0,1.0,8,8,8,clean_roi_no_gain
+37408,5a85fd010c1ed347,1.0,1.0,0.6,Harry Potter,harry potter,Harry Potter and the Deathly Hallows,clean_roi_no_gain|enh_better_than_clean_roi
+37410,e7e77e2d4aaf4808,1.0,1.0,1.0,Bezoya,Bezoya,Bezoya,clean_roi_no_gain
+37415,86dcf1f1b71f5e62,0.3,0.3,0.3,SHAREPOINT,SHAREPOINT,SHAREPOINT,clean_roi_no_gain
+37417,174c9770bc42ddc6,0.0,0.0,0.0,Donald,minnie daisy,Donald,clean_roi_no_gain
+37423,931bb75b8740ae93,1.0,1.0,1.0,Turbo,Turbo,Turbo,clean_roi_no_gain
+37437,c5fda1264f46be5c,1.0,1.0,1.0,If,If,If,clean_roi_no_gain
+37443,746af1f297207e16,0.0,0.0,0.0,no,no,no,clean_roi_no_gain
+37448,07235c06a6c11675,0.8999999999999998,0.8999999999999998,0.8999999999999998,white,white,white,clean_roi_no_gain
+37454,42ff6f8b2d1e4cdd,0.9,0.9,0.9,En Vogue,En Vogue,En Vogue,clean_roi_no_gain
+37457,985de75e18bcd12c,1.0,1.0,1.0,options,options,options,clean_roi_no_gain
+37458,0869ad20d3230712,0.0,0.0,0.0,milk,milk,milk,clean_roi_no_gain
+37460,033387d84d578dd7,1.0,1.0,1.0,ANA,ANA,ANA,clean_roi_no_gain
+37462,b99c1e3c87edf50d,1.0,1.0,0.0,Yes,yes,No,clean_roi_no_gain|enh_better_than_clean_roi
+37465,9c5e52b920bb81e2,1.0,1.0,1.0,Phillips,Phillips,Phillips,clean_roi_no_gain
+37467,0f27e48efe94b7a1,0.6,0.6,0.6,21:47:54,21:47:54,21:47:54,clean_roi_no_gain
+37471,8d0dc9e4192e42a7,0.0,0.0,1.0,victorinox,victorinox,Vertu,raw_wrong_clean_rescues_enh_misses
+37476,04bc55abd830f147,1.0,1.0,1.0,california,california,california,clean_roi_no_gain
+37478,d5298049524bd456,1.0,1.0,1.0,10,10,10,clean_roi_no_gain
+37482,e0ea177236379345,0.3,0.3,0.6,Energy drink,energy drink,Rockstar Energy Drink,raw_wrong_clean_rescues_enh_misses
+37488,e8cfb5f4de0198f1,0.0,0.0,1.0,17149,17149,5179 GSZ,raw_wrong_clean_rescues_enh_misses
+37492,46ea1e78fdca89d9,1.0,1.0,1.0,Frozen Star,Frozen Star,Frozen Star,clean_roi_no_gain
+37496,2f39a8f0171a2e82,1.0,1.0,1.0,Shoegasm,Shoegasm,Shoegasm,clean_roi_no_gain
+37498,5d890ade3487ede0,1.0,1.0,1.0,Happy Hour,Happy Hour,Happy Hour,clean_roi_no_gain
+37503,f69af751d50337e9,0.0,0.0,0.0,Question mark,question mark,Question mark,clean_roi_no_gain
+37511,08edcfe24b9ac578,1.0,1.0,1.0,STOP,stop,STOP,clean_roi_no_gain
+37513,6652d4ccc348f012,1.0,1.0,1.0,stop,stop,stop,clean_roi_no_gain
+37514,876897ccd1143950,0.0,0.0,1.0,swiss army,swiss made,Breitling,raw_wrong_clean_rescues_enh_misses
+37528,3f9235a71c8ea0ee,0.9,0.9,0.9,2012,2012,2012,clean_roi_no_gain
+37535,f8e2e89dc859eb82,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37543,d84ba777116deca8,0.0,0.0,0.0,3,3,3,clean_roi_no_gain
+37546,00e69701a85ee1a3,1.0,1.0,1.0,Information,information,Information,clean_roi_no_gain
+37550,8012f7f3825eaa54,0.0,0.0,1.0,13,137,58,raw_wrong_clean_rescues_enh_misses
+37565,f4793ff4e283ba81,1.0,1.0,1.0,Iniblog,Iniblog,Iniblog,clean_roi_no_gain
+37568,832cf0827322d625,0.0,0.0,0.0,1965,1965,1965,clean_roi_no_gain
+37581,f844ca01f13786d1,0.0,0.0,0.0,AUSTRIA,AUSTRIA,THE,clean_roi_no_gain
+37586,a56b17c45ac1ac06,1.0,1.0,1.0,voodoo doughnut,voodoo doughnut,voodoo doughnut,clean_roi_no_gain
+37589,c99aaef9025b20aa,0.0,0.0,0.3,blue,blue,google,raw_wrong_clean_rescues_enh_misses
+37594,84c04e99e77283a2,1.0,1.0,1.0,5,5,5,clean_roi_no_gain
+37600,f77ae0bc1eb9aaba,0.0,0.0,0.0,Virtual Edition,Virtual Edition,"Or, How",clean_roi_no_gain
+37603,eb38600d8a5ade9a,0.9,0.9,0.0,details,details,turnrightintalakemichigan.blogspot.com,clean_roi_no_gain|enh_better_than_clean_roi
+37612,9ccd7f41f1166a93,1.0,1.0,1.0,heartbreak,heartbreak,heartbreak,clean_roi_no_gain
+37614,02bf765b69e3025c,1.0,1.0,1.0,Pizza Palace,Pizza Palace,Pizza Palace,clean_roi_no_gain
+37616,1aa93961e64cf814,0.9,1.0,0.9,3G,3,3G,clean_roi_no_gain|enh_better_than_clean_roi
+37621,116a6eae4f120bac,1.0,1.0,1.0,black,black,black,clean_roi_no_gain
+37623,0d751daf458c742e,1.0,1.0,1.0,2005,2005,2005,clean_roi_no_gain
+37625,5b956d2f54f0644a,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37631,6c10e191c4713f5f,1.0,1.0,1.0,9,9,9,clean_roi_no_gain
+37637,34a84dd94e8329b5,0.3,0.3,0.3,abot,abot,abot,clean_roi_no_gain
+37639,2d71dc57d9b8ad68,0.0,0.0,0.0,AIRBINKS,AIRBINKS,AIRBINKS,clean_roi_no_gain
+37644,11074b77aed1e943,0.0,0.0,0.0,#HipChat,#HipChat,#HipChat,clean_roi_no_gain
+37648,1bb85f4bddce0ecc,0.0,0.0,0.0,Enter,enter,start,clean_roi_no_gain
+37651,0e3431ee46f0b6c4,0.0,0.0,0.0,ice cream,ice,ice cream,clean_roi_no_gain
+37652,0563b96631488ed6,0.0,0.0,0.0,Storia della scienza,Historia della scienza,Historia della scienza,clean_roi_no_gain
+37655,5487793f49e446eb,1.0,1.0,1.0,deathly hallows,deathly hallows,the deathly hallows,clean_roi_no_gain
+37662,2a5c3cab4fcf0a0c,0.6,0.6,0.6,Hawks,hawks,Hawks,clean_roi_no_gain
+37666,2f00b9cc898da2f2,1.0,1.0,1.0,Peter Crowther,Peter Crowther,Peter Crowther,clean_roi_no_gain
+37667,8cf28803cc5df381,1.0,1.0,1.0,45,45,45,clean_roi_no_gain
+37669,5a46d567e8821ee4,1.0,1.0,1.0,Prophecies of Nostradamus,Prophecies of Nostradamus,Prophecies of Nostradamus,clean_roi_no_gain
+37673,82d3083f06b03d37,0.9,0.9,1.0,Mariners,Mariners,Marine,raw_wrong_clean_rescues_enh_misses
+37677,c8ce0524d70710fc,0.0,0.0,0.0,atomic,atomic,atomic,clean_roi_no_gain
+37680,ad6dd057704d74c8,0.0,1.0,1.0,Stigl,Stiegl,Stiegl,raw_wrong_clean_and_enh_improve
+37684,bdf46cb1efefd5f7,0.8999999999999998,0.8999999999999998,0.8999999999999998,My Florida Home,My Florida Home,My Florida Home,clean_roi_no_gain
+37693,bffce5f0c4160bf8,1.0,1.0,1.0,51,51,51,clean_roi_no_gain
+37696,82bd77605feeed3b,0.0,0.0,1.0,Q4,q4,GT,raw_wrong_clean_rescues_enh_misses
+37701,fa9ac5bdfb832ade,1.0,1.0,1.0,lg,lg,lg,clean_roi_no_gain
+37707,dab49ece62937464,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37709,13518248e1e47d2f,0.0,0.0,1.0,not sure,not sure,Metamec,raw_wrong_clean_rescues_enh_misses
+37716,1fec632a0f189f0c,0.0,0.0,0.0,Information,information,Information,clean_roi_no_gain
+37723,22ae1b7ce8d7d8cf,0.0,0.0,1.0,Mattilda Bernstein Spiegler,MATTILDA BERNSTEIN STAMBERG,Mattilda Bernstein Sycamore,raw_wrong_clean_rescues_enh_misses
+37730,350c3a5ace80b810,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+37733,039e84b999400482,1.0,1.0,1.0,black,black,black,clean_roi_no_gain
+37736,d31724a0e1a6889d,1.0,1.0,1.0,13,13,13,clean_roi_no_gain
+37744,dbe037191a003444,1.0,1.0,1.0,2,2,2,clean_roi_no_gain
+37745,bb636f0f4acf80d9,0.9,1.0,0.9,COMEDY CLUB,COMEDY,COMEDY CLUB,clean_roi_no_gain|enh_better_than_clean_roi
+37760,1e2690388bd44e6c,0.6,0.6,0.6,45,45,45,clean_roi_no_gain
+37764,02e263ba099084dd,0.0,0.0,1.0,6025,602,634,raw_wrong_clean_rescues_enh_misses
+37768,5a1a0977378650c4,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+37781,122cbbd1939a3797,0.6,0.6,0.6,The Louvre Museum,the louvre museum,The Louvre Museum,clean_roi_no_gain
+37782,3b653f4246fa874f,0.0,0.0,0.0,A1,A2,AVY,clean_roi_no_gain
+37785,a8ed32151682f25b,0.6,0.6,0.6,versace man eau fraiche,versace man eau fraiche,versace man eau fraiche,clean_roi_no_gain
+37797,04b59524b3cebdf2,0.0,0.0,0.0,10:25,10:25,10:25,clean_roi_no_gain
+37807,c9cf598ae4453a95,0.9,0.0,0.9,white,black,white,clean_roi_no_gain
+37822,95db6480b10ed9b1,0.6,0.6,1.0,NHRA.COM,NHRA.COM,M.NHRA.COM,raw_wrong_clean_rescues_enh_misses
+37825,2b461aac16c17b46,0.0,1.0,0.0,10,11,10,clean_roi_no_gain|enh_better_than_clean_roi
+37834,6c15613d6e9ace28,1.0,1.0,1.0,Constellation Energy,Constellation Energy,Constellation Energy,clean_roi_no_gain
+37836,27c16e037819a596,0.0,0.0,0.8999999999999998,calypso,calypso,Ocalypto,raw_wrong_clean_rescues_enh_misses
+37841,1aee501a75668a28,1.0,1.0,1.0,Bertram,Bertram,Bertram,clean_roi_no_gain
+37848,3b9477019a4cad4a,0.0,0.0,0.0,51,51,51,clean_roi_no_gain
+37858,07e8249060927c3d,0.3,0.0,0.0,FEDRET,secret call,ferret call,clean_roi_no_gain
+37862,09562eaa8ca00eaf,0.0,0.0,0.0,hob,chance,chance,clean_roi_no_gain
+37863,e1db16acf4f8b368,1.0,1.0,0.8999999999999998,636-451-453,636-451-453,636451453,clean_roi_no_gain|enh_better_than_clean_roi
+37871,0cf0e6eb33936e09,1.0,1.0,1.0,Carrera,Carrera,Carrera,clean_roi_no_gain
+37878,66ceb3371910d4f3,1.0,1.0,1.0,TUDOR,Tudor,TUDOR,clean_roi_no_gain
+37890,af67237a4a504a29,1.0,1.0,1.0,2,2,2,clean_roi_no_gain
+37893,5f986e4c8c8bd485,1.0,1.0,1.0,s. dimas,s dimas,S. DIMAS,clean_roi_no_gain
+37897,11c07147c48757b5,0.0,0.0,0.6,M,m,Maria,raw_wrong_clean_rescues_enh_misses
+37900,3d21ebdcd1fbac81,0.0,0.0,1.0,A,7,T,raw_wrong_clean_rescues_enh_misses
+37901,0b8ccc48f8249011,0.0,0.0,0.0,mercedes,mercedes,Mercedes-Benz,clean_roi_no_gain
+37905,01c4f4a2bb5bae43,1.0,1.0,1.0,Zarzuelas Famosas,Zarzuelas Famosas,Zarzuelas Famosas,clean_roi_no_gain
+37906,14b934a7021b311a,1.0,1.0,1.0,Toronto Star,Toronto Star,Toronto Star,clean_roi_no_gain
+37907,012ab1e92a27b6c5,1.0,1.0,1.0,Welcome to Jersey,Welcome to Jersey,Welcome to Jersey,clean_roi_no_gain
+37913,95fa33240de709aa,1.0,1.0,1.0,Arizona,arizona,Arizona,clean_roi_no_gain
+37916,53769eb8d5efce1d,1.0,1.0,1.0,ale,ale,ale,clean_roi_no_gain
+37918,c6d14c2ec786cce3,1.0,1.0,1.0,dog house,dog house,dog house,clean_roi_no_gain
+37930,f5528de5641931e5,0.0,0.0,1.0,PARKWAY PARK,blackway park,Raceway Park,raw_wrong_clean_rescues_enh_misses
+37935,fe2b3be1f9c416ea,1.0,1.0,1.0,2010,2010,2010,clean_roi_no_gain
+37941,460186472701999e,1.0,1.0,1.0,Auditorium,Auditorium,Auditorium,clean_roi_no_gain
+37943,2f724d0c829a2a9e,1.0,1.0,1.0,36,36,36,clean_roi_no_gain
+37944,8da1859227014a72,0.0,0.0,0.0,Sean Mcgreath,Sean Mcgreath,Sean Mcgreath,clean_roi_no_gain
+37953,956871ce5512396b,0.9,0.9,0.9,TEDxConcordia,TEDxConcordia,TEDxConcordia,clean_roi_no_gain
+37955,6bf5d64f6ff4b08d,0.0,0.0,1.0,AJP,adta,Atama,raw_wrong_clean_rescues_enh_misses
+37958,45bed83a9fdbc6e0,0.9,0.9,0.9,no butts on the beach,no butts on the beach,no butts on the beach,clean_roi_no_gain
+37963,887bfd79f29a3fcb,0.3,0.3,0.3,Yes,yes,Yes,clean_roi_no_gain
+37966,40882a42d8d66b36,1.0,1.0,1.0,first,first,FIRST,clean_roi_no_gain
+37969,52b557c0cff76f70,1.0,1.0,1.0,palm,palm,palm,clean_roi_no_gain
+37980,49c457e66152a436,1.0,1.0,1.0,constabulary,constabulary,constabulary,clean_roi_no_gain
+37984,9915724d3c7c15cb,1.0,1.0,1.0,$19.99,$19.99,$19.99,clean_roi_no_gain
+37987,50e913e310c6aee5,0.0,0.0,0.0,usa,usa,usa,clean_roi_no_gain
+37989,15f40b53304867ca,0.0,0.0,1.0,164358,164358,16435R,raw_wrong_clean_rescues_enh_misses
+38005,5a5f20395afd189b,1.0,1.0,1.0,Edge,edge,Edge,clean_roi_no_gain
+38012,a056def09b282363,1.0,1.0,1.0,750,750,750,clean_roi_no_gain
+38014,b11e8b1bde9bca77,1.0,0.0,1.0,public,mouse,public,raw_correct_enh_regression|clean_roi_no_gain
+38020,dd4c98590502ed2a,0.0,0.0,0.0,K-mpass,K-compass,K-mpass,clean_roi_no_gain
+38027,328c0a162031b131,1.0,1.0,1.0,Dewey's Place,Dewey's Place,Dewey's Place,clean_roi_no_gain
+38032,9655a546f63dd653,1.0,1.0,1.0,Weird,weird,Weird,clean_roi_no_gain
+38042,e1a85708af778b92,1.0,1.0,1.0,pie,pie,pie,clean_roi_no_gain
+38049,803e0332090b144f,1.0,1.0,1.0,88,88,88,clean_roi_no_gain
+38052,d5542a3db60eedf5,0.0,0.0,0.0,1974,1974,1972,clean_roi_no_gain
+38057,9a8247580d999e28,0.0,1.0,1.0,K,KC,KC,raw_wrong_clean_and_enh_improve
+38058,ad4fe79a5857148a,1.0,1.0,1.0,P,p,P,clean_roi_no_gain
+38072,bd069cb2c813388a,1.0,1.0,1.0,Ethan Marcotte,Ethan Marcotte,Ethan Marcotte,clean_roi_no_gain
+38077,fda94716ee211a0f,1.0,1.0,1.0,STOP,STOP,STOP,clean_roi_no_gain
+38078,aead40683525340f,0.3,0.3,0.3,Yosemite National Park,Yosemite National Park,Yosemite National Park,clean_roi_no_gain
+38084,d10e0feabd14e699,0.0,0.0,0.0,Race Training,Race Training,Race Training,clean_roi_no_gain
+38097,00c618f03ea0b6a2,0.8999999999999998,1.0,1.0,SUMMER BLEND,summer,Summer,raw_wrong_clean_and_enh_improve
+38106,0dc0a557f0995af8,1.0,1.0,1.0,13,13,13,clean_roi_no_gain
+38109,3b2871447ec226f4,0.0,0.0,0.0,10:25,10:25,10:35,clean_roi_no_gain
+38118,05c068154667aadc,1.0,1.0,1.0,Accoutrements,accoutrements,Accoutrements,clean_roi_no_gain
+38119,074636cc00cf5f28,1.0,1.0,1.0,19/04/2009,19/04/2009,19/04/2009,clean_roi_no_gain
+38121,0c45409a7cc37e6d,0.0,0.0,0.0,1/2 teaspoon,1/2 teaspoon,1/2 tsp,clean_roi_no_gain
+38130,22131589eb98127e,1.0,1.0,1.0,Dustin Plunkett,Dustin Plunkett,Dustin Plunkett,clean_roi_no_gain
+38143,a90039ba8a060a2e,0.6,0.6,0.6,dream angels,dream angels,dream angels,clean_roi_no_gain
+38144,02882ac168772e42,1.0,1.0,1.0,HTC,htc,HTC,clean_roi_no_gain
+38146,079e8c6c050b34f6,1.0,1.0,1.0,23,23,23,clean_roi_no_gain
+38150,ba80426d9cad7fd9,1.0,1.0,1.0,5:23,5:23,5:23,clean_roi_no_gain
+38154,3e76010859982118,1.0,1.0,1.0,No,no,No,clean_roi_no_gain
+38161,297e957b5d644e9d,1.0,1.0,1.0,Fine food,Fine Food,Fine food,clean_roi_no_gain
+38168,3f7b8d8a638cc137,1.0,1.0,1.0,Creative Coders,Creative Coders,Creative Coders,clean_roi_no_gain
+38171,34b4a7c243d49d11,1.0,1.0,1.0,11870,11870,11870,clean_roi_no_gain
+38173,940b438a08d0115b,1.0,1.0,1.0,100,100,100,clean_roi_no_gain
+38179,b0a81a66a0d63dfb,0.0,0.0,0.0,Señores de lo eléctrico,señores de lo electrico,Señores de lo eléctrico,clean_roi_no_gain
+38188,995e9de69253e04d,1.0,1.0,1.0,Iran,iran,Iran,clean_roi_no_gain
+38189,93e1be7a3784ed0c,1.0,1.0,1.0,Wednesday,Wednesday,Wednesday,clean_roi_no_gain
+38191,fca0891051e3ad6b,1.0,1.0,1.0,21,21,21,clean_roi_no_gain
+38197,c8c92c8b9250020a,0.6,0.6,0.6,goodbye,goodbye,goodbye,clean_roi_no_gain
+38205,9263605410aee40c,1.0,1.0,1.0,0,0,0,clean_roi_no_gain
+38209,ad2c56d201d226e4,1.0,1.0,1.0,Pirates,pirates,pirates,clean_roi_no_gain
+38213,4fc752146d5f5b3a,1.0,1.0,1.0,Copenhagen,copenhagen,Copenhagen,clean_roi_no_gain
+38214,607b023cd68febab,1.0,1.0,1.0,NYC TAXI,NYC TAXI,NYC TAXI,clean_roi_no_gain
+38215,4f498eb782919a45,1.0,1.0,1.0,Xerox,Xerox,Xerox,clean_roi_no_gain
+38231,69a8397eb04dd6a1,1.0,1.0,1.0,3,3,3,clean_roi_no_gain
+38233,e3a7787d78c2b9c8,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+38235,b60dc6dee9c060de,0.0,0.0,0.0,"Aug. 23, 1936","Aug. 23, 1936","Aug. 23, 1936",clean_roi_no_gain
+38239,ac49288b13c93c07,0.0,0.0,0.0,today,today,today,clean_roi_no_gain
+38251,73adf0faaf6732ff,0.3,0.3,0.3,1872,1872,1872,clean_roi_no_gain
+38258,8d21320badc9b703,1.0,1.0,1.0,20.06.2013,20.06.2013,20.06.2013,clean_roi_no_gain
+38262,2a6eca7d84ebdbdc,0.3,0.3,0.3,black,black,black,clean_roi_no_gain
+38264,029ca2b6d6904295,0.3,0.3,0.3,Prescriptives,Prescriptives,Prescriptives,clean_roi_no_gain
+38273,1c8548a47060eaf7,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+38274,622da82e43662fe0,1.0,1.0,1.0,Samsung,Samsung,Samsung,clean_roi_no_gain
+38277,315b5437f12c2884,0.0,0.0,0.0,Mikkeller,mikkeller,Mikkeller,clean_roi_no_gain
+38278,cffff51120c76bed,1.0,1.0,1.0,Justice for Our Children,justice for our children,Justice for Our Children,clean_roi_no_gain
+38297,76ca8e74f21cf3ff,0.3,0.3,0.3,milk,milk,milk,clean_roi_no_gain
+38301,52cf145eb46fe41e,1.0,1.0,1.0,oscar,oscar,oscar,clean_roi_no_gain
+38304,01600cb466dbff4d,0.9,1.0,0.9,Team Blackbaud,blackbaud,Team Blackbaud,clean_roi_no_gain|enh_better_than_clean_roi
+38317,01891d494c112c64,0.0,0.0,0.0,yes,yes,yes,clean_roi_no_gain
+38321,95ae7cbb6bb7c860,0.3,0.3,1.0,Golds Gym,Golds Gym,Gold's Gym,raw_wrong_clean_rescues_enh_misses
+38324,8a80719844e402c4,1.0,1.0,1.0,2,2,2,clean_roi_no_gain
+38328,2f46dcd5c28603f2,0.3,0.3,0.3,IC DAVE,ic dave,IC DAVE,clean_roi_no_gain
+38330,c775efbcdd3c874b,1.0,1.0,1.0,9,9,9,clean_roi_no_gain
+38336,0534930d836682cb,0.0,0.0,0.0,store,store,store,clean_roi_no_gain
+38338,48a275fbc175cc10,1.0,1.0,1.0,Quest,quest,quest,clean_roi_no_gain
+38341,0621dff7814daf99,0.0,0.0,0.0,0:00,0:00,0:00,clean_roi_no_gain
+38342,9957f57c943f51f6,0.6,0.6,0.6,CACHACA,cachaca,CACHACA,clean_roi_no_gain
+38349,33d53189d3af4fb5,0.0,0.0,1.0,ferretti trento,ferretti trento,Ferrari Trento,raw_wrong_clean_rescues_enh_misses
+38355,1c61d149b0916c55,0.9,0.9,0.9,Chateau Pontet Canet,Chateau Pontet Canet,Chateau Pontet Canet,clean_roi_no_gain
+38366,0080ab49662c727c,1.0,1.0,1.0,language,language,language,clean_roi_no_gain
+38372,f1b4532de184af7e,0.0,0.0,0.0,Pietro Berrettelli,Pietro Berrettelli,Pietro Berrettelli,clean_roi_no_gain
+38374,969289cfeacac611,1.0,1.0,1.0,athletics,athletics,athletics,clean_roi_no_gain
+38381,cd72a6dcbbc9d2b9,0.0,0.0,0.0,1,1,1,clean_roi_no_gain
+38387,00ad17e05c1a1bf5,1.0,1.0,1.0,Delta,Delta,Delta,clean_roi_no_gain
+38392,7398f2b42aaf44ab,1.0,1.0,1.0,1664,1664,1664,clean_roi_no_gain
+38398,79f1aaf31c7521d9,1.0,1.0,1.0,wed 26,wed 26,wed 26,clean_roi_no_gain
+38399,31f39786288ae93b,0.6,0.6,0.6,Riverwalk,Riverwalk,Riverwalk,clean_roi_no_gain
+38401,589173c36b15bb8f,0.0,0.0,0.0,Dragets Kan Dubbel IPA,Dragets Kan Dubbel IPA,Dragets Kande Dubbel IPA,clean_roi_no_gain
+38407,21107b319561744c,1.0,1.0,1.0,War,War,War,clean_roi_no_gain
+38410,11a4f113703d12b6,1.0,1.0,1.0,COYNE ELECTRICAL SCHOOL,COYNE ELECTRICAL SCHOOL,Coyne Electrical School,clean_roi_no_gain
+38412,8e8a88dd5b2886d8,1.0,1.0,1.0,143,143,143,clean_roi_no_gain
+38419,384fc39d0e448706,1.0,1.0,1.0,33,33,33,clean_roi_no_gain
+38429,01b1c5e105acaa97,0.0,0.0,0.0,save our shore,save our shore,save our shore,clean_roi_no_gain
+38441,a064ee47c57d7a15,1.0,1.0,1.0,football,football,football,clean_roi_no_gain
+38443,903cfc24491d4976,0.0,0.0,0.0,San Diego,San Diego,San Diego,clean_roi_no_gain
+38447,f8a979d3ffb4711a,1.0,1.0,1.0,Sit take eat pay,Sit take eat pay,SIT TAKE EAT PAY,clean_roi_no_gain
+38449,455a1a5d3b547e64,1.0,1.0,1.0,ipa,ipa,ipa,clean_roi_no_gain
+38458,08a649660a0306c3,1.0,1.0,1.0,Rolex,rolex,Rolex,clean_roi_no_gain
+38459,23df97d9ffa19a98,1.0,1.0,1.0,MORT SUBITE,MORT SUBITE,Mort Subite,clean_roi_no_gain
+38465,dc739a78b6c50d20,0.0,0.0,0.0,KJAK,KJAK,KJAR,clean_roi_no_gain
+38470,caa4d9095b01888e,0.0,1.0,0.0,building,cranbourn mansions,building,clean_roi_no_gain|enh_better_than_clean_roi
+38471,370c1b4abac4b7ec,1.0,1.0,1.0,American Crew,American Crew,CREW,clean_roi_no_gain
+38473,b4f068422f930d2b,1.0,1.0,1.0,10,10,10,clean_roi_no_gain
+38486,f62b653cffd71af0,0.0,0.0,1.0,GECO,DHL,GEICO,raw_wrong_clean_rescues_enh_misses
+38500,8256e73fd9a111a1,0.0,0.0,0.0,ABK6 VSOP,vsop,ABK6 VSOP,clean_roi_no_gain
+38502,b5c2c50202792f10,1.0,1.0,1.0,Route 66,route 66,Route 66,clean_roi_no_gain
+38505,22a20cd4025fc8a1,1.0,1.0,1.0,Jaime Albarran,Jaime Albarran,Jaime Albarran,clean_roi_no_gain
+38506,ba38f2c46029b41e,1.0,1.0,1.0,2005,2005,2005,clean_roi_no_gain
+38507,dd2d9d8f9bbc46f5,0.0,0.0,0.0,12,4,20,clean_roi_no_gain
+38512,8736dac667e8caa5,0.3,0.3,0.3,No,No,No,clean_roi_no_gain
+38519,a1919ea8773c12fb,0.0,0.0,0.0,A,A,A,clean_roi_no_gain
+38522,0a011acfe30b66c0,0.0,0.0,0.0,18-200,18-200,18-200,clean_roi_no_gain
+38525,f8f1391e7205d087,1.0,1.0,1.0,Orient,Orient,ORIENT,clean_roi_no_gain
+38533,9b20e8ade3634d88,1.0,1.0,1.0,KABOOM!,KABOOM!,KABOOM!,clean_roi_no_gain
+38536,2927086cd6ba2f8c,1.0,1.0,1.0,http://www.entama.com/,http://www.entama.com/,http://www.entama.com/,clean_roi_no_gain
+38539,6783f923b2f3d0a3,0.0,0.0,0.0,10:08,10:10,10:08,clean_roi_no_gain
+38540,ee223ca336449259,0.0,1.0,1.0,WORKS,Standard,Standard,raw_wrong_clean_and_enh_improve
+38542,5d0306810db3202a,1.0,1.0,1.0,Yes,Yes,Yes,clean_roi_no_gain
+38547,0460bcb669cfb9c1,1.0,1.0,1.0,Decivilisation,Decivilisation,Decivilisation,clean_roi_no_gain
+38552,47640ae412560b78,1.0,1.0,1.0,capital city,capital city,capital city,clean_roi_no_gain
+38554,8c9f3f4497d6f094,1.0,1.0,1.0,Yes,Yes,Yes,clean_roi_no_gain
+38561,fcfb3c4a410ebbd2,1.0,1.0,1.0,2010,2010,2010,clean_roi_no_gain
+38572,991913e1b2bc5faa,1.0,1.0,1.0,Qatar it's time to lead,Qatar it's time to lead,Qatar it's time to lead,clean_roi_no_gain
+38573,e0994cf4679fe93b,0.0,0.0,0.3,中草药,中草药,LITTLE WOMEN,raw_wrong_clean_rescues_enh_misses
+38574,eb695bea8f3d1b30,1.0,1.0,1.0,Sony,Sony,Sony,clean_roi_no_gain
+38580,1d183fac7aec357b,1.0,1.0,1.0,5,5,5,clean_roi_no_gain
+38581,15a842e662f7b039,0.0,0.0,0.0,10:10,10:10,10:10,clean_roi_no_gain
+38583,cafce599b5f8bad8,0.0,1.0,0.0,76,17,7,clean_roi_no_gain|enh_better_than_clean_roi
+38585,84a25e847e1063f6,1.0,1.0,1.0,green,green,green,clean_roi_no_gain
+38591,0575ba5a0f293756,0.0,0.0,1.0,69472,69472,5R96672,raw_wrong_clean_rescues_enh_misses
+38592,afd0c5a6d3ef244d,1.0,1.0,1.0,guinness,guinness,guinness,clean_roi_no_gain
+38598,a93c8fe0e15346d6,1.0,1.0,1.0,am it. Build it. Live,am it. Build it. Live,am it. Build it. Live,clean_roi_no_gain
+38603,82713906b4b69138,1.0,1.0,1.0,1868,1868,1868,clean_roi_no_gain
+38606,6ff959491eb744be,0.0,0.0,0.0,10:25,10:25,10:25,clean_roi_no_gain
+38614,f005221d88b96e31,0.6,0.6,0.6,An Introduction To Physical Geology,an introduction to physical geology,An Introduction To Physical Geology,clean_roi_no_gain
+38616,2f229afa98032dfe,1.0,1.0,1.0,35,35,35,clean_roi_no_gain
+38626,e2ce165e035f7ef9,1.0,1.0,1.0,Festival Drum,Festival Drum,Festival Drum,clean_roi_no_gain
+38629,02a961f6c1f9ed12,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+38634,c2a601516bf3bf91,1.0,1.0,1.0,science,science,science,clean_roi_no_gain
+38647,ae39c77955f120f6,0.0,0.0,0.0,Wes.com,Wes.com,Wes.com,clean_roi_no_gain
+38648,01c28a28cad2b006,1.0,1.0,1.0,37,37,37,clean_roi_no_gain
+38650,5b9d70f00e4edcaa,1.0,1.0,1.0,yes,yes,yes,clean_roi_no_gain
+38654,d9d0de79f080397d,1.0,1.0,1.0,Kia,Kia,KIA,clean_roi_no_gain
+38660,60d6741e7b7819e9,1.0,1.0,1.0,elmira,elmira,elmira,clean_roi_no_gain
+38664,9e46d4e221c1970c,1.0,1.0,1.0,the big rock candy mountain,the big rock candy mountain,the big rock candy mountain,clean_roi_no_gain
+38668,bb9428d39f8c2bc7,0.3,0.3,1.0,BULLETIN,BULLETIN,THE RED BULLETIN,raw_wrong_clean_rescues_enh_misses
+38669,f200621d0bc17280,1.0,1.0,1.0,In,In,In,clean_roi_no_gain
+38670,1b8ef0f31361caa8,0.0,1.0,0.0,Enter,alt,Shift,clean_roi_no_gain|enh_better_than_clean_roi
+38682,8dc903eeab115200,1.0,1.0,1.0,8,8,8,clean_roi_no_gain
+38690,9cdaff5c427c167f,1.0,1.0,1.0,the box of delights,the box of delights,the box of delights,clean_roi_no_gain
+38698,a20e5f23d0557a47,1.0,1.0,1.0,800,800,800,clean_roi_no_gain
+38699,a85c9148747ada87,1.0,1.0,1.0,Hokkaido,hokkaido,Hokkaido,clean_roi_no_gain
+38702,85c6ced818673304,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+38706,b3eaf5d8d754100d,0.0,0.9,0.9,coast,the sea,Spain,raw_wrong_clean_and_enh_improve
+38709,0ddcea5af5b2fd8a,0.0,0.8999999999999998,0.0,10:08,10:10,10:08,clean_roi_no_gain|enh_better_than_clean_roi
+38717,9bf9315a8c80f5d7,1.0,1.0,1.0,Ixtlan del Rio,Ixtlan del rio,Ixtlan del Rio,clean_roi_no_gain
+38723,6ba328da85b2f583,0.6,0.6,0.6,Fused,Fused,Fused,clean_roi_no_gain
+38736,af1a0c51c806719c,1.0,1.0,1.0,M,M,M,clean_roi_no_gain
+38740,c2cd2acc77c02ad4,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+38741,3d70197ad2bd245c,1.0,1.0,1.0,Herning,Herning,Herning,clean_roi_no_gain
+38763,d6a13284abb93a52,0.0,0.0,0.0,$19.99,$19.99,$19.99,clean_roi_no_gain
+38766,15e5f140920f0826,0.0,0.0,0.0,Stevia,Stevia,Stevia,clean_roi_no_gain
+38767,55c82f496de7d308,0.8999999999999998,0.6,0.8999999999999998,Computers,with computers,Computers,clean_roi_no_gain
+38772,017167286eaede50,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+38775,0fac95fc38242477,0.6,0.6,0.6,No events today,No events today,No events today,clean_roi_no_gain
+38781,5219e8fbb20ebd73,0.0,0.0,0.0,9,9,9,clean_roi_no_gain
+38789,80740ae529323402,1.0,1.0,1.0,20%,20%,20%,clean_roi_no_gain
+38790,25954f3e51b7f233,0.0,0.0,0.0,rolex,rolex,rolex,clean_roi_no_gain
+38792,662c0cc572d74dad,1.0,1.0,1.0,DIGITAL+,DIGITAL+,DIGITAL+,clean_roi_no_gain
+38793,05c5dcaa0f59c029,1.0,1.0,1.0,two-wheeled motorized vehicles,two-wheeled motorized vehicles,two-wheeled motorized vehicles,clean_roi_no_gain
+38795,5f190544bf6829c6,0.8999999999999998,0.8999999999999998,0.8999999999999998,6:30pm,6:30pm,6:30pm,clean_roi_no_gain
+38796,c70c3610354a5e79,0.0,0.0,0.0,2015年4月11日,2015年4月11日,2015年4月11日,clean_roi_no_gain
+38798,a2d6f44673bc855d,1.0,1.0,1.0,chocolats,chocolats,chocolats,clean_roi_no_gain
+38805,2eb7fb9fb90cff35,1.0,1.0,1.0,LEGO,lego,LEGO,clean_roi_no_gain
+38807,fa8357ac028251f0,1.0,1.0,1.0,2018,2018,2018,clean_roi_no_gain
+38808,05fab8d9991ca41c,1.0,1.0,1.0,Woolworths,Woolworths,Woolworths,clean_roi_no_gain
+38813,f76d43b4b2f61ffe,1.0,1.0,0.0,WHISBIH,WHISBIH,WHISBIH LIQ,clean_roi_no_gain|enh_better_than_clean_roi
+38817,53ddd51643c5d44c,1.0,1.0,1.0,Cubs,cubs,Cubs,clean_roi_no_gain
+38824,059d35bacca0bea4,0.9,0.9,0.9,motor kars,motor kars,motor kars,clean_roi_no_gain
+38831,0024fa464b466993,0.0,0.0,0.0,henry d. mose,henry d. mose,henry d. mose,clean_roi_no_gain
+38834,57406b1efcc627bc,1.0,1.0,1.0,A dance with dragons,A dance with dragons,A dance with dragons,clean_roi_no_gain
+38840,004cada0dea66c27,1.0,1.0,1.0,white,white,white,clean_roi_no_gain
+38841,87a130cc71375751,1.0,1.0,1.0,308,308,308,clean_roi_no_gain
+38845,c6706d06947cc8db,1.0,1.0,1.0,BABIES,BABIES,BABIES,clean_roi_no_gain
+38847,ad1caa38f58eafe9,0.0,0.0,0.0,10:07,10:09,10:07,clean_roi_no_gain
+38850,da47d6dd9cc5ed0d,1.0,1.0,1.0,Sense,Sense,Sense,clean_roi_no_gain
+38852,07c2f3df1d3ab69c,0.3,0.3,0.3,27,27,27,clean_roi_no_gain
+38853,4a7efa965795668e,0.0,0.0,1.0,SCHOLARSHIP,SCHOLARSHIP,"Jingle bells, all girls smell",raw_wrong_clean_rescues_enh_misses
+38856,9fa89359f69d1e03,1.0,1.0,1.0,Paulig,Paulig,Paulig,clean_roi_no_gain
+38859,ecb64a19c7398c8e,1.0,1.0,1.0,Florida Supercon,florida supercon,Florida Supercon,clean_roi_no_gain
+38863,ce31a028d8200064,1.0,1.0,1.0,55,55,55,clean_roi_no_gain
+38867,6bb6f91296cc9086,0.0,0.0,0.0,School Holiday Event!,School Holiday,Special School Holiday Event!,clean_roi_no_gain
+38876,ff210ae85b333ec0,1.0,1.0,1.0,11,11,11,clean_roi_no_gain
+38879,51c3c5bbbcf30aff,1.0,1.0,1.0,Delta,Delta,Delta,clean_roi_no_gain
+38883,3d647d914e314ba8,0.3,0.3,0.3,riesling,riesling,riesling,clean_roi_no_gain
+38900,2ee5cf87702d01ae,1.0,1.0,1.0,2006,2006,2006,clean_roi_no_gain
+38902,228740bb400b0b85,1.0,1.0,1.0,Friday,friday,friday,clean_roi_no_gain
+38904,d891143be43b70ff,0.9,0.9,0.9,yes,yes,yes,clean_roi_no_gain
+38906,b09dd0e7fad13f08,0.0,0.0,0.0,Periodic table of heavy metals,periodic table of heavy metals,Periodic Table of Heavy Metals,clean_roi_no_gain
+38907,5cc9a3d8f0ad561a,1.0,1.0,1.0,Yes,Yes,Yes,clean_roi_no_gain
+38908,1f58c90c26753850,1.0,1.0,1.0,Virginia,virginia,virginia,clean_roi_no_gain
+38922,473535e08285a342,0.0,0.0,0.0,CREAM,clean,GREAT AMERICAN,clean_roi_no_gain
+38933,abff7a10c0e23564,0.0,0.0,0.0,Dell,dell,Dell,clean_roi_no_gain
+38940,3d27ed4334548acc,1.0,1.0,1.0,13,13,13,clean_roi_no_gain
+38953,de801d8016a4764a,1.0,1.0,1.0,12,12,12,clean_roi_no_gain
+38954,00915dbaa395904c,1.0,1.0,1.0,French,french,French,clean_roi_no_gain
+38958,dab80ee6e59bafab,0.3,0.0,0.3,Arm & Hammer,AMÉLIE,Arm & Hammer,clean_roi_no_gain
+38977,1ae183173bc07d8c,0.0,0.0,0.0,Kultur,Kultur,Kultur,clean_roi_no_gain
+38993,a43139a64464b43f,0.0,0.0,0.0,Missie,Missie,Missie,clean_roi_no_gain
+38996,b70c949e1d4503ff,0.3,0.3,0.3,Wagon Train Cafe,wagon train cafe,WAGON TRAIN CAFE,clean_roi_no_gain
+39001,ebfd23e7a363e788,0.8999999999999998,0.8999999999999998,0.8999999999999998,one phone,one phone,one phone,clean_roi_no_gain
+39004,798f2e25703a6816,1.0,1.0,1.0,GILDARDO,GILDARDO,GILDARDO,clean_roi_no_gain
+39006,1e95ad3ac674bd2e,0.3,0.3,0.3,2017,2017,2017,clean_roi_no_gain
+39011,4758c2f7b824af09,1.0,1.0,1.0,$0.69,$0.69,$0.69,clean_roi_no_gain
+39014,09ee0248306a8342,1.0,1.0,0.3,chrome,chrome,HROME,clean_roi_no_gain|enh_better_than_clean_roi
+39017,3bd571796c589e2b,1.0,1.0,1.0,627-3875,627-3875,627-3875,clean_roi_no_gain
+39020,cf5679eb664b61ad,1.0,1.0,1.0,In God I Trust,In God I Trust,In God I Trust,clean_roi_no_gain
+39023,42f525eb96da8ac3,1.0,1.0,0.0,STOP,STOP,STOP 4-WAY,clean_roi_no_gain|enh_better_than_clean_roi
+39028,42fd98019da0fead,0.0,0.0,0.0,this,this,this,clean_roi_no_gain
+39030,2b29d938e3d0f082,1.0,1.0,1.0,trains,trains,trains,clean_roi_no_gain
+39035,378ca6a768c18c8c,0.0,0.0,0.0,J,J,J,clean_roi_no_gain
+39036,02ac2afb418ed3bb,1.0,1.0,1.0,SELECT,SELECT,SELECT,clean_roi_no_gain
+39041,0108dcc595311a92,0.9,0.9,0.9,big omaha 2009,big omaha 2009,big omaha 2009,clean_roi_no_gain
+39049,73bddc12bb0e2f04,0.0,0.0,0.0,53251070,53251070,532510,clean_roi_no_gain
+39059,e378ec31a384027c,0.0,1.0,0.0,Train,STATION,Train,clean_roi_no_gain|enh_better_than_clean_roi
+39071,c38407369b19347a,1.0,1.0,1.0,boston,boston,boston,clean_roi_no_gain
+39081,1fb5f886e2ecc46c,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+39090,d62492cee124713e,1.0,1.0,1.0,B,B,B,clean_roi_no_gain
+39091,0cf6d2c75944bfe7,1.0,1.0,1.0,iphone,iphone,iphone,clean_roi_no_gain
+39092,3ae3a5d5231260ac,1.0,1.0,1.0,British airways,British airways,British airways,clean_roi_no_gain
+39094,3093b0e9a763ff5b,1.0,1.0,1.0,MSI,msi,MSI,clean_roi_no_gain
+39097,26bcfd1e1a5a5d39,1.0,1.0,1.0,yes,yes,No,clean_roi_no_gain
+39098,29b294b7702266b5,0.0,0.0,1.0,www.nanomacro.com,www.nanomacro.com,www.nano-macro.com,raw_wrong_clean_rescues_enh_misses
+39099,cd75fd55f7a10830,1.0,1.0,1.0,corona,corona,corona,clean_roi_no_gain
+39101,a13162c693769766,1.0,1.0,1.0,Police,police,Police,clean_roi_no_gain
+39103,0dc142a12128b220,1.0,1.0,0.0,The pencil of nature,The pencil of nature,The penal of nature,clean_roi_no_gain|enh_better_than_clean_roi
+39106,58e13c1b1b9f6075,1.0,1.0,1.0,Notes on the Lectures,Notes on the Lectures,Notes on the Lectures,clean_roi_no_gain
+39114,86f392271e0c8866,1.0,1.0,1.0,build,build,Build,clean_roi_no_gain
+39115,f8fe1c74d1fb7076,0.0,0.0,1.0,29,29,79,raw_wrong_clean_rescues_enh_misses
+39116,01bd42a657556876,1.0,0.9,1.0,Azkaban,AZKABAN PRISON,Azkaban,raw_correct_enh_regression|clean_roi_no_gain
+39129,c9ec14611c1b5e46,1.0,1.0,1.0,media partner,media partner,MEDIA PARTNER,clean_roi_no_gain
+39132,42060484e0970279,1.0,1.0,1.0,Hudson,Hudson,Hudson,clean_roi_no_gain
+39143,7751d3a7ced10598,1.0,1.0,1.0,sharp,sharp,Sharp,clean_roi_no_gain
+39144,9082d5a7cfb2baa7,0.8999999999999998,0.8999999999999998,0.8999999999999998,17TH ST,17TH ST,17TH ST,clean_roi_no_gain
+39147,b9d59703e38efb3f,1.0,1.0,1.0,J.K. Rowling,J.K. Rowling,J.K. Rowling,clean_roi_no_gain
+39157,21f2209e5e4975fb,0.3,0.3,1.0,Resurrection,resurrection,Resurrect,raw_wrong_clean_rescues_enh_misses
+39161,a52161d6eee94830,0.0,0.0,0.0,Put Pen To Paper Delay No More,delay no more,Delay no more,clean_roi_no_gain
+39163,552d4d5f6ebff600,0.3,0.3,1.0,2004,2004,2006,raw_wrong_clean_rescues_enh_misses
+39172,cc3b0981d7a9f482,0.9,0.9,0.9,white,white,white,clean_roi_no_gain
+39174,dd22182e290287b2,1.0,1.0,1.0,INVITATION,INVITATION,INVITATION,clean_roi_no_gain
+39178,8146929495612e54,1.0,1.0,1.0,Allo Allo,Allo Allo,Allo Allo,clean_roi_no_gain
+39179,78284e7e6e696343,1.0,1.0,1.0,1971,1971,1971,clean_roi_no_gain
+39188,ff37a90f49b3e643,0.8999999999999998,1.0,1.0,$3.60,3.60,3.60,raw_wrong_clean_and_enh_improve
+39189,a845d2f9fd1d01c4,1.0,1.0,1.0,goose,goose,goose,clean_roi_no_gain
+39190,0031bff54b02c9c1,0.0,0.0,1.0,no,no,yes,raw_wrong_clean_rescues_enh_misses
+39201,dc8f2786cc122c2f,1.0,1.0,1.0,"Hold it, boys!","hold it, boys!","Hold it, boys!",clean_roi_no_gain
+39202,456a532df1fdc798,1.0,1.0,1.0,Wipers Times,the wipers times,Wipers Times,clean_roi_no_gain
+39203,647df7c33436f0e5,1.0,1.0,1.0,LEAP,LEAP,LEAP,clean_roi_no_gain
+39205,023bd50314b8e43b,0.3,1.0,0.3,Despicable Me Minion Mayhem,despicable me,Despicable Me Minion Mayhem,clean_roi_no_gain|enh_better_than_clean_roi
+39209,a263c9ee48ef1815,0.0,0.0,0.0,Shanghai,hong kong,Shanghai,clean_roi_no_gain
+39213,c2c747f698ebd308,1.0,1.0,1.0,Lips of faith,Lips of faith,Lips of faith,clean_roi_no_gain
+39214,8860429283cf5c63,1.0,1.0,1.0,33,33,33,clean_roi_no_gain
+39218,00d168fbb8a96a7d,0.0,0.0,0.0,ZTE Grand X LTE,zte grand x lte,ZTE Grand X LTE,clean_roi_no_gain
+39223,38f05614e4a09be2,1.0,1.0,1.0,Pack it in,pack it in,Pack it in,clean_roi_no_gain
+39226,5c151f5755ae6181,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+39238,4d03544a1d32e383,0.0,0.0,0.0,5,4,5,clean_roi_no_gain
+39239,79a40c09f05b4955,1.0,1.0,1.0,Tellus Mater Inc.,tellus mater inc.,Tellus Mater Inc.,clean_roi_no_gain
+39241,0ce9cc328b874813,1.0,1.0,1.0,Ray A. Kroc,Ray A. Kroc,Ray A. Kroc,clean_roi_no_gain
+39243,8f8c2a1686072e8a,1.0,1.0,1.0,no,no,no,clean_roi_no_gain
+39246,daf1e1835dfeb276,1.0,1.0,1.0,tiger,tiger,tiger,clean_roi_no_gain
+39249,e1dd44177f2eb45e,1.0,1.0,1.0,U,U,U,clean_roi_no_gain
+39250,02792f2ffa01db59,1.0,1.0,1.0,7,7,7,clean_roi_no_gain
+39251,319a0d9f2c5d6065,1.0,1.0,1.0,FRESH,FRESH,FRESH,clean_roi_no_gain
+39253,226bd0e27df527b8,0.0,0.0,0.0,TAT,RICKY,ART,clean_roi_no_gain
+39256,0ebbc5f4061f0d3b,1.0,1.0,1.0,Chicken Noodle,Chicken Noodle,Chicken Noodle,clean_roi_no_gain
+39260,895a8b2cf8263382,0.0,0.0,0.0,10/26,10/24,10/26,clean_roi_no_gain
+39266,0234c0a4b04aba38,1.0,1.0,1.0,Dairyland,Dairyland,Dairyland,clean_roi_no_gain
+39267,5e49cd7cd401229d,1.0,1.0,1.0,Alive,Alive,Alive,clean_roi_no_gain
+39279,0363a663db0f0bc2,0.0,0.0,0.6,the atrium leisure centre,the atrium leisure centre,the atrium,raw_wrong_clean_rescues_enh_misses
+39288,c0f0b5891028986a,1.0,1.0,1.0,X C V,X C V,X C V,clean_roi_no_gain
+39291,fee949a9845570cd,0.0,0.0,0.0,Fiat,FBI,FBI,clean_roi_no_gain
+39297,b530c3f7b3f92e70,0.9,0.9,0.9,South Africa,south africa,South Africa,clean_roi_no_gain
+39300,ae71e1a90ac00703,1.0,1.0,1.0,15,15,15,clean_roi_no_gain
+39301,0e0b23621899e4fd,1.0,1.0,1.0,Scotch,scotch,Scotch,clean_roi_no_gain
+39305,0e3cb83ebe023379,0.6,0.6,0.6,usa,usa,usa,clean_roi_no_gain
+39313,349cc6da2159ce84,1.0,1.0,1.0,Pizza,Pizza,Pizza,clean_roi_no_gain
+39328,5111f3b917cfec20,1.0,1.0,1.0,Andres Perez,Andres Perez,Andres Perez,clean_roi_no_gain
+39334,20b4fd2a4da264c9,1.0,1.0,1.0,Yes,yes,yes,clean_roi_no_gain
+39335,0154786a4b2c6fb6,1.0,1.0,1.0,skinfit,skinfit,skinfit,clean_roi_no_gain
+39340,ccb8540a7d0d9243,0.0,0.0,0.0,Miss Ariege 2015,miss ariège 2015,Miss Ariege 2015,clean_roi_no_gain
+39342,a7b978b6db4a0957,1.0,1.0,1.0,HTC,HTC,HTC,clean_roi_no_gain
+39350,17b0a237933d90c8,1.0,1.0,1.0,Grand Canyon,Grand Canyon,Grand Canyon,clean_roi_no_gain
+39351,1690c0d20a42a7d8,0.0,0.0,1.0,Chasers,Chasers,Storm Chasers,raw_wrong_clean_rescues_enh_misses
+39361,821d3a32764c6780,1.0,1.0,1.0,Yes,yes,Yes,clean_roi_no_gain
+39378,731a016e680d66f6,1.0,1.0,1.0,Carlton Hotel,Carlton Hotel,Carlton Hotel,clean_roi_no_gain
+39380,4a364228be97bf0f,1.0,1.0,1.0,Toyota,toyota,Toyota,clean_roi_no_gain
+39386,0130857ff09335ec,1.0,1.0,1.0,2,2,2,clean_roi_no_gain
+39401,adbc9f3013136c20,1.0,1.0,1.0,Microsoft,Microsoft,Microsoft,clean_roi_no_gain
+39408,0c072bab03db743d,1.0,1.0,1.0,Bragdy Conwy,Bragdy Conwy,Bragdy Conwy,clean_roi_no_gain
+39415,0d7bf8f2708b73ca,0.0,0.0,0.0,Fagiolina,Fagiolina,Fagiolina,clean_roi_no_gain
+39417,167f14982f246c7c,1.0,1.0,1.0,Amazon,amazon,Amazon,clean_roi_no_gain
+39426,7891ecfbf1b26938,1.0,1.0,1.0,next door,next door,next door,clean_roi_no_gain
+39432,e0b87f73bd1fc3b6,0.0,0.0,0.0,1660R,1660R,1660R,clean_roi_no_gain
+39434,01a7522afbb64535,0.0,0.0,0.0,no,no,no,clean_roi_no_gain
+39441,aa6cc0581ef86a45,0.0,0.0,1.0,0,0,440,raw_wrong_clean_rescues_enh_misses
+39447,773b997bdd2a6e16,1.0,1.0,1.0,Komputer Cast,komputer cast,Komputer Cast,clean_roi_no_gain
+39450,282aeaa6c802c517,0.6,0.6,0.6,Toronto Maple Leafs,Toronto Maple Leafs,Toronto Maple Leafs,clean_roi_no_gain
+39456,95c665a8c0f63d49,1.0,1.0,1.0,s,s,s,clean_roi_no_gain
+39457,cd61cafbbbb03a91,1.0,1.0,1.0,Our Holiday Survival Guide!,our holiday survival guide!,Our Holiday Survival Guide!,clean_roi_no_gain
+39464,75313ad130810a50,1.0,1.0,1.0,Yes,Yes,Yes,clean_roi_no_gain
+39482,788c1d22278de5fa,1.0,0.0,1.0,Highland,single highland malt,Highland,raw_correct_enh_regression|clean_roi_no_gain
+39485,12e144b15c6e881d,0.0,0.0,0.0,10:10,10:10,10:10,clean_roi_no_gain
+39500,7a2b01b452bdb117,0.0,0.0,0.0,50,0.80,50,clean_roi_no_gain
+39502,e0cfbe1c13372905,0.0,0.0,0.0,Marlboro,Marlboro,Marlboro,clean_roi_no_gain
+39503,0d3eb38d0b288091,1.0,1.0,1.0,LITHIA,lithia,LITHIA,clean_roi_no_gain
+39508,1810f6deb7184d5e,1.0,1.0,1.0,three blind mice,three blind mice,three blind mice,clean_roi_no_gain
+39509,df1c84eb74c79d38,0.0,1.0,0.0,The Energy Glut: The Politics of Fatness in an Overheating World,the energy glut,The Energy Glut: The Politics of Fatness in an Overheating World,clean_roi_no_gain|enh_better_than_clean_roi
+39519,4134e276835f0bb7,1.0,1.0,1.0,Sean Williams and Shane Dix,Sean Williams and Shane Dix,Sean Williams and Shane Dix,clean_roi_no_gain
+39526,8b885fdb609fda16,1.0,1.0,1.0,3,3,3,clean_roi_no_gain
+39531,bb807f6c33b9f04c,1.0,1.0,1.0,5,5,5,clean_roi_no_gain
+39532,3638989caee9a8c3,1.0,1.0,1.0,Katari,Katari,Katari,clean_roi_no_gain
+39533,e4f7cfae5984af81,1.0,1.0,1.0,Shh! I'm trying to read,Shh! I'm trying to read,Shh! I'm trying to read,clean_roi_no_gain
+39535,25ad81da4cb9d105,1.0,1.0,1.0,Singapore,Singapore,Singapore,clean_roi_no_gain
+39543,50097e65657c7429,1.0,1.0,1.0,Dragon,dragon,Dragon,clean_roi_no_gain
+39550,e081deec0d8211a0,1.0,1.0,1.0,"Jesse Russell, Ronald Cohn","Jesse russell, ronald cohn","Jesse Russell, Ronald Cohn",clean_roi_no_gain
+39554,fb2d743942556cf6,1.0,1.0,1.0,16,16,16,clean_roi_no_gain
+39569,1ace6efb1e3dd50f,0.0,0.0,0.0,9.90€,9.90€,9.90€,clean_roi_no_gain
+39578,079fa558a505e01b,0.0,1.0,0.0,ERIL,SANI,SAIN,clean_roi_no_gain|enh_better_than_clean_roi
+39584,19d7af71afd593a4,1.0,1.0,1.0,SALE!,SALE!,SALE!,clean_roi_no_gain
+39587,c125b0fd37701101,1.0,1.0,1.0,Sprecher,Sprecher,Sprecher,clean_roi_no_gain
+39589,c740c3b6312705e6,0.0,0.0,0.0,六,六,六,clean_roi_no_gain
+39590,33471ae417f19b4e,0.0,0.0,0.0,West Bank,west bank,west bank,clean_roi_no_gain
+39592,cead6e8729c7f9bc,0.0,0.0,0.0,Minda Haas,Minda,Minda,clean_roi_no_gain

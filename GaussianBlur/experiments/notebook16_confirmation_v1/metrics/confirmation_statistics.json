@@ -1,0 +1,112 @@
+{
+  "cohort_size": 643,
+  "historical_cohort_size": 1000,
+  "cohort_status": "absent from on-disk inference-like artifacts, not certified globally unseen",
+  "accuracy": [
+    {
+      "arm": "A",
+      "n": 643,
+      "soft_accuracy": 0.6850699844479003,
+      "mean_latency_s": 0.9699428867799278
+    },
+    {
+      "arm": "B",
+      "n": 643,
+      "soft_accuracy": 0.6948678071539657,
+      "mean_latency_s": 0.9386424142975957
+    },
+    {
+      "arm": "C",
+      "n": 643,
+      "soft_accuracy": 0.7076205287713841,
+      "mean_latency_s": 1.019771422985521
+    },
+    {
+      "arm": "D",
+      "n": 643,
+      "soft_accuracy": 0.7090202177293934,
+      "mean_latency_s": 0.989023409109609
+    },
+    {
+      "arm": "E",
+      "n": 643,
+      "soft_accuracy": 0.713841368584759,
+      "mean_latency_s": 1.0154311615976608
+    },
+    {
+      "arm": "F",
+      "n": 643,
+      "soft_accuracy": 0.7085536547433904,
+      "mean_latency_s": 0.9837307924094058
+    }
+  ],
+  "paired": [
+    {
+      "comparison": "B-A",
+      "n": 643,
+      "delta": 0.009797822706065318,
+      "ci95_low": -0.004665629860031105,
+      "ci95_high": 0.024576205287713787,
+      "improved": 21,
+      "worsened": 14,
+      "unchanged": 608
+    },
+    {
+      "comparison": "C-A",
+      "n": 643,
+      "delta": 0.02255054432348367,
+      "ci95_low": 0.0020217729393468115,
+      "ci95_high": 0.04370139968895801,
+      "improved": 45,
+      "worsened": 32,
+      "unchanged": 566
+    },
+    {
+      "comparison": "F-B",
+      "n": 643,
+      "delta": 0.013685847589424573,
+      "ci95_low": -0.0073094867807153956,
+      "ci95_high": 0.03452566096423017,
+      "improved": 47,
+      "worsened": 36,
+      "unchanged": 560
+    },
+    {
+      "comparison": "F-C",
+      "n": 643,
+      "delta": 0.0009331259720062201,
+      "ci95_low": -0.011508553654743391,
+      "ci95_high": 0.013685847589424573,
+      "improved": 14,
+      "worsened": 11,
+      "unchanged": 618
+    },
+    {
+      "comparison": "D-C",
+      "n": 643,
+      "delta": 0.0013996889580093303,
+      "ci95_low": -0.01010886469673406,
+      "ci95_high": 0.013219284603421462,
+      "improved": 12,
+      "worsened": 10,
+      "unchanged": 621
+    },
+    {
+      "comparison": "E-F",
+      "n": 643,
+      "delta": 0.005287713841368585,
+      "ci95_low": -0.0073094867807153956,
+      "ci95_high": 0.018040435458786936,
+      "improved": 16,
+      "worsened": 11,
+      "unchanged": 616
+    }
+  ],
+  "interaction": {
+    "delta": -0.0088646967340591,
+    "ci95": [
+      -0.025972006220839818,
+      0.007931570762052876
+    ]
+  }
+}

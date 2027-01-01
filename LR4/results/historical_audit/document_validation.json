@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-30",
+  "checks": "7 docs, links, tables, fences, pilot point estimates/CIs, S0 injection baseline, normalized source hashes, 17 requested paper IDs",
+  "documents": [
+    {
+      "file": "01_existing_work_audit.md",
+      "lines": 159,
+      "bytes": 15619,
+      "sha256": "32ecf4a710527e3e0e5b8f4a939f8402891261e5af9c620219431b1a76cce6bf"
+    },
+    {
+      "file": "02_related_work.md",
+      "lines": 173,
+      "bytes": 25573,
+      "sha256": "d2075a6bba58c572cf35c1cd050161528f4769b84062fe60d964bf79d8e9c957"
+    },
+    {
+      "file": "03_research_gap_and_novelty.md",
+      "lines": 100,
+      "bytes": 10030,
+      "sha256": "37baf951c3c9a79398b9ba1c4bbe770fef07b0ccb52febeacf9eeccd32fa51ac"
+    },
+    {
+      "file": "04_proposed_methods.md",
+      "lines": 200,
+      "bytes": 15627,
+      "sha256": "2b7b79fcfa98428beb360a0d78552d420fd31b12bcec2a5a4f7174889215c00b"
+    },
+    {
+      "file": "05_experiment_matrix.md",
+      "lines": 164,
+      "bytes": 15595,
+      "sha256": "23bddc9f95c0a3e104a41429806131d219a6ba2581d3603e80112936c76fa0c0"
+    },
+    {
+      "file": "06_implementation_plan.md",
+      "lines": 148,
+      "bytes": 11260,
+      "sha256": "77b1b3db23cb23ec7bcf2fee7a83ddff027d438ff824c6ba25870866ac850b78"
+    },
+    {
+      "file": "07_results_and_findings.md",
+      "lines": 124,
+      "bytes": 9571,
+      "sha256": "3c42948cece64bc578ea99ff205c14b73e84f476d512c15b519957ae3d45e8bd"
+    }
+  ]
+}

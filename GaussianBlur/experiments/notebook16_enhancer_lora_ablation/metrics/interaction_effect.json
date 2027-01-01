@@ -1,0 +1,13 @@
+{
+  "definition": "(F-B)-(C-A)",
+  "mean": -0.004900000000000001,
+  "ci95": [
+    -0.0201,
+    0.010099999999999998
+  ],
+  "p_signflip": 0.5417458254174583,
+  "n_questions": 1000,
+  "n_images": 1000,
+  "bootstrap_draws": 10000,
+  "interpretation": "Paired historical-cohort interaction; no causal claim without interval support."
+}

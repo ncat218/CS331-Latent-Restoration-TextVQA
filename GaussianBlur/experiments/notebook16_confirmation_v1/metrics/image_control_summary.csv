@@ -1,0 +1,13 @@
+variant,arm,n,original_answer_stability,original_gt_match_under_control
+gray,A,200,0.045,0.085
+gray,B,200,0.04,0.0715
+gray,C,200,0.075,0.09300000000000001
+gray,D,200,0.07,0.08800000000000001
+gray,E,200,0.065,0.0895
+gray,F,200,0.07,0.0895
+other_image,A,200,0.035,0.033499999999999995
+other_image,B,200,0.04,0.0325
+other_image,C,200,0.04,0.057999999999999996
+other_image,D,200,0.055,0.055
+other_image,E,200,0.03,0.055999999999999994
+other_image,F,200,0.04,0.048499999999999995

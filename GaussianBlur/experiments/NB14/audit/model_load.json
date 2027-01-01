@@ -1,0 +1,17 @@
+{
+  "model_path": "/datastore/dungmt/textvqa/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "vision_dtypes": [
+    "torch.float32"
+  ],
+  "llm_dtypes": [
+    "torch.float16"
+  ],
+  "vram": {
+    "allocated_gb": 8.847,
+    "reserved_gb": 9.349,
+    "free_gb": 25.331,
+    "total_gb": 34.897
+  },
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "run_hash": "53b84f0fe92836e53433203f92fbbc95fa36cb542112a0e4001a080415829e10"
+}

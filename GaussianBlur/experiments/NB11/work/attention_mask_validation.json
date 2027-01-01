@@ -1,0 +1,55 @@
+{
+  "candidate_summary": {
+    "middle": {
+      "valid_rate": 1.0,
+      "median_raw_mass": 0.1343601942062378,
+      "median_enrichment": 1.5769386143788968,
+      "near_uniform_rate": 0.0
+    },
+    "late": {
+      "valid_rate": 1.0,
+      "median_raw_mass": 0.42946818470954895,
+      "median_enrichment": 2.5948567069559187,
+      "near_uniform_rate": 0.0
+    },
+    "middle_late": {
+      "valid_rate": 1.0,
+      "median_raw_mass": 0.2837318629026413,
+      "median_enrichment": 2.2542317977974387,
+      "near_uniform_rate": 0.0
+    }
+  },
+  "eager_vs_original_teacher": [
+    {
+      "sample_key": "010cdb580b439adb|19|0",
+      "max_abs_logit_diff": 0.09375,
+      "mean_abs_logit_diff": 0.01192263700067997,
+      "ce_diff": 0.0006961822509765625,
+      "top1_agreement": 1.0
+    },
+    {
+      "sample_key": "355845365c6eee85|2|0",
+      "max_abs_logit_diff": 0.03125,
+      "mean_abs_logit_diff": 0.0057665882632136345,
+      "ce_diff": 0.008296847343444824,
+      "top1_agreement": 1.0
+    },
+    {
+      "sample_key": "3f3229f311da8e76|0|0",
+      "max_abs_logit_diff": 0.0400390625,
+      "mean_abs_logit_diff": 0.009276424534618855,
+      "ce_diff": 0.0005953311920166016,
+      "top1_agreement": 1.0
+    },
+    {
+      "sample_key": "b6848123e2b4b156|6|0",
+      "max_abs_logit_diff": 0.060546875,
+      "mean_abs_logit_diff": 0.008828796446323395,
+      "ce_diff": 0.00013947486877441406,
+      "top1_agreement": 1.0
+    }
+  ],
+  "selected_rule": "late",
+  "n_samples": 64,
+  "polygon_overlap_is_diagnostic_not_ground_truth": true
+}

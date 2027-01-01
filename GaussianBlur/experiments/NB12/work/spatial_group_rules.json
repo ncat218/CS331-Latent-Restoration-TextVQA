@@ -1,0 +1,17 @@
+{
+  "priority": [
+    "position",
+    "spatial_relation",
+    "number",
+    "text_transcription",
+    "other_context"
+  ],
+  "rules": "Frozen keyword rules in postprocess12.py; disjoint first-match groups; descriptive only",
+  "counts": {
+    "position": 135,
+    "spatial_relation": 26,
+    "number": 132,
+    "text_transcription": 63,
+    "other_context": 644
+  }
+}

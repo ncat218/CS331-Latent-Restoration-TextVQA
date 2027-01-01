@@ -1,0 +1,107 @@
+{
+  "env": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "total_gb": 14.56,
+        "capability": "7.5",
+        "bf16_supported": true
+      },
+      {
+        "index": 1,
+        "name": "Tesla T4",
+        "total_gb": 14.56,
+        "capability": "7.5",
+        "bf16_supported": null
+      }
+    ],
+    "disk_free_gb": 19.5,
+    "kaggle_session_limit_hours": 9.0,
+    "session_elapsed_hours": 0.0,
+    "is_kaggle": true
+  },
+  "cfg": {
+    "seed": 1337,
+    "decoding": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 32
+    },
+    "prompt_template": "{question}\nAnswer the question using a single word or phrase."
+  },
+  "roi_hint": "The first image is the full picture. The second image is a zoomed-in view of the region of the first image that is most relevant to the question.",
+  "global_max_pixels": 802816,
+  "roi_max_pixels": 401408,
+  "min_pixels": 200704,
+  "devices": [
+    0
+  ],
+  "manifest_hash": "bf78737b5e3bc152422fc5b2bcf6bb704fac14e3773573696acc67a32a062a44",
+  "sanity": {
+    "A": {
+      "n_ok": 1000,
+      "n_failed": 0,
+      "n_nonfinite": 0,
+      "n_degenerate_answers": 0,
+      "n_vision_unmeasured": 0,
+      "mean_latency_s": 2.7547585,
+      "mean_image_tokens": 935.016
+    },
+    "B": {
+      "n_ok": 1000,
+      "n_failed": 0,
+      "n_nonfinite": 0,
+      "n_degenerate_answers": 0,
+      "n_vision_unmeasured": 0,
+      "mean_latency_s": 2.7014202,
+      "mean_image_tokens": 935.016
+    },
+    "C": {
+      "n_ok": 1000,
+      "n_failed": 0,
+      "n_nonfinite": 0,
+      "n_degenerate_answers": 0,
+      "n_vision_unmeasured": 0,
+      "mean_latency_s": 3.5452792,
+      "mean_image_tokens": 1218.823
+    }
+  },
+  "run_summary": {
+    "A": {
+      "config": "A",
+      "path": "/kaggle/working/preds_A.jsonl",
+      "n_entries": 1000,
+      "n_skipped_resume": 0,
+      "n_new": 1000,
+      "n_errors_new": 0,
+      "n_ok_total": 1000,
+      "n_failed_total": 0
+    },
+    "B": {
+      "config": "B",
+      "path": "/kaggle/working/preds_B.jsonl",
+      "n_entries": 1000,
+      "n_skipped_resume": 0,
+      "n_new": 1000,
+      "n_errors_new": 0,
+      "n_ok_total": 1000,
+      "n_failed_total": 0
+    },
+    "C": {
+      "config": "C",
+      "path": "/kaggle/working/preds_C.jsonl",
+      "n_entries": 1000,
+      "n_skipped_resume": 0,
+      "n_new": 1000,
+      "n_errors_new": 0,
+      "n_ok_total": 1000,
+      "n_failed_total": 0
+    }
+  },
+  "run_wall_s": 9002.191430568695
+}

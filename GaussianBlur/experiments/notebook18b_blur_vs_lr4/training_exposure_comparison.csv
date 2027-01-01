@@ -1,0 +1,3 @@
+arm,source_images_in_pool,pool_seed_positions,planned_exposures,unique_exposure_images,optimizer_updates,effective_batch,qa_training
+B1_blur,19354,553112,6400,6400,800,8,0
+B2_lr4,19354,553112,6400,6400,800,8,0

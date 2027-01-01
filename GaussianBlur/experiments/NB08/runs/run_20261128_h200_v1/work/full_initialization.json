@@ -1,0 +1,6 @@
+{
+  "seed": 1337,
+  "zero_residual_output": true,
+  "trainable_parameters": 12900353,
+  "fresh_full_initial_hash": "5b3da189a9dae37c104c519fc2b19de31b909ccd9f843899a56f20fc0a0c3c84"
+}

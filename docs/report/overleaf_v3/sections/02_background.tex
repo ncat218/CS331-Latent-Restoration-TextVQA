@@ -1,0 +1,28 @@
+\Needspace{8\baselineskip}
+\section{Cơ sở lý thuyết và các nghiên cứu liên quan}
+\Needspace{6\baselineskip}
+\subsection{Scene TextVQA và TextOCR}
+TextVQA \cite{textvqa} cung cấp các ảnh cảnh tự nhiên, câu hỏi tiếng Anh và mười đáp án tham chiếu cho mỗi câu. Mô hình cần kết hợp nhận dạng chữ, định vị và suy luận. TextOCR \cite{textocr} bổ sung polygon hoặc bounding box và transcript ở mức từ, thích hợp để huấn luyện khả năng đọc chữ hoặc xây dựng thí nghiệm chẩn đoán vùng chữ. Trong đồ án, TextOCR được sử dụng để train ROI Enhancer và đánh giá OCR; với S1b chính, TextOCR chỉ phục vụ Oracle và phân tích, không tham gia inference.
+\Needspace{6\baselineskip}
+\subsection{Suy giảm hình ảnh}
+Gaussian Blur làm trơn ảnh, suy yếu thành phần tần số cao và biên chữ. Low Resolution (LR) giảm lấy mẫu, làm mất chi tiết; nội suy bicubic trở lại kích thước ban đầu không khôi phục chính xác các chi tiết đã mất. Cả hai có thể khiến những ký tự khác nhau trở nên khó phân biệt. Hai toán tử tổng hợp tạo cặp CLEAN--degraded trên cùng ảnh và nhãn, giúp kiểm soát yếu tố suy giảm khi đánh giá.
+\Needspace{6\baselineskip}
+\subsection{Phục hồi pixel, hiệu chỉnh latent và thích nghi mô hình}
+SwinIR \cite{swinir} sử dụng kiến trúc Swin Transformer cho phục hồi ảnh, bao gồm super-resolution. Restormer \cite{restormer} và NAFNet \cite{nafnet} là các đại diện khác của pixel restoration. Chúng tái tạo ảnh RGB để dùng cho tác vụ kế tiếp, có lợi khi ảnh đầu ra cần được sử dụng cho nhiều hệ thống. Tuy nhiên, chất lượng tái tạo và accuracy downstream không nhất thiết đồng nhất.
+
+PlugNet \cite{plugnet} sử dụng pluggable super-resolution unit (PSU) trong huấn luyện nhận dạng chữ suy giảm; nhánh phụ có thể tháo ra khi suy luận. Nhánh ROI Enhancer thích nghi ý tưởng tăng cường đặc trưng sang VLM, không tái lập nguyên kiến trúc CNN--LSTM. Uni-DocRobust \cite{unidoc} cung cấp cơ sở nghiên cứu về phục hồi biểu diễn của MLLM; S1b khai thác nguyên lý residual learning \cite{resnet} và depthwise separable convolution \cite{mobilenet} trong thiết kế module hậu Merger. LoRA \cite{lora} cập nhật các ma trận hạng thấp để thích nghi mô hình, được dùng làm đối chứng riêng.
+\begin{figure}[H]\centering
+\begin{tikzpicture}[node distance=3mm,box/.style={draw=uitblue!70,rounded corners=2pt,align=center,minimum height=10mm,text width=23mm,font=\small},a/.style={-{Latex[length=2mm]},thick,draw=grayhead}]
+\node[box] (p1) {Ảnh suy giảm};\node[box,right=of p1,fill=uitblue!8] (p2) {Pixel restorer};\node[box,right=of p2] (p3) {Ảnh RGB};\node[box,right=of p3] (p4) {Qwen};\node[box,right=of p4] (p5) {Đáp án};
+\draw[a] (p1)--(p2);\draw[a](p2)--(p3);\draw[a](p3)--(p4);\draw[a](p4)--(p5);
+\node[box,below=8mm of p1] (l1){Ảnh suy giảm};\node[box,right=of l1](l2){Vision + Merger};\node[box,right=of l2,fill=uitblue!8](l3){Latent restorer};\node[box,right=of l3](l4){LLM};\node[box,right=of l4](l5){Đáp án};
+\draw[a](l1)--(l2);\draw[a](l2)--(l3);\draw[a](l3)--(l4);\draw[a](l4)--(l5);
+\end{tikzpicture}\caption{Hai vị trí phục hồi trong pipeline TextVQA.}\label{fig:pixel-latent}\end{figure}
+Sự khác biệt cốt lõi không phải pixel restoration không sử dụng feature, mà là đầu ra của mạng phục hồi phải được tái tạo trong không gian RGB và mã hóa lại bởi VLM. Latent restoration tái sử dụng biểu diễn do VLM tạo sẵn, nhưng phụ thuộc vào không gian embedding của backbone và không cung cấp ảnh sạch cho người dùng. Kích thước module, số token, selector và các phép toán cụ thể quyết định chi phí thực tế.
+\Needspace{6\baselineskip}
+\subsection{Kiến trúc Qwen2.5-VL và vị trí hậu Merger}
+Qwen2.5-VL-3B-Instruct \cite{qwen,qwenconfig,transformers} sử dụng dynamic resolution. Processor chuẩn hóa ảnh thành lưới phù hợp với patch embedding. Với ảnh tĩnh, Conv3D có kernel và stride $(2,14,14)$; frame được lặp để phù hợp temporal patch size 2. Mỗi patch chứa $3\times2\times14\times14=1176$ giá trị, được chiếu thành vector 1280 chiều, sau đó đi qua 32 ViT block.
+
+Merger ghép bốn vector lân cận, tạo vector 5120 chiều rồi dùng MLP để chiếu sang 2048 chiều. Ví dụ ảnh $448\times448$ có 1024 vị trí trước Merger, 256 vị trí sau Merger. Kích thước thực thay đổi theo ảnh. Merger không thực hiện average pooling và một token có thể chứa ngữ cảnh từ ViT, không chỉ thông tin của ô ảnh tương ứng.
+\originalfig{patch_merger}{Ví dụ ảnh $448\times448$: patch embedding và cơ chế ghép bốn vector lân cận tại Visual Token Merger. Lưới được giản lược để minh họa.}
+Vị trí hậu Merger có hai lợi thế thiết kế: số vị trí giảm bốn lần so với trước Merger, và feature tương thích trực tiếp với LLM. Các module của nhóm giữ nguyên số token của view cần hiệu chỉnh. Backbone đóng băng nhưng gradient của loss vẫn truyền qua LLM tới module học được trong quá trình train.

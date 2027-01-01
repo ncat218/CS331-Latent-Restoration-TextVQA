@@ -1,0 +1,16 @@
+{
+  "question_id": 34602,
+  "global_tokens_unchanged": true,
+  "roi_slice": [
+    888,
+    1168
+  ],
+  "finite": true,
+  "vision_guard": {
+    "vision_nonfinite": false,
+    "vision_clamped": false,
+    "vision_max_abs": 42671.387,
+    "vision_calls": 1,
+    "vision_unmeasured": false
+  }
+}

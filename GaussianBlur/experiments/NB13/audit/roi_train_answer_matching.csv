@@ -1,0 +1,1201 @@
+question_id,image_id,answer_raw,answer_norm,has_textocr,n_text_boxes,n_exact,n_relaxed_only,n_partial_only,multiword,numeric,punctuation,roi_available,roi_fallback,n_answer_inside_roi,n_answer_clipped_roi,n_answer_outside_roi,usable_unique_exact_inside
+7451,1046d88e09ab13e3,7,7,True,24,0,3,0,False,True,False,True,False,0,0,0,False
+13929,fda446d101d78b33,shuffle,shuffle,True,17,1,0,0,False,False,False,True,False,1,0,0,True
+29397,a2a64a6d09b4ff5e,7:15,7:15,True,14,0,0,0,False,True,True,True,False,0,0,0,False
+23877,d29b4d123e45a15a,bwin,bwin,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+21077,2687d758cc1d6e2c,16,16,True,2,1,0,0,False,True,False,True,False,1,0,0,True
+34372,841f5ebf82965c1f,glico,glico,True,4,1,0,0,False,False,False,True,False,0,0,1,False
+25380,9140653e66515745,taxis,taxis,True,13,1,0,0,False,False,False,True,False,1,0,0,True
+5893,43b1c61ec2be76b4,chic,chic,True,10,2,0,0,False,False,False,True,False,1,0,1,False
+30823,b549e0c45442e0ed,1:20,1:20,True,15,0,0,0,False,True,True,True,False,0,0,0,False
+33636,62f5eef34dbb3651,no,no,True,11,0,0,0,False,False,False,True,False,0,0,0,False
+24414,fb0f494a2e128f55,32,32,True,6,1,0,0,False,True,False,True,False,0,1,0,False
+33474,a81d8a4796fed374,archimedes,archimedes,True,107,1,0,0,False,False,False,True,False,0,0,1,False
+4697,d115546c5242bacb,29th of april,29th of april,True,12,0,0,2,True,True,False,True,False,0,0,0,False
+22958,9af2194644dd123e,answering does not require reading text in the image,answering does not require reading text in the image,True,8,0,0,0,True,False,False,True,False,0,0,0,False
+18587,b1aa5892f7ba8f4f,94.90,94.90,True,59,0,0,0,False,True,True,True,False,0,0,0,False
+22245,68c3a834010feeb5,wisconsin,wisconsin,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+3742,85ced6b2a3cc6849,jungle planet,jungle planet,True,22,0,0,2,True,False,False,True,False,0,0,0,False
+30029,09060776fdc7ad1c,casio,casio,True,16,1,0,0,False,False,False,True,False,0,0,1,False
+30230,152c769cd5dba0e6,2:10,2:10,True,27,0,0,0,False,True,True,True,False,0,0,0,False
+8803,6cfa8cda92d94577,2013,2013,True,37,1,0,0,False,True,False,True,False,0,0,1,False
+8194,eda61867f05e0c7c,yes,yes,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+13166,6ace879b56f2e0fa,lg,lg,True,1,1,0,0,False,False,False,True,True,1,0,0,False
+34348,dbfe60bf4566fb87,2,2,True,3,1,0,0,False,True,False,True,False,1,0,0,True
+16289,58ee2a44d8d2112d,no comission,no comission,True,164,0,0,2,True,False,False,True,False,0,0,0,False
+1478,32cf67eb2cbe8d66,duchess,duchess,True,15,1,0,0,False,False,False,True,False,1,0,0,True
+12707,120b3cbd2dcff6eb,16 october,16 october,True,22,0,0,2,True,True,False,True,False,0,0,0,False
+34316,645eb15342dedc4b,intake,intake,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+11920,27e65a3e7c92352a,cafissimo system,cafissimo system,True,67,0,0,8,True,False,False,True,False,0,0,0,False
+7273,eced06f6137244a5,100,100,True,2,0,1,0,False,True,False,True,False,0,0,0,False
+23031,9f9379c099b8cd9a,pilsener,pilsener,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+28857,b2d94af2aec7671f,cnam,cnam,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+24092,e4d1cf53a9d41c1f,vikings,vikings,True,4,2,0,0,False,False,False,True,False,0,1,1,False
+10248,df72e0d0f951cece,apple,apple,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+29937,03170e6f23d22c9f,rolex,rolex,True,4,1,0,0,False,False,False,True,False,0,1,0,False
+26129,100afff2cdd6f092,online,online,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+33199,2bb9fcee31a7efb7,power,power,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+30591,6f8840ee697995a9,14:25,14:25,True,35,1,0,0,False,True,True,True,False,1,0,0,True
+33471,94f41a04777b44f0,review copy,review copy,True,36,0,0,1,True,False,False,True,False,0,0,0,False
+17177,bc5d1aff9aee5148,answering does not require reading text in the image,answering does not require reading text in the image,True,26,0,0,1,True,False,False,True,False,0,0,0,False
+29598,09d25a35502f62ac,answering does not require reading text in the image,answering does not require reading text in the image,True,12,0,0,0,True,False,False,True,False,0,0,0,False
+32701,ff177823213dfc31,scuzy,scuzy,True,26,3,0,0,False,False,False,True,False,1,0,2,False
+27838,00bd4ecb67753232,hne 64in,hne 64in,True,16,0,0,2,True,True,False,True,False,0,0,0,False
+29149,1ca1234b44267df0,yes,yes,True,14,0,0,0,False,False,False,True,False,0,0,0,False
+27605,7d245fe1435bad97,atencion,atencion,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+33599,3946729c0fab69a1,goast,goast,True,45,5,0,0,False,False,False,True,False,1,1,3,False
+17687,f43617fe0cb3a6c7,july,july,True,19,1,0,0,False,False,False,True,False,1,0,0,True
+10503,30e562453c6c1051,huggies,huggies,True,3,1,0,0,False,False,False,True,False,0,0,1,False
+10215,d0bc22277953ba23,inhoud en doelstelling,inhoud en doelstelling,True,127,0,0,7,True,False,False,True,False,0,0,0,False
+30632,7b6c3aef9d901cf5,n-dex,n-dex,True,21,0,1,1,False,False,True,True,False,0,0,0,False
+15703,1c284541de9fa037,yes,yes,True,208,0,0,0,False,False,False,True,False,0,0,0,False
+29407,aa1981df753f8ef5,7:53,7:53,True,12,0,0,0,False,True,True,True,False,0,0,0,False
+3367,68061f4ca36e003d,8,8,True,9,1,0,0,False,True,False,True,False,0,1,0,False
+23408,b640379b00a5669a,yes,yes,True,2,0,0,0,False,False,False,True,False,0,0,0,False
+10835,dda249b246a674ca,coca cola zero,coca cola zero,True,264,0,0,14,True,False,False,True,False,0,0,0,False
+7468,14da85c973d2dc4a,fedex,fedex,True,10,3,0,0,False,False,False,True,False,1,0,2,False
+8206,f6b2edd96154413b,rackhams,rackhams,True,3,1,0,0,False,False,False,True,False,0,0,1,False
+24577,124dd3c241af7c7e,parking,parking,True,29,1,0,0,False,False,False,True,False,0,0,1,False
+9042,e752d8cab64daa84,25,25,True,67,0,2,0,False,True,False,True,False,0,0,0,False
+8868,90ab384e78689980,battery block,battery block,True,21,0,0,2,True,False,False,True,False,0,0,0,False
+15285,d90d28ab5bf8f3bd,strangers,strangers,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+27634,89e9bee6b48aaf0f,the cliffs,the cliffs,True,45,0,0,3,True,False,False,True,False,0,0,0,False
+2159,0f8e2dc8c5ef4a82,lewis carroll,lewis carroll,True,56,0,0,8,True,False,False,True,False,0,0,0,False
+15270,caa625edda46f32a,ubuntu linux gusty gibbon,ubuntu linux gusty gibbon,True,272,0,0,11,True,False,False,True,False,0,0,0,False
+12963,4a337f5d55d88e85,flickr,flickr,True,195,1,0,0,False,False,False,True,False,0,0,1,False
+22447,76ef8868888054e1,5,5,True,43,1,0,0,False,True,False,True,False,1,0,0,True
+31065,f824826b3a24103d,rolex,rolex,True,11,1,0,0,False,False,False,True,False,1,0,0,True
+16271,55f7232f8fff2edf,yes,yes,True,66,0,0,0,False,False,False,True,False,0,0,0,False
+21315,3273eda6041b120b,mini,mini,True,173,20,0,0,False,False,False,True,False,0,1,19,False
+29847,d01b5b23273957fe,bridges,bridges,True,14,1,0,0,False,False,False,True,False,0,1,0,False
+24412,faee4357b68be310,710,710,True,5,0,0,0,False,True,False,True,False,0,0,0,False
+32626,eaa2ed649a85f7e1,merlot,merlot,True,43,1,0,0,False,False,False,True,False,1,0,0,True
+7991,5fb269fb1d3067c4,brothers-brick.com,brothers-brick.com,True,5,0,0,0,False,False,True,True,False,0,0,0,False
+2086,0a12a55a7f69f00d,infrastructure,infrastructure,True,29,0,0,0,False,False,False,True,False,0,0,0,False
+29910,01b2d1a4bdc18964,5,5,True,10,1,0,0,False,True,False,True,False,1,0,0,True
+11692,ad5c288813e4cbc7,giorgio armani,giorgio armani,True,26,0,0,6,True,False,False,True,False,0,0,0,False
+18614,f65c95e77a0af1ba,the washington post,the washington post,True,117,0,0,6,True,False,False,True,False,0,0,0,False
+1546,4ed821a3a8b08b4d,welcome to utah,welcome to utah,True,5,0,0,3,True,False,False,True,False,0,0,0,False
+17907,011415d9302c14e8,menu,menu,True,3,3,0,0,False,False,False,True,False,1,0,2,False
+9966,69e1901da33b48fd,saitek,saitek,True,6,1,0,0,False,False,False,True,False,0,0,1,False
+2199,1219d8787300cd81,europe,europe,True,135,0,0,0,False,False,False,True,False,0,0,0,False
+25197,4f7db17bab6b4403,restricted access,restricted access,False,0,0,0,0,True,False,False,True,False,0,0,0,False
+2364,1d6838aaafab994e,symbol,symbol,True,9,1,0,0,False,False,False,True,False,0,1,0,False
+32995,8a215c1ddd21bd55,yes,yes,True,15,0,0,0,False,False,False,True,False,0,0,0,False
+923,66f2d13003867283,anakbrunei.org,anakbrunei.org,True,4,1,0,0,False,False,True,True,False,1,0,0,True
+24452,fcffc83372fe4014,indians,indians,True,12,3,0,0,False,False,False,True,False,1,1,1,False
+10293,ee719a5f599fd63b,asus,asus,True,10,1,0,0,False,False,False,True,False,0,1,0,False
+26706,f81260feea3efc7d,27,27,True,56,1,0,0,False,True,False,True,False,0,1,0,False
+1559,544856913f217938,743197,743197,True,7,1,0,0,False,True,False,True,False,1,0,0,True
+21656,449195b2d3005200,usa,usa,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+17398,d500e0956b1a5d5e,knight of wands,knight of wands,True,3,0,0,3,True,False,False,True,False,0,0,0,False
+31186,102f730e6c6cb116,command,command,True,10,1,0,0,False,False,False,True,False,1,0,0,True
+26550,ab7b8d6b8e5835ec,lg,lg,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+22595,8090a2d8630baf4c,8,8,True,4,1,0,0,False,True,False,True,False,0,1,0,False
+32390,b6adad158b07576e,red,red,True,17,0,0,0,False,False,False,True,False,0,0,0,False
+8429,12f0cf20f039f67a,no,no,True,36,0,0,0,False,False,False,True,False,0,0,0,False
+23728,c8c91deebf2b8962,comic con,comic con,True,42,0,0,9,True,False,False,True,False,0,0,0,False
+32781,e644b5ddee4c334c,marsannay,marsannay,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+21397,36a0472303e64575,cincinnati,cincinnati,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+23588,c0b0f8fadac32987,31,31,True,5,2,0,0,False,True,False,True,False,1,0,1,False
+9193,249f026d27bf58a3,l,l,True,29,1,0,0,False,False,False,True,False,0,1,0,False
+34171,2f501cd9b620f394,of,of,True,665,55,0,0,False,False,False,True,False,0,0,55,False
+12715,13a21b7b0ca7c24b,nokia,nokia,True,3,1,0,0,False,False,False,True,False,0,1,0,False
+12826,2bed943d61e51c0e,11:59,11:59,True,43,0,0,0,False,True,True,True,False,0,0,0,False
+13739,d99d510e3229663c,city relay,city relay,True,95,0,0,5,True,False,False,True,False,0,0,0,False
+27629,885dca2761aeb3f4,clifton rv park,clifton rv park,True,23,0,0,2,True,False,False,True,False,0,0,0,False
+28482,64194f62f5e222fd,florida,florida,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+30247,16bcbd8942a10fd8,10:15,10:15,True,9,0,0,0,False,True,True,True,False,0,0,0,False
+5049,ebb3614cc5f6fb41,lizzie mabbott,lizzie mabbott,True,66,0,0,2,True,False,False,True,False,0,0,0,False
+8846,88e192860e94f4cb,1912,1912,True,2,1,0,0,False,True,False,True,False,1,0,0,True
+10935,1db3c9606b0c00ef,mayonnaise,mayonnaise,True,1,0,1,0,False,False,False,True,False,0,0,0,False
+12839,2e1b3b7302bd13e7,yes,yes,True,21,0,0,0,False,False,False,True,False,0,0,0,False
+29855,e650600b8f21217b,answering does not require reading text in the image,answering does not require reading text in the image,True,23,0,0,2,True,False,False,True,False,0,0,0,False
+19188,e62fdfba4391fc86,yahoo,yahoo,True,187,1,0,0,False,False,False,True,False,0,0,1,False
+13766,de37d1c3be850875,f11,f11,True,13,1,0,0,False,True,False,True,False,0,0,1,False
+33579,faa2165169e22c11,hell,hell,True,10,2,0,0,False,False,False,True,False,0,1,1,False
+21495,3ba7d206327f9630,rodriguez,rodriguez,True,28,1,0,0,False,False,False,True,False,0,1,0,False
+18846,5b19bb3548afc7bd,fun house,fun house,True,10,0,0,3,True,False,False,True,False,0,0,0,False
+4653,cd4cfb15f9631094,l,l,True,4,2,0,0,False,False,False,True,False,0,0,2,False
+13316,86137c84feb67d13,white,white,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+1056,afa4c11c08798b2c,yes,yes,True,12,0,0,0,False,False,False,True,False,0,0,0,False
+5738,32010f6043c0a0e5,aquafina,aquafina,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+25414,a23c75a165b497ed,kitchen club,kitchen club,True,19,0,0,2,True,False,False,True,False,0,0,0,False
+33500,5142c6b25a1c79e3,stop,stop,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+8118,b88dbcd16e46d80a,ksk,ksk,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+32543,d834ccae965aaddc,2010,2010,True,23,1,0,0,False,True,False,True,False,0,1,0,False
+7404,032ac761616a8b61,melon,melon,True,2,2,0,0,False,False,False,True,False,0,1,1,False
+16865,97bfd32731bb1a54,it is the power of god,it is the power of god,True,36,0,0,9,True,False,False,True,False,0,0,0,False
+33502,8b30272836796eba,zone,zone,True,18,2,0,0,False,False,False,True,False,0,1,1,False
+19544,4a36a2b5465c3e16,ready,ready,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+9551,e125a355a52c31a6,yes,yes,True,12,0,0,0,False,False,False,True,False,0,0,0,False
+3417,6cc67b3025253757,lone star,lone star,True,19,0,0,4,True,False,False,True,False,0,0,0,False
+18681,101d5f2b0dd6d8c7,eddy c bertin,eddy c bertin,True,21,0,0,1,True,False,False,True,False,0,0,0,False
+23169,a806febc07b138c9,2008,2008,True,7,1,0,0,False,True,False,True,False,0,1,0,False
+29361,92d4652fc8a28b46,york city fc,york city fc,True,18,0,0,3,True,False,False,True,False,0,0,0,False
+13990,152f761ee7dbbd69,black,black,True,8,1,0,0,False,False,False,True,False,1,0,0,True
+1964,027e333ed1096be0,modern,modern,True,57,0,0,0,False,False,False,True,False,0,0,0,False
+25588,ec88e8148ed2a3c9,chef,chef,True,12,2,0,0,False,False,False,True,False,0,1,1,False
+25260,63d30df88e2aaff3,8,8,True,55,1,0,0,False,True,False,True,False,0,0,1,False
+28515,8f57179b1855d639,virginia,virginia,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+20041,d13542fba1191747,10,10,True,11,1,0,0,False,True,False,True,False,0,1,0,False
+1499,3d52d8eeb7d04bc0,miniusa.com,miniusa.com,True,9,1,0,0,False,False,True,True,False,1,0,0,True
+11991,3d31d66369774c15,-19,-19,True,18,0,0,0,False,True,True,True,False,0,0,0,False
+28871,b861e0309857bf11,mol,mol,True,6,3,0,0,False,False,False,True,False,0,1,2,False
+33952,0088be963439e57d,ak 194 yg,ak 194 yg,False,0,0,0,0,True,True,False,True,False,0,0,0,False
+24214,ee6d9e18e9c0ee36,little caesars,little caesars,True,5,0,0,0,True,False,False,True,False,0,0,0,False
+24819,00043e7c5c4c025a,axwv 973,axwv 973,True,3,0,0,0,True,True,False,True,False,0,0,0,False
+14842,5db28b901f032c87,5.000,5.000,True,6,1,0,0,False,True,True,True,False,0,1,0,False
+10581,56107dc5265e87a8,$0-80,$0-80,True,83,1,0,0,False,True,True,True,False,0,1,0,False
+25552,db4125826049d792,ok,ok,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+21064,259a557e72c68656,super bowl,super bowl,True,28,0,0,6,True,False,False,True,False,0,0,0,False
+10122,a45bfb404b826905,army,army,True,8,0,0,0,False,False,False,True,False,0,0,0,False
+16799,8f31789c43ac62ca,the dark knight,the dark knight,True,8,0,0,3,True,False,False,True,False,0,0,0,False
+2184,11241193594a91e9,2009,2009,True,43,1,0,0,False,True,False,True,False,0,1,0,False
+34107,9885ee997e817f37,40,40,True,4,1,0,0,False,True,False,True,False,0,0,1,False
+26248,2d543daf886f52ac,yes,yes,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+16495,6efbee668e2de1ac,application,application,True,71,1,0,0,False,False,False,True,False,1,0,0,True
+18280,6684f496cc5a4c4c,180,180,True,10,1,0,0,False,True,False,True,False,0,0,1,False
+9075,01c1bb45c14817b4,power,power,True,69,1,0,0,False,False,False,True,False,0,0,1,False
+28471,57081e619ee77401,9529 fyj,9529 fyj,False,0,0,0,0,True,True,False,True,False,0,0,0,False
+17817,a83b37081e0d79cf,unanswerable,unanswerable,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+26580,b5364261d5540977,lg,lg,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+13768,dea6f6bd59cad265,back,back,True,8,1,0,0,False,False,False,True,False,0,0,1,False
+34565,139b3e2764326140,stop,stop,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+3586,7a963898de8b8941,brett halliday,brett halliday,True,85,0,0,3,True,False,False,True,False,0,0,0,False
+21239,2ed00071fb00789a,wizards,wizards,True,7,0,0,0,False,False,False,True,False,0,0,0,False
+11067,b260d37a3455e9c2,yellow buttons,yellow buttons,True,6,0,0,2,True,False,False,True,False,0,0,0,False
+5500,181dc8fbcbf4aa0a,yes,yes,True,15,0,0,0,False,False,False,True,False,0,0,0,False
+27816,f524bf74b7b24595,no parking,no parking,True,7,0,0,2,True,False,False,True,False,0,0,0,False
+25050,1c5003d91f7234a6,yes,yes,True,9,0,0,0,False,False,False,True,False,0,0,0,False
+31780,2f8817cfef505625,yes,yes,True,13,0,0,0,False,False,False,True,False,0,0,0,False
+23875,d296a0f127ed4f91,falcons,falcons,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+22187,64d573c23147434c,tonka,tonka,True,5,1,0,0,False,False,False,True,False,0,1,0,False
+30490,5008290fc91c35f2,luminor marina,luminor marina,True,11,0,0,2,True,False,False,True,False,0,0,0,False
+22793,8efe3756d9187629,texas,texas,True,2,0,0,0,False,False,False,True,False,0,0,0,False
+6871,b9e5335aaced0671,jamaica,jamaica,True,16,1,0,0,False,False,False,True,False,0,0,1,False
+23806,ce285ba9be4040be,rhino,rhino,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+3755,86ff4b7c99afe4c1,1825,1825,True,55,0,1,0,False,True,False,True,False,0,0,0,False
+4773,d5fc8783349d4eb8,walter kraft,walter kraft,True,32,0,0,4,True,False,False,True,False,0,0,0,False
+8151,cc9b88920d2a50fb,vap,vap,True,10,0,0,0,False,False,False,True,False,0,0,0,False
+10082,966a0692249b84e5,no,no,True,23,0,0,0,False,False,False,True,False,0,0,0,False
+8834,7db0797649f813f4,walk two moons,walk two moons,True,32,0,0,5,True,False,False,True,False,0,0,0,False
+12064,54b15e827a91e43a,55.2,55.2,True,1,0,0,0,False,True,True,True,False,0,0,0,False
+4530,c38a0522d2c0783b,5,5,True,10,0,0,0,False,True,False,True,False,0,0,0,False
+11227,4e506c1f3a570a5f,captain lawrence,captain lawrence,True,10,0,0,2,True,False,False,True,False,0,0,0,False
+30010,075d2820d8701f94,panerai,panerai,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+16909,9b0c5c3aff1a9769,memorial award,memorial award,True,19,0,0,2,True,False,False,True,False,0,0,0,False
+5376,07a5f5a693716f93,pacific,pacific,True,60,2,0,0,False,False,False,True,False,1,0,1,False
+7800,df8a602368aa5764,munchkin,munchkin,True,60,5,0,0,False,False,False,True,False,0,0,5,False
+18743,23c86daca24c1187,de bistr noom,de bistr noom,True,10,0,0,3,True,False,False,True,False,0,0,0,False
+20195,ff99c2d38cf4a318,posten,posten,True,16,0,1,0,False,False,False,True,False,0,0,0,False
+15113,33cf53578587f637,dracula,dracula,True,46,2,0,0,False,False,False,True,False,0,1,1,False
+4735,d343965ff7d88004,the iron collar,the iron collar,True,8,0,0,3,True,False,False,True,False,0,0,0,False
+11651,dd0dfded83ffbdf6,"ann arbor, michigan","ann arbor, michigan",True,36,0,0,3,True,False,True,True,False,0,0,0,False
+24147,e973c7157cb7a9b2,pepsi,pepsi,True,5,2,0,0,False,False,False,True,False,0,0,2,False
+24153,e9d4e551fe0df15d,pca,pca,True,8,0,0,0,False,False,False,True,False,0,0,0,False
+20212,00264fb0bf48ff9a,ny islanders,ny islanders,True,27,0,0,4,True,False,False,True,False,0,0,0,False
+14550,a208ab26f01d126f,4,4,True,20,2,0,0,False,True,False,True,False,0,0,2,False
+28504,7791b41d8d0c6feb,luberon,luberon,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+27597,7afb4d0e6aaecd39,horses,horses,True,3,1,0,0,False,False,False,True,False,0,0,1,False
+150,36728ddc3406cddb,japan,japan,True,20,1,0,0,False,False,False,True,False,0,1,0,False
+23642,c3688997952eb341,miami,miami,True,4,1,0,0,False,False,False,True,False,0,1,0,False
+30384,308c9c356c731a70,canon,canon,True,22,1,0,0,False,False,False,True,False,1,0,0,True
+10433,0f06eb6ce0fb4573,india pale ale,india pale ale,True,12,0,0,3,True,False,False,True,False,0,0,0,False
+32674,f56d53c98228ebcd,oude geuze,oude geuze,True,15,0,0,3,True,False,False,True,False,0,0,0,False
+4353,b544836920f89c93,suspension dynamics,suspension dynamics,True,12,0,0,2,True,False,False,True,False,0,0,0,False
+3153,57c7f13e29cdeec8,wanted poster,wanted poster,True,165,0,0,1,True,False,False,True,False,0,0,0,False
+12193,80e5141b6355855e,07 30 2009,07 30 2009,True,1,0,0,0,True,True,False,True,False,0,0,0,False
+20077,dbe643c3f3cdb978,dirt devil,dirt devil,True,20,0,0,2,True,False,False,True,False,0,0,0,False
+12445,e0ba651f086e2176,0,0,True,10,0,0,0,False,True,False,True,False,0,0,0,False
+20494,068601131e743b00,funeral no parking,funeral no parking,True,16,0,0,3,True,False,False,True,False,0,0,0,False
+14509,4f456beeab60c285,1:23,1:23,True,36,1,0,0,False,True,True,True,False,1,0,0,True
+25277,6834283a007c6d55,lg,lg,True,47,2,0,0,False,False,False,True,False,0,0,2,False
+33217,545c64649d28aed9,www.apfwlaw.com,www.apfwlaw.com,True,16,1,0,0,False,False,True,True,False,0,1,0,False
+70,15a48b2dd565998a,a380,a380,True,8,1,0,0,False,True,False,True,False,1,0,0,True
+29108,0f23222b90abc788,12:00,12:00,True,15,0,0,0,False,True,True,True,False,0,0,0,False
+33485,82b78de1a5d9aa18,chicago,chicago,True,10,2,0,0,False,False,False,True,True,2,0,0,False
+14037,2b704c05536e1fd2,starbucks,starbucks,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+34085,571c096dcf339c0a,samsung,samsung,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+783,018d277fa43ac4c8,star alliance,star alliance,True,4,0,0,2,True,False,False,True,False,0,0,0,False
+1399,171ee99a679d86b6,nevada,nevada,True,23,1,0,0,False,False,False,True,False,0,0,1,False
+22876,9516ddffb0d42a92,joe bielawa,joe bielawa,True,6,0,0,0,True,False,False,True,False,0,0,0,False
+12619,07de9c4d1012646f,ride,ride,True,43,1,0,0,False,False,False,True,False,0,0,1,False
+13773,e009f76b253280d4,itunes,itunes,True,18,0,1,0,False,False,False,True,False,0,0,0,False
+30077,0b3fb2479e1bb1c9,breitling,breitling,True,37,1,0,0,False,False,False,True,False,0,1,0,False
+3110,54aa728888939c36,le cirque,le cirque,True,10,0,0,2,True,False,False,True,False,0,0,0,False
+25072,21d60e0822064acb,unanswerable,unanswerable,True,10,0,0,0,False,False,False,True,False,0,0,0,False
+7163,dee30daddf3e5df5,maharaja,maharaja,True,13,2,0,0,False,False,False,True,False,1,0,1,False
+28302,07759da518969fdd,76 686 67,76 686 67,True,5,0,0,1,True,True,False,True,False,0,0,0,False
+32268,9b0ad4a3cb063b22,by the glass,by the glass,True,7,0,0,2,True,False,False,True,False,0,0,0,False
+11646,c492ddd803374a58,1987,1987,True,26,1,0,0,False,True,False,True,False,0,0,1,False
+6527,8d14d364a8da821f,coca cola,coca cola,True,10,0,0,0,True,False,False,True,False,0,0,0,False
+6329,7580cc1cbbf277d8,sierra nevada,sierra nevada,True,48,0,0,6,True,False,False,True,False,0,0,0,False
+16600,79bf72b51d8ffd82,restricted data,restricted data,True,102,0,0,4,True,False,False,True,False,0,0,0,False
+19762,8503ea06e7094d2a,michigan,michigan,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+14996,f1573f794a6546d0,bleu de chanel,bleu de chanel,True,3,0,0,2,True,False,False,True,False,0,0,0,False
+13266,7da8cd097ca720b3,only2clicks,only2clicks,True,13,1,0,0,False,True,False,True,False,0,0,1,False
+794,01ab6b284642d087,united,united,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+18012,2914e711d165eb87,sony,sony,True,154,3,0,0,False,False,False,True,False,1,0,2,False
+28875,bc787e61a8f08bad,va 8818 al,va 8818 al,True,4,0,0,3,True,True,False,True,False,0,0,0,False
+14760,1b8a538503f01636,exquisite,exquisite,True,10,0,1,0,False,False,False,True,False,0,0,0,False
+3426,6d3ea2b3cc8351f6,the ocean at the end of the lane,the ocean at the end of the lane,True,61,0,0,40,True,False,False,True,False,0,0,0,False
+7136,db9a6085a803edc1,yes,yes,True,148,0,0,0,False,False,False,True,False,0,0,0,False
+10532,3c915049ad069e3a,fruits,fruits,True,27,1,0,0,False,False,False,True,False,0,1,0,False
+19826,94c733abbebaa137,rbs,rbs,True,26,0,0,0,False,False,False,True,False,0,0,0,False
+11488,002a8796056e1bf5,michael jackson opus,michael jackson opus,True,5,0,0,3,True,False,False,True,False,0,0,0,False
+23233,ac56328b4fab7474,mack,mack,True,14,0,0,0,False,False,False,True,False,0,0,0,False
+24232,efd7a7e1104dfd0c,airborne,airborne,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+20102,e134744db0a66d13,2,2,True,14,1,0,0,False,True,False,True,False,0,0,1,False
+5485,162cb60d945b5ed5,2004,2004,True,26,1,0,0,False,True,False,True,False,0,0,1,False
+22515,7bc0110432097846,expedia.ca,expedia.ca,True,6,1,0,0,False,False,True,True,False,0,1,0,False
+16212,5115346a5866df31,answering does not require reading text in the image,answering does not require reading text in the image,True,62,0,0,0,True,False,False,True,False,0,0,0,False
+25531,cd8c80574f52402e,2b70,2b70,True,20,0,0,0,False,True,False,True,False,0,0,0,False
+32231,929b48d1323c8323,pickled,pickled,True,4,2,0,0,False,False,False,True,False,0,1,1,False
+607,ce9990e17a278e86,france,france,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+31009,ea26b25319bb5c15,2015,2015,True,18,0,0,0,False,True,False,True,False,0,0,0,False
+24771,d529f19bb41de5f9,yes,yes,True,2,0,0,0,False,False,False,True,False,0,0,0,False
+7159,dec2af37391d4765,kloster brauerei,kloster brauerei,True,9,0,0,1,True,False,False,True,False,0,0,0,False
+25862,84724e66e6125abb,22,22,True,6,1,0,0,False,True,False,True,False,1,0,0,True
+34460,511fbb06f065b6e1,general electric,general electric,True,253,0,0,6,True,False,False,True,False,0,0,0,False
+20867,1b42a705cbadf891,bud light,bud light,True,12,0,0,2,True,False,False,True,False,0,0,0,False
+10055,8c158a00ebe5def8,2%,2%,True,98,1,0,0,False,True,True,True,False,0,1,0,False
+1819,d6a86dd21482ced8,winston,winston,True,32,4,0,0,False,False,False,True,False,1,0,3,False
+12419,d4b11f89d90ab296,francisco,francisco,True,20,1,0,0,False,False,False,True,False,0,1,0,False
+32824,7db17dc3a09072f6,arak,arak,True,27,2,0,0,False,False,False,True,False,1,0,1,False
+634,d71bad33f03a16a8,dp,dp,True,4,1,0,0,False,False,False,True,False,0,1,0,False
+17724,fa811d2fd0a3a2e6,your url,your url,True,25,0,0,5,True,False,False,True,False,0,0,0,False
+11393,c1f9a392cbfff53a,ohio state,ohio state,True,7,0,0,1,True,False,False,True,False,0,0,0,False
+840,0841c8a64aaf2477,medflight,medflight,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+32124,753d1dfa3407b099,single,single,True,21,1,0,0,False,False,False,True,False,0,0,1,False
+30283,1d5446658275f739,abhatop,abhatop,True,12,0,0,0,False,False,False,True,False,0,0,0,False
+32511,d0c506d58aa90012,fat dog,fat dog,True,3,0,0,2,True,False,False,True,False,0,0,0,False
+21195,2cf2280c83458d71,answering does not require reading text in the image,answering does not require reading text in the image,True,3,0,0,0,True,False,False,True,False,0,0,0,False
+21641,432c8d4a20614022,kansas city,kansas city,True,14,0,0,2,True,False,False,True,False,0,0,0,False
+11049,6ae2ea57c4e3c335,10:02,10:02,True,1,0,1,0,False,True,True,True,False,0,0,0,False
+27224,03c1f7f42d34695d,42,42,True,7,1,0,0,False,True,False,True,False,0,1,0,False
+156,3ad6bc02d3a4d7b4,71,71,True,1,1,0,0,False,True,False,True,False,1,0,0,True
+30232,153a7ba15d14b120,7:07,7:07,True,10,0,0,0,False,True,True,True,False,0,0,0,False
+7179,e0bb21c1a92a982a,sour grapes whine,sour grapes whine,True,9,0,0,3,True,False,False,True,False,0,0,0,False
+19306,0bbc46eade0adc8e,2012,2012,True,7,0,0,0,False,True,False,True,False,0,0,0,False
+27799,ea263375ec83dcd1,a-2,a-2,True,5,0,0,0,False,True,True,True,False,0,0,0,False
+32385,b588ea7e4114bf70,santi dimitri,santi dimitri,True,6,0,0,2,True,False,False,True,False,0,0,0,False
+30154,103f790f250cd011,12,12,True,18,1,0,0,False,True,False,True,False,0,0,1,False
+12268,9ed76a0c42963df0,hot fudge,hot fudge,True,10,0,0,2,True,False,False,True,False,0,0,0,False
+149,36167c7f89548454,helvetic,helvetic,True,8,1,0,0,False,False,False,True,False,1,0,0,True
+28692,465493e7baf38631,2007,2007,True,3,1,0,0,False,True,False,True,False,1,0,0,True
+406,90a85b42b5caaea9,52,52,True,2,1,0,0,False,True,False,True,False,1,0,0,True
+1769,c4817684a1243ae6,trams to manchester,trams to manchester,True,4,0,0,3,True,False,False,True,False,0,0,0,False
+9919,55eb918593420849,alienware,alienware,True,101,2,0,0,False,False,False,True,False,1,0,1,False
+33948,d4481ba332559d44,web 2.0,web 2.0,True,4,0,0,1,True,True,True,True,False,0,0,0,False
+12134,6ce0bbbee320e928,vela,vela,True,23,1,0,0,False,False,False,True,False,0,1,0,False
+25278,684d431e2e4fe1f9,china (hk) hotel,china (hk) hotel,True,15,0,0,2,True,False,True,True,False,0,0,0,False
+9911,54548d14ba0d8e2a,sunday,sunday,True,101,0,0,0,False,False,False,True,False,0,0,0,False
+31126,022a8a65aa1e8ae2,point & click,point & click,True,11,0,0,2,True,False,True,True,False,0,0,0,False
+11795,03a91afb212d9a3b,nacho cheese,nacho cheese,True,7,0,0,2,True,False,False,True,False,0,0,0,False
+19382,1fd5de40ba9e619f,2284,2284,True,12,1,0,0,False,True,False,True,False,0,1,0,False
+20828,195ce29ead570c25,17,17,True,188,1,0,0,False,True,False,True,False,1,0,0,True
+2667,3247fbdb2b5dc96d,cheez-it,cheez-it,True,22,1,0,0,False,False,True,True,False,1,0,0,True
+22039,5b9b45db0d8323e4,12,12,True,12,1,0,0,False,True,False,True,False,1,0,0,True
+17708,f7e353339bb0138b,medium,medium,True,15,0,1,0,False,False,False,True,False,0,0,0,False
+17370,d12e7ced694c53ae,something somewhere went terribly wrong,something somewhere went terribly wrong,True,5,0,0,3,True,False,False,True,False,0,0,0,False
+9914,5562d2daaf700026,image quality,image quality,True,36,0,0,2,True,False,False,True,False,0,0,0,False
+19600,55b59f6af596156f,90,90,True,8,1,0,0,False,True,False,True,False,1,0,0,True
+8244,0121e99197f8885d,city center marsh mill,city center marsh mill,True,44,0,0,2,True,False,False,True,False,0,0,0,False
+18980,8e61e763e68f2d5f,introduction and chapters,introduction and chapters,True,81,0,0,5,True,False,False,True,False,0,0,0,False
+9936,5e9209ba05b7edcc,sparkle,sparkle,True,55,1,0,0,False,False,False,True,False,1,0,0,True
+6638,99d1063ed1fbbef9,peppo,peppo,True,83,3,0,0,False,False,False,True,False,2,0,1,False
+24139,e8bf9b933ad0afe8,e,e,True,10,10,0,0,False,False,False,True,False,0,1,9,False
+9114,074ad26e7b153674,1,1,True,219,3,0,0,False,True,False,True,False,0,0,3,False
+18072,886ab50f6a40004a,xbox 360,xbox 360,True,2,0,0,1,True,True,False,True,False,0,0,0,False
+21230,2e695c0d0eaf8e89,303,303,True,4,1,0,0,False,True,False,True,False,1,0,0,True
+24353,f7145b73a81052d9,ford,ford,True,7,1,0,0,False,False,False,True,False,0,1,0,False
+10655,76ba4f3ca9b681c6,yes,yes,True,46,0,0,0,False,False,False,True,False,0,0,0,False
+29370,9633ab1756acfe68,movado,movado,True,14,1,0,0,False,False,False,True,False,1,0,0,True
+4716,d1f991a267860164,per li sette communi vicentini,per li sette communi vicentini,True,54,0,0,6,True,False,False,True,False,0,0,0,False
+7330,f43ff7fba58b96bb,appleton estate,appleton estate,True,6,0,0,2,True,False,False,True,False,0,0,0,False
+27941,00493f6c61b373d3,ford,ford,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+11177,2efeea2e77a59e8f,yes,yes,True,23,0,0,0,False,False,False,True,False,0,0,0,False
+18907,71af68c37549605f,louis vuitton,louis vuitton,True,7,0,0,3,True,False,False,True,False,0,0,0,False
+12371,c0024c3a3c5acd11,spice and nut grinder,spice and nut grinder,True,5,0,0,4,True,False,False,True,False,0,0,0,False
+19050,afa621c40f4c6050,chasaip,chasaip,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+14454,e91c8fab0704e571,phobucken,phobucken,True,52,0,1,0,False,False,False,True,False,0,0,0,False
+18753,29f42c97d3704ecd,dome,dome,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+30337,26372a9481586269,12:37,12:37,True,37,0,0,0,False,True,True,True,False,0,0,0,False
+7060,cd27c26641aad71f,chicago,chicago,True,36,3,0,0,False,False,False,True,False,0,0,3,False
+26004,fcc694f0e85c0097,lg,lg,True,12,5,0,0,False,False,False,True,False,0,1,4,False
+34408,382261c07d309f67,storm chasers,storm chasers,True,5,0,0,1,True,False,False,True,False,0,0,0,False
+15211,984cbda7696e7852,grado,grado,True,13,4,0,0,False,False,False,True,False,1,0,3,False
+24208,ee345a3f2ef2c4dc,enough,enough,True,3,1,0,0,False,False,False,True,False,0,0,1,False
+23577,c06551b285337fc7,coca cola,coca cola,True,3,0,0,0,True,False,False,True,False,0,0,0,False
+17375,d263c07d803b62a1,new mexico,new mexico,True,21,0,0,2,True,False,False,True,False,0,0,0,False
+28922,dec0a3397b69dc8b,stop fires,stop fires,True,23,0,0,2,True,False,False,True,False,0,0,0,False
+30844,bc486e9b532b7a06,10:09,10:09,True,28,1,0,0,False,True,True,True,False,1,0,0,True
+13311,8544a0710c5702b9,instant cash,instant cash,True,39,0,0,6,True,False,False,True,False,0,0,0,False
+27638,8d578cb8faae561f,5400 south,5400 south,True,10,0,0,2,True,True,False,True,False,0,0,0,False
+29875,fb196668a8a87336,surfin,surfin,True,33,1,0,0,False,False,False,True,False,1,0,0,True
+14905,9419bd8b21c14c51,lust,lust,True,6,2,0,0,False,False,False,True,False,1,0,1,False
+19295,0a2045afdf194803,tiburon,tiburon,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+15764,23c8d5dc66f9063c,fridays will never be the same,fridays will never be the same,True,17,0,0,6,True,False,False,True,False,0,0,0,False
+31234,2013535a734b727b,steve baty,steve baty,True,30,0,0,0,True,False,False,True,False,0,0,0,False
+15639,16c667e5aa4b3695,answering does not require reading text in the image,answering does not require reading text in the image,True,21,0,0,1,True,False,False,True,False,0,0,0,False
+5946,494ab130f5d9e0f8,over burning witches,over burning witches,True,40,0,0,6,True,False,False,True,False,0,0,0,False
+25770,4441d595aad4e8db,golf,golf,True,11,2,0,0,False,False,False,True,False,0,1,1,False
+16481,6db3a97e97c8f479,yes,yes,True,53,0,0,0,False,False,False,True,True,0,0,0,False
+30712,94f3711fdae0f2a1,yes,yes,True,22,0,0,0,False,False,False,True,False,0,0,0,False
+24783,e80e61e8cf927237,stop,stop,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+21246,2f76ebc30f9de19c,aggies,aggies,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+456,9ebc7e767b69db78,0-61368,0-61368,True,3,1,0,0,False,True,True,True,False,1,0,0,True
+11550,1440d89cf4bf1ea8,the greens,the greens,True,24,0,0,6,True,False,False,True,False,0,0,0,False
+17346,ced5084e3d5839ef,savannah georgia,savannah georgia,True,5,0,0,2,True,False,False,True,False,0,0,0,False
+718,f65f8e0fcc307215,a380,a380,True,3,2,0,0,False,True,False,True,False,0,1,1,False
+31286,4730d13f1ac5ff02,restraining,restraining,True,51,1,0,0,False,False,False,True,False,0,1,0,False
+17574,e94c3e57dcfbbb98,you asked for it,you asked for it,True,22,0,0,3,True,False,False,True,False,0,0,0,False
+1539,4d5948ff4bc0278b,google,google,True,20,0,0,0,False,False,False,True,False,0,0,0,False
+23074,a25645f5fd3ccba5,14,14,True,3,0,0,0,False,True,False,True,False,0,0,0,False
+17598,eb3ad08c1f163016,west nile,west nile,True,520,0,0,29,True,False,False,True,False,0,0,0,False
+18398,00737efc6f6a967e,it's time to turn around america,it's time to turn around america,True,58,0,0,12,True,False,True,True,False,0,0,0,False
+5261,fd4783430dc3aa64,watterson,watterson,True,89,1,0,0,False,False,False,True,False,0,0,1,False
+23266,ae27806abc28d7b9,burrda sport,burrda sport,True,4,0,0,2,True,False,False,True,False,0,0,0,False
+16590,78acfa4985060a10,casino,casino,True,14,1,0,0,False,False,False,True,False,1,0,0,True
+32713,ace74cf6b6f4e735,dewshine,dewshine,True,48,3,0,0,False,False,False,True,False,1,1,1,False
+24429,fbedae21670c9123,john,john,True,3,1,0,0,False,False,False,True,False,0,1,0,False
+16114,47472a01496db6a2,gud finns nog inte,gud finns nog inte,True,9,0,0,3,True,False,False,True,False,0,0,0,False
+8793,658a63398700d02f,veritas lux mea,veritas lux mea,True,4,0,0,3,True,False,False,True,False,0,0,0,False
+3654,7fe70189acc0df74,bazar,bazar,True,145,13,0,0,False,False,False,True,False,0,0,13,False
+13664,ca47e122273fc3d1,nexus,nexus,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+31090,fc6f04db568acf6f,quartz,quartz,True,13,1,0,0,False,False,False,True,False,0,1,0,False
+28194,702747af5e952697,debut,debut,True,22,2,0,0,False,False,False,True,False,1,0,1,False
+17447,d9e27054a3b1badf,digital,digital,True,20,2,0,0,False,False,False,True,False,0,0,2,False
+2738,383293ba75804425,swan,swan,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+33127,028c34e9e29b6a2d,37,37,True,4,1,0,0,False,True,False,True,False,1,0,0,True
+2131,0d9ce4258af6514d,hoy,hoy,True,97,2,0,0,False,False,False,True,False,0,1,1,False
+25253,61e78e1529ef6d0e,gojin,gojin,True,5,0,0,0,False,False,False,True,False,0,0,0,False
+23137,a5786fc70e2bcdc8,chavez,chavez,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+10877,f0683ae83cea29ee,high st,high st,True,114,0,0,2,True,False,False,True,False,0,0,0,False
+14089,9aa64a63edaea851,berlin,berlin,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+24159,e9eb86c524fa5987,aero,aero,True,11,0,0,0,False,False,False,True,False,0,0,0,False
+20180,fbf671051bfd9015,dominica,dominica,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+14097,b03d0f7d36889539,starbucks,starbucks,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+24029,ddee1d3991e80fb6,yes,yes,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+19521,40b3dba6a3d5ce7f,nfl,nfl,True,98,4,0,0,False,False,False,True,False,0,0,4,False
+9741,1c13f85e453a54e4,title,title,True,25,2,0,0,False,False,False,True,False,0,0,2,False
+20922,1ea6dee73a9d3840,23,23,True,11,1,0,0,False,True,False,True,False,0,1,0,False
+4841,db69fe34db567fd0,north,north,True,40,0,1,0,False,False,False,True,False,0,0,0,False
+33122,bd13b4c47e03d6c8,o,o,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+13355,8f266fbb1f8fe52d,sony,sony,True,28,1,0,0,False,False,False,True,False,0,0,1,False
+28278,03c18911e05c1417,unanswerable,unanswerable,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+29086,09ca0c82bf046995,hallpike,hallpike,True,19,2,0,0,False,False,False,True,False,1,1,0,False
+34094,5a35ae8804f9177a,coffee,coffee,True,153,12,0,0,False,False,False,True,False,0,1,11,False
+25177,4879853c8cbca6a3,minichamps,minichamps,True,8,0,1,0,False,False,False,True,False,0,0,0,False
+20267,00af53b6535b8dd2,ladies,ladies,True,4,2,0,0,False,False,False,True,False,0,1,1,False
+29977,06377f8a5a9e831c,3:03,3:03,True,15,0,0,0,False,True,True,True,False,0,0,0,False
+6300,6fec68715770f45e,rum,rum,True,26,2,0,0,False,False,False,True,False,0,0,2,False
+20618,0da95d392cfc0fa7,storm chasers,storm chasers,True,3,0,0,1,True,False,False,True,False,0,0,0,False
+22378,721b10522d1d6118,beckoxn libble,beckoxn libble,True,3,0,0,1,True,False,False,True,False,0,0,0,False
+19137,cf218a39ce4b9b5f,lodge,lodge,True,4,1,0,0,False,False,False,True,False,0,0,1,False
+2763,3a083bcb1026b6db,the reader is warned,the reader is warned,True,22,0,0,7,True,False,False,True,False,0,0,0,False
+33071,35dc992715d92ef9,jared,jared,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+21699,46dc19e2568d2933,9,9,True,11,1,0,0,False,True,False,True,False,0,1,0,False
+30514,5719794943b820c9,yes,yes,True,158,0,0,0,False,False,False,True,False,0,0,0,False
+17558,e70932041f0d406b,25 minutes,25 minutes,True,89,0,0,2,True,True,False,True,False,0,0,0,False
+23042,a0659dc281c378fd,merry gbr,merry gbr,True,15,0,0,2,True,False,False,True,False,0,0,0,False
+16774,8ab2b0f23a37bb18,house of wax,house of wax,True,43,0,0,3,True,False,False,True,False,0,0,0,False
+29460,cc750ef48d1afc9e,12:34,12:34,True,33,0,0,0,False,True,True,True,False,0,0,0,False
+29483,de79c082250a90cb,bbva,bbva,True,13,1,0,0,False,False,False,True,False,1,0,0,True
+22186,64b86d3849699f34,softball,softball,True,22,0,0,0,False,False,False,True,False,0,0,0,False
+12892,378958cd0dd5dd90,cyon,cyon,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+29668,3300a9b6cc511606,coca cola,coca cola,True,4,0,0,0,True,False,False,True,False,0,0,0,False
+31899,45db48f04b1b8ff8,bar sur,bar sur,True,9,0,0,2,True,False,False,True,False,0,0,0,False
+9196,2541036f3cfb1432,5 6 7 8 9 t y u g h,5 6 7 8 9 t y u g h,True,20,0,0,0,True,True,False,True,False,0,0,0,False
+4208,a9efc16cf5f6911e,crazy organizations,crazy organizations,True,14,0,0,3,True,False,False,True,False,0,0,0,False
+32426,bd9277843fb6bf59,gin,gin,True,27,2,0,0,False,False,False,True,False,0,0,2,False
+19756,8379a7130709d8b9,us youth soccer,us youth soccer,True,9,0,0,6,True,False,False,True,False,0,0,0,False
+24503,ff9a215307a80bb5,denver,denver,True,25,1,0,0,False,False,False,True,False,0,1,0,False
+32384,b54124ec0e907f23,le bonheur,le bonheur,True,21,0,0,3,True,False,False,True,False,0,0,0,False
+12724,14d8b72e83d7554b,blue,blue,True,2,0,0,0,False,False,False,True,False,0,0,0,False
+31653,177b7d23a1926e3f,pilot,pilot,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+2872,40dcc70f2cdfb2b1,the prophets of israel,the prophets of israel,True,169,0,0,18,True,False,False,True,False,0,0,0,False
+28116,1dbc8d811c800ef7,ambulance,ambulance,True,13,2,0,0,False,False,False,True,False,1,0,1,False
+7144,dd5cba9938cd2fcc,unicum,unicum,True,19,1,0,0,False,False,False,True,False,1,0,0,True
+24837,001bebecea382500,d209 eyw,d209 eyw,True,42,0,0,0,True,True,False,True,False,0,0,0,False
+33598,113bd52cfaeabb34,diet,diet,True,2,0,0,0,False,False,False,True,False,0,0,0,False
+7766,cc67a1add42e3294,katari,katari,True,11,2,0,0,False,False,False,True,False,1,0,1,False
+34212,f1206155919a3b72,lahoma oklahoma,lahoma oklahoma,True,37,0,0,2,True,False,False,True,False,0,0,0,False
+27701,b0dc5d1868cee6a7,5,5,True,26,2,0,0,False,True,False,True,False,0,1,1,False
+32436,be1c792eb812332c,unanswerable,unanswerable,True,20,0,0,0,False,False,False,True,False,0,0,0,False
+34104,951d338fd366d398,yes,yes,True,27,0,0,0,False,False,False,True,False,0,0,0,False
+11509,023232c2030de30a,sharpie,sharpie,True,33,0,8,0,False,False,False,True,False,0,0,0,False
+27513,4d9282b72f83bce1,gullfoss,gullfoss,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+27108,c0a692497988572f,pinol,pinol,True,20,3,0,0,False,False,False,True,False,1,1,1,False
+31621,11bdcd4160b8bf9e,france,france,True,10,0,0,0,False,False,False,True,False,0,0,0,False
+5549,1d368b37509dca67,hippie chic,hippie chic,True,12,0,0,4,True,False,False,True,False,0,0,0,False
+7690,92f72e819d994a1a,bj,bj,True,12,1,0,0,False,False,False,True,False,1,0,0,True
+168,3cd10e2493341098,yes,yes,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+8017,729767eee6d080cc,1927,1927,True,10,1,0,0,False,True,False,True,False,1,0,0,True
+34210,2d048d23b2e30f48,smoked,smoked,True,62,1,0,0,False,False,False,True,False,1,0,0,True
+28629,2819180af400b835,no,no,True,5,1,0,0,False,False,False,True,False,0,0,1,False
+20468,0577f622a4326c11,haskell,haskell,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+30096,0c75d94cd1442699,march 1,march 1,True,13,0,0,1,True,True,False,True,False,0,0,0,False
+7428,07b9199c77ca174b,yes,yes,True,24,0,0,0,False,False,False,True,False,0,0,0,False
+27907,241fbd6452153653,04:33,04:33,True,4,0,0,0,False,True,True,True,True,0,0,0,False
+25210,53e5b3cba41d49fe,2t59,2t59,True,13,1,0,0,False,True,False,True,False,0,0,1,False
+3597,7b1e80402cba5caa,why look at animals,why look at animals,True,99,0,0,3,True,False,False,True,False,0,0,0,False
+9443,a6a2434ce68b4670,n,n,True,34,1,0,0,False,False,False,True,False,0,0,1,False
+17868,007191c09b7f8548,lg optimus,lg optimus,True,15,0,0,6,True,False,False,True,False,0,0,0,False
+21763,4badf5bbcf0915cd,army,army,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+14741,11cc1fe104c88451,lavender,lavender,True,13,1,0,0,False,False,False,True,False,0,1,0,False
+1283,02a29f51bc070ec5,781-933-3333,781-933-3333,True,12,1,0,0,False,True,True,True,False,1,0,0,True
+19007,99f0db612e2e8f7a,toasted,toasted,True,54,2,0,0,False,False,False,True,False,0,0,2,False
+22579,7f9ae5bcd428d115,5,5,True,37,1,0,0,False,True,False,True,False,0,0,1,False
+10898,ffba55362088df7b,ghirardelli,ghirardelli,True,94,13,0,0,False,False,False,True,False,0,0,13,False
+31895,44ed10b056383f73,take home,take home,True,11,0,0,2,True,False,False,True,False,0,0,0,False
+16479,6d7073db34e3af18,omens,omens,True,42,1,0,0,False,False,False,True,False,1,0,0,True
+22507,7b0af67dc8904b5c,1997,1997,True,30,2,0,0,False,True,False,True,False,1,0,1,False
+34324,fc13bf3443a0ad18,7,7,True,3,1,0,0,False,True,False,True,False,1,0,0,True
+31176,0f35900f75da768b,mistake,mistake,True,42,1,0,0,False,False,False,True,False,0,0,1,False
+2657,315a09678f82157b,embedding,embedding,True,12,2,0,0,False,False,False,True,False,0,0,2,False
+13900,f7cb90d08909374a,yes,yes,True,18,0,0,0,False,False,False,True,False,0,0,0,False
+25908,ab03636b672832da,yelp,yelp,True,68,1,0,0,False,False,False,True,False,0,1,0,False
+9573,e913d4e5d1efdc3c,blogher,blogher,True,40,1,0,0,False,False,False,True,False,0,1,0,False
+7476,18d8899d0b1f37a3,b,b,True,11,0,0,0,False,False,False,True,False,0,0,0,False
+30140,0f86ec07b2bfafed,10:45,10:45,True,25,0,0,0,False,True,True,True,False,0,0,0,False
+34575,0119301a01cee4e8,answering does not require reading text in the image,answering does not require reading text in the image,True,1,0,0,0,True,False,False,True,False,0,0,0,False
+12514,fec8e906ad3a1f68,synesso,synesso,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+22118,60599b483cdef262,no,no,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+23753,ca733d886f3b5810,san francisco,san francisco,True,4,0,0,2,True,False,False,True,False,0,0,0,False
+28031,049aa723a278c2aa,volkswagon,volkswagon,True,5,0,0,0,False,False,False,True,False,0,0,0,False
+33139,c33d2707794d4f7b,insurance,insurance,True,8,1,0,0,False,False,False,True,False,1,0,0,True
+10809,c59004d3950ff479,yes,yes,True,27,0,0,0,False,False,False,True,False,0,0,0,False
+7472,1664c33c13360dfa,susan g komen,susan g komen,True,60,0,0,3,True,False,False,True,False,0,0,0,False
+20463,051c411d3cdc2446,world aids day,world aids day,True,48,0,0,11,True,False,False,True,False,0,0,0,False
+2525,29687857eaa9ab1a,gouda,gouda,True,92,8,0,0,False,False,False,True,False,1,0,7,False
+2540,2a2d0debd352a9ad,ps3,ps3,True,19,1,0,0,False,True,False,True,False,0,0,1,False
+11804,0561778e6bb282e2,e,e,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+16750,88b851b36fb14555,photography,photography,True,99,1,0,0,False,False,False,True,False,0,1,0,False
+20952,203de8cfe709bc8e,wmhs,wmhs,True,5,2,0,0,False,False,False,True,False,1,0,1,False
+8114,b74cc23cdb357b13,watercolor,watercolor,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+6179,643854c21b56fdf6,7,7,True,10,3,0,0,False,True,False,True,False,1,0,2,False
+26921,4cd2a0c4dd694db5,cherry,cherry,True,19,1,0,0,False,False,False,True,False,1,0,0,True
+2453,24685228c8393e32,2010,2010,True,4,0,0,0,False,True,False,True,False,0,0,0,False
+24727,9f85f73e375ec5a3,all way,all way,True,3,0,0,2,True,False,False,True,False,0,0,0,False
+3146,572e6271daf518c0,curative ray,curative ray,True,45,0,0,2,True,False,False,True,False,0,0,0,False
+22335,6fa7d4302bc8f15d,obama,obama,True,10,1,0,0,False,False,False,True,False,0,0,1,False
+16789,8d7dd882eb563673,metrolink network,metrolink network,True,10,0,0,3,True,False,False,True,False,0,0,0,False
+34017,2bc46cb9e3ec969e,terror,terror,True,65,2,0,0,False,False,False,True,False,1,0,1,False
+12179,7beb5b28cb5e4bee,breville,breville,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+9555,e2c6460e745bb2bf,black,black,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+28027,045f38445261b7b0,expectations property services,expectations property services,True,13,0,0,3,True,False,False,True,False,0,0,0,False
+16026,3d95828cc6dc1aa2,"chinatown, san francisco","chinatown, san francisco",True,40,0,0,3,True,False,True,True,False,0,0,0,False
+4502,c18297ed7953cca0,tackle box,tackle box,True,18,0,0,3,True,False,False,True,False,0,0,0,False
+25255,632326bb61c1c33a,80,80,True,6,1,0,0,False,True,False,True,False,0,0,1,False
+23493,baa3f51168052dd4,1887,1887,True,50,0,1,0,False,True,False,True,False,0,0,0,False
+22646,849091f0faf52893,lavigne rugby,lavigne rugby,True,8,0,0,3,True,False,False,True,False,0,0,0,False
+34296,ac6bfc983b701b0b,fin,fin,True,17,2,0,0,False,False,False,True,False,0,1,1,False
+34448,cd7fb7bc2764afc7,prime rib,prime rib,True,32,0,0,2,True,False,False,True,False,0,0,0,False
+26820,24c957803ed6d618,0,0,True,19,0,0,0,False,True,False,True,False,0,0,0,False
+32033,5e4696e354ecf5cf,joe,joe,True,17,1,0,0,False,False,False,True,False,1,0,0,True
+10436,0f564f8385c54573,kwik e mart,kwik e mart,True,37,0,0,0,True,False,False,True,False,0,0,0,False
+5375,0787191acc5cf80e,jazz street,jazz street,True,38,0,0,21,True,False,False,True,False,0,0,0,False
+16934,9e47d83a0cc47352,allegorie,allegorie,True,61,0,0,0,False,False,False,True,False,0,0,0,False
+26362,5903bb228bb67c6b,dutch wheels,dutch wheels,True,20,0,0,7,True,False,False,True,False,0,0,0,False
+6013,511c2a32d2d40fed,dan simmons,dan simmons,True,14,0,0,2,True,False,False,True,False,0,0,0,False
+8641,16b58264cc587979,united states,united states,True,59,0,0,4,True,False,False,True,False,0,0,0,False
+13724,d7eda4e7dd537025,yes,yes,True,130,0,0,0,False,False,False,True,False,0,0,0,False
+6372,7bf39e12bcce6ec7,1845,1845,True,15,1,0,0,False,True,False,True,False,0,0,1,False
+1271,01ce0da26a447240,yanbu industrial city,yanbu industrial city,True,5,0,0,3,True,False,False,True,False,0,0,0,False
+14950,befde93fe81c0b55,mahmoud,mahmoud,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+20840,1a372fab28a58b30,craft,craft,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+24898,00c098c7959397c3,hsbc,hsbc,True,38,1,0,0,False,False,False,True,False,1,0,0,True
+5718,302003d016584cde,blueberry,blueberry,True,32,2,0,0,False,False,False,True,False,0,0,2,False
+23287,aec8ebf2f75e472e,yes,yes,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+3770,8815ee17ddfdd5f8,brasil,brasil,True,38,2,0,0,False,False,False,True,False,0,0,2,False
+31505,01b631ec361104d6,bout,bout,True,24,1,0,0,False,False,False,True,False,0,1,0,False
+27546,66a0180bbde571ee,vilnius,vilnius,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+18571,8e0ad10cf4f6d4fb,denver,denver,True,28,2,0,0,False,False,False,True,False,0,1,1,False
+3845,8df7b5185feea014,18 april 1975,18 april 1975,True,80,0,0,3,True,True,False,True,False,0,0,0,False
+26290,38c3e0a498d056ed,29,29,True,25,1,0,0,False,True,False,True,False,1,0,0,True
+29784,9b4fbfc458b2bf22,salvation army,salvation army,True,76,0,0,3,True,False,False,True,False,0,0,0,False
+18364,d37ff165b467afc7,tarciso leao,tarciso leao,True,8,0,0,1,True,False,False,True,False,0,0,0,False
+8737,4284ff6b896aeb7e,elizabeth,elizabeth,True,19,1,0,0,False,False,False,True,False,0,0,1,False
+4486,bff5a227b899b926,1507,1507,True,163,3,0,0,False,True,False,True,True,3,0,0,False
+13851,ed956824a15da096,19:58,19:58,True,45,1,0,0,False,True,True,True,True,1,0,0,False
+23305,b01bcda996fe8302,hooters,hooters,True,21,1,0,0,False,False,False,True,False,1,0,0,True
+3930,93a8ae34cfdf85b4,john connolly,john connolly,True,21,0,0,4,True,False,False,True,False,0,0,0,False
+30737,9d518c7f3c32624e,quartz,quartz,True,25,1,0,0,False,False,False,True,False,0,1,0,False
+4415,badbe337df746f42,holmes,holmes,True,36,1,0,0,False,False,False,True,False,1,0,0,True
+24389,f93fc430aa92d6ae,softball,softball,True,4,1,0,0,False,False,False,True,False,0,1,0,False
+17198,be9cac8674725812,flu,flu,True,382,13,0,0,False,False,False,True,False,1,0,12,False
+22252,693f86a7f0ea582b,23,23,True,11,1,0,0,False,True,False,True,False,1,0,0,True
+31685,1e37ca985cf11f7b,marius,marius,True,43,1,0,0,False,False,False,True,False,1,0,0,True
+12381,c46058a8449b7536,yes,yes,True,27,0,0,0,False,False,False,True,False,0,0,0,False
+9805,30d84d078addcdf1,dell,dell,True,4,1,0,0,False,False,False,True,False,0,0,1,False
+28443,3ed27d859252d29f,yes,yes,True,14,0,0,0,False,False,False,True,False,0,0,0,False
+20334,0198e4d0c4bf97d8,25,25,True,5,1,0,0,False,True,False,True,False,1,0,0,True
+16057,4148f86b687699a5,jealousy,jealousy,True,11,1,0,0,False,False,False,True,False,1,0,0,True
+25731,266588edcbd8c205,cyon,cyon,True,39,1,0,0,False,False,False,True,False,0,1,0,False
+22406,7402f6557b7a0236,blue jays,blue jays,True,6,0,0,1,True,False,False,True,False,0,0,0,False
+27446,27501154415b96a4,1,1,True,7,1,0,0,False,True,False,True,False,0,1,0,False
+34334,b09d20aea1463fb2,yes,yes,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+4331,b31ecbde60820926,alan johnson,alan johnson,True,53,0,0,2,True,False,False,True,False,0,0,0,False
+31169,0b9e647fccd97986,guy fawkes design challenge,guy fawkes design challenge,True,98,0,0,8,True,False,False,True,False,0,0,0,False
+24405,fa338073bc8979da,19,19,True,7,1,0,0,False,True,False,True,False,0,1,0,False
+18804,431cb5a32dfc0a7c,organizing,organizing,True,91,1,0,0,False,False,False,True,False,1,0,0,True
+34380,a30011d7dcb9e299,answering does not require reading text in the image,answering does not require reading text in the image,True,11,0,0,0,True,False,False,True,False,0,0,0,False
+491,aab33af46259706c,alitalia,alitalia,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+357,80dab1e642b365a4,se kmi,se kmi,True,2,0,0,0,True,False,False,True,False,0,0,0,False
+34361,4c61bbe7e8aba814,330,330,True,20,0,0,0,False,True,False,True,False,0,0,0,False
+10805,c52cb3da53b377b5,12,12,True,22,1,0,0,False,True,False,True,False,1,0,0,True
+26013,00184da8d21e6c33,stretch,stretch,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+26441,74f3ef4c334bf357,25.9.2010,25.9.2010,True,6,1,0,0,False,True,True,True,False,0,1,0,False
+23227,ac188aa4c751d7dc,mets,mets,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+1756,be96cbef04141212,nemours.org,nemours.org,True,11,1,0,0,False,False,True,True,False,0,0,1,False
+28638,2ba8dbff34409177,rx,rx,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+30750,a11fdfd436ee2ef9,mr. ah hancox,mr. ah hancox,True,17,0,0,1,True,False,True,True,False,0,0,0,False
+27314,003df657f0316e11,10 km,10 km,True,19,0,0,2,True,True,False,True,False,0,0,0,False
+9967,6b60862d81e2e8d3,macbook pro,macbook pro,True,50,0,0,2,True,False,False,True,False,0,0,0,False
+14312,65ea32f0145ef25c,triumph,triumph,True,49,1,0,0,False,False,False,True,False,1,0,0,True
+17380,d2bb8810623ca8c9,wanted,wanted,True,11,2,0,0,False,False,False,True,False,1,0,1,False
+5052,ebc7d6e369a77bf6,summer,summer,True,42,1,0,0,False,False,False,True,False,0,0,1,False
+32861,1949fb1c7ecd6bad,answering does not require reading text in the image,answering does not require reading text in the image,True,2,0,0,0,True,False,False,True,False,0,0,0,False
+21372,352d89e410ce4b1b,we've got you covered,we've got you covered,True,16,0,0,4,True,False,True,True,False,0,0,0,False
+9522,d3013384e4da5728,find,find,True,57,0,1,0,False,False,False,True,False,0,0,0,False
+7706,9f35c66053831634,6.2%,6.2%,True,60,0,0,0,False,True,True,True,False,0,0,0,False
+21300,31d58fd93df8aeaf,12,12,True,12,0,0,0,False,True,False,True,False,0,0,0,False
+14896,8ef003919cbc0c5b,vodka,vodka,True,19,4,0,0,False,False,False,True,False,1,0,3,False
+7255,eb2f1203508a74fb,team millennium olympic partner,team millennium olympic partner,True,7,0,0,3,True,False,False,True,False,0,0,0,False
+26190,1e86ecb8bcb13065,ps vita,ps vita,True,16,0,0,2,True,False,False,True,False,0,0,0,False
+30483,4f1638b1427ec355,saturday,saturday,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+33626,c363489d7b087c70,answering does not require reading text in the image,answering does not require reading text in the image,True,3,0,0,1,True,False,False,True,False,0,0,0,False
+16133,48f45dcc0a027608,goldline marker pad,goldline marker pad,True,28,0,0,3,True,False,False,True,False,0,0,0,False
+8723,3e56656524c837fe,25 cents,25 cents,True,17,0,0,0,True,True,False,True,False,0,0,0,False
+17758,fee034eee47157fa,white river junction,white river junction,True,16,0,0,2,True,False,False,True,False,0,0,0,False
+10209,cf74ee38c079120e,all you really need to know is how to type,all you really need to know is how to type,True,62,0,0,11,True,False,False,True,False,0,0,0,False
+18003,1eff42c3496420be,diet vernors,diet vernors,True,204,0,0,2,True,False,False,True,False,0,0,0,False
+26634,d2868dc60fad9b7f,powerup,powerup,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+33321,63380475d4f2ca3f,no coal seam gas,no coal seam gas,True,65,0,0,15,True,False,False,True,False,0,0,0,False
+21833,5048940eaa63dffe,buutvrij,buutvrij,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+30113,0de3ec888566edc2,techne,techne,True,11,1,0,0,False,False,False,True,False,1,0,0,True
+15907,30a348b470348881,life,life,True,44,13,0,0,False,False,False,True,False,0,0,13,False
+21380,359d2a112be63c6b,11,11,True,2,1,0,0,False,True,False,True,False,1,0,0,True
+18636,041367a6f6a5920a,farm sanctuary,farm sanctuary,True,94,0,0,2,True,False,False,True,False,0,0,0,False
+21965,5826cecfdd567a80,dominant ground,dominant ground,True,6,0,0,2,True,False,False,True,False,0,0,0,False
+30873,c4352df97c1e092f,diana f+,diana f+,True,14,0,0,3,True,False,True,True,False,0,0,0,False
+15351,00eb68f98de1661c,06-09-2009,06-09-2009,True,8,0,0,0,False,True,True,True,False,0,0,0,False
+5827,3cb8a9b6d73b077d,real sugar,real sugar,True,112,0,0,8,True,False,False,True,False,0,0,0,False
+25988,ecf49f206b3198ae,zain,zain,True,18,0,0,0,False,False,False,True,False,0,0,0,False
+17496,e0b694de21858986,orlando,orlando,True,45,0,0,0,False,False,False,True,False,0,0,0,False
+33096,9fae3b880f0cf6a3,peterson,peterson,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+15750,21799e7c2d284b8f,brownsville,brownsville,True,16,1,0,0,False,False,False,True,False,1,0,0,True
+34389,6f4d3591c3b6b055,5,5,True,13,1,0,0,False,True,False,True,False,0,1,0,False
+5443,102be9f03369e1b4,chocolate peanut butter,chocolate peanut butter,True,30,0,0,3,True,False,False,True,False,0,0,0,False
+27459,2f6621dfaa4e4672,bay,bay,True,20,1,0,0,False,False,False,True,False,0,1,0,False
+31884,43e50bd92b81774a,tito,tito,True,11,0,0,0,False,False,False,True,False,0,0,0,False
+23025,9f4cab5e684c9bac,illinois,illinois,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+30190,122fa6bb37155000,rolex,rolex,True,13,1,0,0,False,False,False,True,False,1,0,0,True
+30572,696280213d22289d,1:35,1:35,True,38,0,0,0,False,True,True,True,False,0,0,0,False
+2228,14437a321e577d94,annie proulx,annie proulx,True,26,0,0,2,True,False,False,True,False,0,0,0,False
+9708,0ff80335de0123f8,samsung,samsung,True,219,0,0,0,False,False,False,True,False,0,0,0,False
+6159,61d1fcbf95b08264,5.2%,5.2%,True,19,1,0,0,False,True,True,True,False,0,0,1,False
+2116,0ca13421a8624fc7,trout,trout,True,21,1,0,0,False,False,False,True,False,1,0,0,True
+32614,e8322cd052ba83e9,3,3,True,19,2,0,0,False,True,False,True,False,1,0,1,False
+26781,189a576e3aac2a93,kozel,kozel,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+24901,00d457b6a730342a,2011,2011,True,37,1,0,0,False,True,False,True,False,1,0,0,True
+12141,6ea48d1c8fc1d039,yes,yes,True,16,0,0,0,False,False,False,True,False,0,0,0,False
+21295,31cbd6aa77f3c6a9,colts,colts,True,1,1,0,0,False,False,False,True,False,0,1,0,False
+8686,26be1b1e80112ee5,geological,geological,True,18,1,0,0,False,False,False,True,False,1,0,0,True
+29773,8aa8c4cf9db9547b,insta bin,insta bin,True,2,0,0,1,True,False,False,True,False,0,0,0,False
+18042,5bfef428fb50684b,enter,enter,True,32,1,0,0,False,False,False,True,False,0,1,0,False
+228,52541754f15d695f,packaging,packaging,True,5,2,0,0,False,False,False,True,False,0,2,0,False
+22740,8be8d268aa6a45e5,1984 & 1988,1984 & 1988,True,9,0,0,2,True,True,True,True,False,0,0,0,False
+26113,0b8e6c610fb72b6b,sony,sony,True,11,1,0,0,False,False,False,True,False,1,0,0,True
+3467,7009c1c11665c70a,welsh stories of fantasy & horror,welsh stories of fantasy & horror,True,17,0,0,4,True,False,True,True,False,0,0,0,False
+28563,00295fe2b9988a90,sephora,sephora,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+9791,2b0e28d7e07e7394,ps,ps,True,5,1,0,0,False,False,False,True,False,0,0,1,False
+20887,1c0dbdd17333afd1,u alicante,u alicante,True,4,0,0,1,True,False,False,True,False,0,0,0,False
+23926,d62075d54831130a,yemen,yemen,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+33880,783446ecd04aeb87,california,california,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+8265,018350593a10c72e,449,449,True,13,1,0,0,False,True,False,True,False,1,0,0,True
+2463,25b9d1b3232a18f1,koln,koln,True,92,0,0,0,False,False,False,True,False,0,0,0,False
+14199,0a82f1b0c25339f9,62,62,True,7,1,0,0,False,True,False,True,False,0,0,1,False
+15543,0e9a94d23d50a52c,mason's,mason's,True,136,6,0,0,False,False,True,True,False,0,1,5,False
+14894,80b92ed41808a488,nerouno,nerouno,True,4,2,0,0,False,False,False,True,False,1,0,1,False
+15925,31bfd1df0b8bd2fa,instant replay,instant replay,True,233,0,0,2,True,False,False,True,False,0,0,0,False
+19515,3e0dbabab3192f05,ko,ko,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+3529,74df57576bed5b50,secretary of state,secretary of state,True,135,0,0,7,True,False,False,True,False,0,0,0,False
+3580,7a14735241888153,the sabertooth cat,the sabertooth cat,True,29,0,0,4,True,False,False,True,False,0,0,0,False
+16722,84758c298a6a8ee1,internationale vertrage europarecht,internationale vertrage europarecht,True,19,0,0,4,True,False,False,True,False,0,0,0,False
+23223,ac038bcc3d214ed8,army,army,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+27059,a46f7c1c5dd3dada,20th,20th,True,12,1,0,0,False,True,False,True,False,1,0,0,True
+32412,bc2ab4829ad02bd5,esb,esb,True,27,2,0,0,False,False,False,True,False,0,1,1,False
+7365,fca567d8b0664c85,smoked,smoked,True,3,1,0,0,False,False,False,True,False,0,1,0,False
+9591,f53b44bfe821e53f,apple tv,apple tv,True,8,0,0,1,True,False,False,True,False,0,0,0,False
+33267,ee2c1dc5449059b6,19,19,True,13,1,0,0,False,True,False,True,False,0,1,0,False
+151,3724cdefd5b9ee1b,404,404,True,2,1,0,0,False,True,False,True,False,0,0,1,False
+8126,c36f2e8213322be5,ancient egyptian book of the dead,ancient egyptian book of the dead,True,12,0,0,12,True,False,False,True,True,0,0,0,False
+34457,d8ac4fc70ec37646,san diego,san diego,True,25,0,0,2,True,False,False,True,False,0,0,0,False
+8537,05fe4805036d9e2c,e pluribus unum,e pluribus unum,True,7,0,0,1,True,False,False,True,False,0,0,0,False
+2630,2f7749a578b3957b,hemingway,hemingway,True,98,1,0,0,False,False,False,True,False,1,0,0,True
+21121,290587bcfd3169b1,3851,3851,True,10,0,0,0,False,True,False,True,False,0,0,0,False
+10505,3105308aa01ed7a6,yes,yes,True,62,0,0,0,False,False,False,True,False,0,0,0,False
+28201,8bad9cae8c5bc6c0,anheuser-busch,anheuser-busch,True,44,0,0,0,False,False,True,True,False,0,0,0,False
+22101,5f69a021d6cbaa0a,yes,yes,True,14,0,0,0,False,False,False,True,False,0,0,0,False
+26591,bca59b54f2d33ede,acess,acess,True,37,1,0,0,False,False,False,True,False,1,0,0,True
+7825,ee5dced4fe1baf6e,yes,yes,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+6545,8ec1808beedb44f0,yes,yes,True,11,0,0,0,False,False,False,True,False,0,0,0,False
+11046,643abc7548418523,77 mph,77 mph,True,6,0,0,1,True,True,False,True,False,0,0,0,False
+6576,9225dffdf3575e10,2014,2014,True,8,0,0,0,False,True,False,True,False,0,0,0,False
+10407,07c55c848c38f057,dan brown,dan brown,True,119,0,0,4,True,False,False,True,False,0,0,0,False
+15691,1b64e44ee5432256,timothy ferriss,timothy ferriss,True,51,0,0,2,True,False,False,True,False,0,0,0,False
+9844,4291a2f120ca90e3,minecraft,minecraft,True,26,0,0,0,False,False,False,True,False,0,0,0,False
+20697,12188e4efef96293,detroit red wings,detroit red wings,True,56,0,0,4,True,False,False,True,False,0,0,0,False
+6749,a9039f13efc05ef7,odwalla,odwalla,True,19,1,0,0,False,False,False,True,False,1,0,0,True
+29194,31bf093ebc674604,take care of it,take care of it,True,57,0,0,3,True,False,False,True,False,0,0,0,False
+12125,68ed4591aa34c70f,peter's prison,peter's prison,True,3,0,0,2,True,False,True,True,False,0,0,0,False
+15225,9e828b8304f6df0b,53,53,True,71,0,0,0,False,True,False,True,False,0,0,0,False
+25416,a2a51e04db82a306,semua house,semua house,True,48,0,0,2,True,False,False,True,False,0,0,0,False
+12911,3b76dc6f35f343a6,"mon, 13 apr","mon, 13 apr",True,11,0,0,3,True,True,True,True,False,0,0,0,False
+29858,e703fc56a8a056c4,staff,staff,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+26390,634a3c4be1d2c7bc,cam-1 cam-2,cam-1 cam-2,True,24,0,0,2,True,True,True,True,False,0,0,0,False
+8919,abc404fd7f61c35d,united states of america,united states of america,True,12,0,0,3,True,False,False,True,False,0,0,0,False
+34340,ec4499e814962011,little caesars,little caesars,True,12,0,0,2,True,False,False,True,False,0,0,0,False
+17632,ef2b19848863a1d9,2018,2018,True,97,1,0,0,False,True,False,True,False,1,0,0,True
+16676,8004944bbae5fd69,planeta verde,planeta verde,True,50,0,0,2,True,False,False,True,False,0,0,0,False
+22330,6f380718837249ac,justice,justice,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+4973,e603bdccd683e79b,dennis etchison,dennis etchison,True,206,0,0,5,True,False,False,True,False,0,0,0,False
+22992,9cb9dc261f1aed17,get your goose on,get your goose on,True,9,0,0,5,True,False,False,True,False,0,0,0,False
+1960,02586e00b621bfd3,old school,old school,True,24,0,0,0,True,False,False,True,False,0,0,0,False
+5119,f22aec1add2d0cbb,12.846/2013,12.846/2013,True,40,1,0,0,False,True,True,True,False,0,1,0,False
+28610,1eb015c546b9e515,our oceans,our oceans,True,5,0,0,2,True,False,False,True,False,0,0,0,False
+34587,4f80bad7e3a0ea2a,9:30,9:30,True,57,1,0,0,False,True,True,True,False,0,0,1,False
+3092,53155ad87b7753e1,management,management,True,108,2,0,0,False,False,False,True,False,0,0,2,False
+13366,918a230797957adb,no,no,True,93,0,0,0,False,False,False,True,True,0,0,0,False
+27563,6dba7f51a8630830,foral de portimao ,foral de portimao,True,8,0,0,0,True,False,False,True,False,0,0,0,False
+24688,63027356acc13584,stop,stop,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+28511,89b0ef07d0ce08a5,ford,ford,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+11547,13951c501054192f,merry christmas,merry christmas,True,14,0,0,2,True,False,False,True,False,0,0,0,False
+28514,8b544fc96006ce72,sequoia,sequoia,False,0,0,0,0,False,False,False,True,False,0,0,0,False
+31746,27062748b38d96e0,budels,budels,True,47,3,0,0,False,False,False,True,False,1,1,1,False
+25951,d111d447ba534fed,yes,yes,True,30,0,0,0,False,False,False,True,False,0,0,0,False
+19834,978be69b5e5e49d9,15,15,True,17,1,0,0,False,True,False,True,False,1,0,0,True
+20744,14c860788e066fef,answering does not require reading text in the image,answering does not require reading text in the image,True,23,0,0,0,True,False,False,True,False,0,0,0,False
+26176,1b06cb143a8c3338,samsung,samsung,True,11,1,0,0,False,False,False,True,False,0,1,0,False
+13965,0e2801b574523ee1,mr t,mr t,True,27,0,0,0,True,False,False,True,False,0,0,0,False
+21723,49039542b4d292c6,36685,36685,True,6,1,0,0,False,True,False,True,False,1,0,0,True
+25651,054dd4ca2a338f8d,htc,htc,True,9,2,0,0,False,False,False,True,False,0,0,2,False
+2922,442c7313b618bd8e,blue,blue,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+6411,7f9cd9620b72e7e9,finlandia,finlandia,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+4311,b1bb1ccf4b883c66,mars,mars,True,13,2,0,0,False,False,False,True,False,0,1,1,False
+11575,431c9a0556e0133f,saigon,saigon,True,38,2,0,0,False,False,False,True,False,0,1,1,False
+18303,814da080434991e5,10 inches,10 inches,True,16,0,0,1,True,True,False,True,False,0,0,0,False
+13337,8c65a808f9e54dd3,message,message,True,10,2,0,0,False,False,False,True,False,1,0,1,False
+30338,2686608251525a92,prada,prada,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+33327,0afc81e9053d2447,shiraz,shiraz,True,15,1,0,0,False,False,False,True,False,0,0,1,False
+10441,10830e94d5ec6338,100,100,True,46,0,2,0,False,True,False,True,False,0,0,0,False
+32693,fa31ee207a01eb72,cren de ape,cren de ape,True,10,0,0,2,True,False,False,True,False,0,0,0,False
+13510,ac4f6dbaa97f8998,yes,yes,True,7,0,0,0,False,False,False,True,False,0,0,0,False
+14,02b2daa20b00f5d3,friendly low fares,friendly low fares,True,9,0,0,3,True,False,False,True,False,0,0,0,False
+18585,a0820a7385c9cc58,fox 20,fox 20,True,53,0,0,4,True,True,False,True,False,0,0,0,False
+32028,5d04e7bf9fb85c4e,maias,maias,True,7,0,0,0,False,False,False,True,False,0,0,0,False
+17700,f7923bbac79e8f7e,marlboro,marlboro,True,21,2,0,0,False,False,False,True,False,2,0,0,False
+22948,9a50a18ba6e263e2,33,33,True,3,1,0,0,False,True,False,True,False,1,0,0,True
+26932,531bccc56c3929cb,dr pepper,dr pepper,True,28,0,0,6,True,False,False,True,False,0,0,0,False
+33642,7bb85671f7ddc75b,set,set,True,34,1,0,0,False,False,False,True,False,1,0,0,True
+22660,85ec59c55a1a601d,30,30,True,11,1,0,0,False,True,False,True,False,1,0,0,True
+32396,b7abca4f66810597,ivan terrible,ivan terrible,True,20,0,0,2,True,False,False,True,False,0,0,0,False
+14652,01e9c22384de31db,no cfcs,no cfcs,True,93,0,0,3,True,False,False,True,False,0,0,0,False
+33969,efb483b7387b1dd1,8,8,True,2,0,0,0,False,True,False,True,False,0,0,0,False
+31334,664382d159a4a270,rock '11,rock '11,True,35,0,0,4,True,True,True,True,False,0,0,0,False
+24376,f8711b2eeecb6c88,ella baker center,ella baker center,True,14,0,0,3,True,False,False,True,False,0,0,0,False
+9479,bc6cb4b11ce7edef,cherry,cherry,True,76,2,0,0,False,False,False,True,False,1,0,1,False
+15534,0e20adbb944c73eb,yes,yes,True,17,0,0,0,False,False,False,True,False,0,0,0,False
+32278,9d31cfc81bc07763,india pale ale,india pale ale,True,20,0,0,3,True,False,False,True,False,0,0,0,False
+33461,83fd682ee62ec71f,tra,tra,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+4123,a3099c4ee5b8cb9b,diary of a wimpy kid,diary of a wimpy kid,True,8,0,0,4,True,False,False,True,False,0,0,0,False
+31,06628eaed257fa24,when,when,True,15,1,0,0,False,False,False,True,False,0,0,1,False
+22521,7c446642a8dc038d,10,10,True,5,2,0,0,False,True,False,True,False,1,0,1,False
+31555,068d34bd37ed316b,norrebros julebryg,norrebros julebryg,True,6,0,0,2,True,False,False,True,False,0,0,0,False
+8147,c9c35b77271a4403,cruise tasik,cruise tasik,True,6,0,0,4,True,False,False,True,False,0,0,0,False
+6442,82362dc48f6b6722,12,12,True,14,0,0,0,False,True,False,True,False,0,0,0,False
+563,c054e47d3810af48,navy,navy,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+16361,5f434ccc05c08751,five alarm funeral,five alarm funeral,True,17,0,0,3,True,False,False,True,False,0,0,0,False
+8547,09853cf916ef5bb5,elizabeth,elizabeth,True,7,0,1,0,False,False,False,True,False,0,0,0,False
+10601,63e31ddab6fa43ac,list maintenance,list maintenance,True,13,0,0,2,True,False,False,True,False,0,0,0,False
+24566,0dca51381271b79b,lynden and south,lynden and south,True,8,0,0,2,True,False,False,True,False,0,0,0,False
+19432,2c06775cf87f852e,00,00,True,5,1,0,0,False,True,False,True,False,1,0,0,True
+10221,d52eb4bd9ad3d739,4,4,True,60,1,0,0,False,True,False,True,False,0,0,1,False
+3960,960723e60d344db6,vikram seth,vikram seth,True,16,0,0,1,True,False,False,True,False,0,0,0,False
+18605,e1fc432e681bc41f,"july 17, 2011","july 17, 2011",True,91,0,0,1,True,True,True,True,False,0,0,0,False
+4992,e717e9b71292a037,hot t shirt,hot t shirt,True,19,0,0,1,True,False,False,True,False,0,0,0,False
+1965,02c331aed99d9664,ghan,ghan,True,8,0,0,0,False,False,False,True,False,0,0,0,False
+27798,ea08c80498694034,trespass,trespass,True,9,0,0,0,False,False,False,True,False,0,0,0,False
+2158,0f6a79a7bae0a864,the versatile man,the versatile man,True,34,0,0,2,True,False,False,True,False,0,0,0,False
+32054,6465e7b8047ab3d0,yes,yes,True,9,0,0,0,False,False,False,True,False,0,0,0,False
+31095,ff72bbf6533ae686,2,2,True,26,2,0,0,False,True,False,True,False,0,0,2,False
+6493,8807028bc72714f0,12/8/2013,12/8/2013,True,2,0,1,0,False,True,True,True,False,0,0,0,False
+24768,d3c475b259c49f5d,stop,stop,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+582,c56698eb4cbe1801,22,22,True,11,0,0,0,False,True,False,True,False,0,0,0,False
+6679,a000f0c51cf2489f,2011,2011,True,1,0,0,0,False,True,False,True,False,0,0,0,False
+1295,0461cddb4f0a6d44,unanswerable,unanswerable,True,24,0,0,0,False,False,False,True,False,0,0,0,False
+6628,989e2b6ec4fe638b,canada,canada,True,19,0,0,0,False,False,False,True,False,0,0,0,False
+4828,da69d03723611327,lonely planet,lonely planet,True,21,0,0,4,True,False,False,True,False,0,0,0,False
+22282,6b320fe2e98e3e54,travis perkins,travis perkins,True,7,0,0,2,True,False,False,True,False,0,0,0,False
+32296,a172a254a04c5fa5,yes,yes,True,9,0,0,0,False,False,False,True,False,0,0,0,False
+19442,2e4137a7899f109e,80,80,True,26,1,0,0,False,True,False,True,False,0,0,1,False
+20690,1179c44ebeb13ce7,36,36,True,3,1,0,0,False,True,False,True,False,0,1,0,False
+1365,0ea8d492d75144e7,72,72,True,40,1,0,0,False,True,False,True,False,0,0,1,False
+14840,5bcbdb5d7d9f5f4a,ceta,ceta,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+13803,e727b20a0a708c61,lg,lg,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+590,c9b129a57d2753ac,87,87,True,1,0,0,0,False,True,False,True,False,0,0,0,False
+32638,eccdf1482f1da455,12,12,True,57,6,0,0,False,True,False,True,False,0,0,6,False
+29417,b19aa6093050e1fd,roman,roman,True,12,0,0,0,False,False,False,True,False,0,0,0,False
+5358,05040557d4d4ef42,smirnoff,smirnoff,True,19,0,0,0,False,False,False,True,False,0,0,0,False
+17098,b4b2c8cb08e17b6d,scotch plaid boards,scotch plaid boards,True,34,0,0,3,True,False,False,True,False,0,0,0,False
+6513,8b4e71098d29ecb1,founders,founders,True,48,7,0,0,False,False,False,True,False,1,0,6,False
+9445,a8d967ae06bb3c20,i rocks,i rocks,True,53,0,0,0,True,False,False,True,False,0,0,0,False
+1227,88a82450030b9906,b,b,True,11,1,0,0,False,False,False,True,False,1,0,0,True
+14297,5559e4adcdc976ad,2007,2007,True,60,1,0,0,False,True,False,True,False,1,0,0,True
+25812,628dda7147d40a4c,select,select,True,30,1,0,0,False,False,False,True,False,0,0,1,False
+23308,b056526408e8575a,answering does not require reading text in the image,answering does not require reading text in the image,True,18,0,0,0,True,False,False,True,False,0,0,0,False
+6108,5c7f7050e696ed6f,bliss,bliss,True,22,4,0,0,False,False,False,True,False,1,0,3,False
+33205,fbccbdfd7efa1291,o,o,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+25240,5e6b39deb8300733,marriott,marriott,True,47,0,0,0,False,False,False,True,False,0,0,0,False
+34601,03b2dbb7dff0e32d,chateau garraud,chateau garraud,True,36,0,0,4,True,False,False,True,False,0,0,0,False
+10083,972f1c2bea6d716a,describe your topic,describe your topic,True,369,0,0,6,True,False,False,True,False,0,0,0,False
+6483,86f4be1d25bac20e,2006,2006,True,52,1,0,0,False,True,False,True,False,1,0,0,True
+33087,e9c3f69e47c8bf80,dodgers,dodgers,True,7,0,0,0,False,False,False,True,False,0,0,0,False
+29128,179e8840e2a1e60c,4,4,True,23,2,0,0,False,True,False,True,False,2,0,0,False
+14313,6712a67bb07fb029,hp,hp,True,5,2,0,0,False,False,False,True,False,0,0,2,False
+10244,dd16729f53bb8114,acer,acer,True,47,3,0,0,False,False,False,True,False,0,0,3,False
+28604,1a681a5267412884,yes,yes,True,47,0,0,0,False,False,False,True,False,0,0,0,False
+15339,00b379d451531010,julianne moore,julianne moore,True,115,0,0,3,True,False,False,True,False,0,0,0,False
+33397,321502988293258a,titanic,titanic,True,11,2,0,0,False,False,False,True,False,0,0,2,False
+10566,4ddd53485a1b0c32,89,89,True,197,0,0,0,False,True,False,True,False,0,0,0,False
+6205,6644af687427c2c5,minnesota,minnesota,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+735,fee77bcf28b0eb5b,unanswerable,unanswerable,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+24569,0e2ca97c3f90fe4c,bush,bush,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+9144,0efb0ebc609044dc,ap2,ap2,True,90,1,0,0,False,True,False,True,False,0,0,1,False
+9391,8d1b2d7ae19bb581,wasd,wasd,True,63,0,0,0,False,False,False,True,False,0,0,0,False
+28222,00a8d9ab7c3b9c0e,outlet,outlet,True,19,1,0,0,False,False,False,True,False,0,1,0,False
+32007,5a9be206764084b0,rum,rum,True,62,2,0,0,False,False,False,True,False,0,0,2,False
+32557,dc3f97ebfcfd64b3,moet & chandon,moet & chandon,True,38,0,0,0,True,False,True,True,False,0,0,0,False
+3725,851f90f03db41b7e,kalachakra tantra,kalachakra tantra,True,17,0,0,2,True,False,False,True,False,0,0,0,False
+19667,66fa3aa55062c304,9,9,True,7,2,0,0,False,True,False,True,False,0,1,1,False
+23597,c134cbbeb23c9335,20,20,True,3,1,0,0,False,True,False,True,False,1,0,0,True
+629,d57739698b8e47da,the flying,the flying,True,7,0,0,2,True,False,False,True,False,0,0,0,False
+21334,33591fdc5f7f2644,td bank,td bank,True,16,0,0,2,True,False,False,True,False,0,0,0,False
+19784,88f9c50152f538ef,hero,hero,True,7,3,0,0,False,False,False,True,False,1,0,2,False
+7940,3efe8ae0a8c64c63,greenpeace,greenpeace,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+20783,16e5d7dceee8900d,gas,gas,True,7,1,0,0,False,False,False,True,False,0,0,1,False
+8512,02b737933a18bca9,2,2,True,2,1,0,0,False,True,False,True,False,1,0,0,True
+2649,30caa2f32bd5bf18,the card,the card,True,295,0,0,28,True,False,False,True,False,0,0,0,False
+21340,33df74a6450c3509,29,29,True,13,1,0,0,False,True,False,True,False,0,1,0,False
+3731,85743bcea22877d9,shakespeare,shakespeare,True,56,0,0,0,False,False,False,True,False,0,0,0,False
+28075,0b1c3635b313eba6,ram 150,ram 150,True,4,0,0,2,True,True,False,True,False,0,0,0,False
+28781,80b4244d6c1ee50e,grouse,grouse,True,0,0,0,0,False,False,False,True,False,0,0,0,False
+24127,e7b147e7009b175e,colon,colon,True,11,0,0,0,False,False,False,True,False,0,0,0,False
+9002,d84aa81ce7142b3f,50,50,True,2,1,0,0,False,True,False,True,False,0,1,0,False
+18561,8049a614132d818a,senators,senators,True,88,5,0,0,False,False,False,True,False,0,0,5,False
+32767,ce3038ffde876de5,o'fallon,o'fallon,True,14,0,1,0,False,False,True,True,False,0,0,0,False
+28008,033cd5edd0a24ab7,paty arrendadora,paty arrendadora,True,32,0,0,1,True,False,False,True,False,0,0,0,False
+33248,13bd80d9fe455b9b,gi&di,gi&di,True,6,1,0,0,False,False,True,True,False,0,1,0,False
+29356,8a46412d69ce7b18,9:58,9:58,True,18,0,0,0,False,True,True,True,False,0,0,0,False
+7043,ca13b7ef3db12c13,urban,urban,True,26,1,0,0,False,False,False,True,False,0,1,0,False
+34170,18950ff3ca7e943f,yes,yes,True,66,0,0,0,False,False,False,True,False,0,0,0,False
+20310,011d91b451c274fb,dodgers,dodgers,True,56,0,0,0,False,False,False,True,False,0,0,0,False
+14228,230c50f5e12533a8,microsoft,microsoft,True,18,1,0,0,False,False,False,True,False,0,0,1,False
+32786,b7e9e8e51b85e7fe,mango,mango,True,9,1,0,0,False,False,False,True,False,1,0,0,True
+12273,9fa52bb96054d04e,power pet,power pet,True,4,0,0,2,True,False,False,True,False,0,0,0,False
+34401,a96694e5071791c4,answering does not require reading text in the image,answering does not require reading text in the image,True,31,0,0,2,True,False,False,True,False,0,0,0,False
+34272,86583c106e2fe468,no,no,True,22,0,0,0,False,False,False,True,False,0,0,0,False
+31476,fefaf3af54f6129f,quality branding,quality branding,True,74,0,0,2,True,False,False,True,False,0,0,0,False
+31044,f453ee6452d2875d,1117,1117,True,5,1,0,0,False,True,False,True,False,0,0,1,False
+30914,cff24affcbae2175,limited,limited,True,36,2,0,0,False,False,False,True,False,0,1,1,False
+210,4c55e0862b46d0d0,10,10,True,56,4,0,0,False,True,False,True,False,0,0,4,False
+4861,ddd4c7da227af236,sydney,sydney,True,15,1,0,0,False,False,False,True,False,0,0,1,False
+6748,a84d51c000f1b63f,hot cake,hot cake,True,7,0,0,2,True,False,False,True,False,0,0,0,False
+17648,f169c0e04423355e,fuera artistas del barrio,fuera artistas del barrio,True,4,0,0,4,True,False,False,True,False,0,0,0,False
+13247,7a30892d99ebaf5d,htc,htc,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+31251,2886d0067406fb97,professor,professor,True,184,0,0,0,False,False,False,True,False,0,0,0,False
+29729,5f0636d4c0e3bf53,cub,cub,True,12,2,0,0,False,False,False,True,False,1,0,1,False
+25353,887a9467606b8ff8,b577 agn,b577 agn,True,32,0,0,2,True,True,False,True,False,0,0,0,False
+18780,36d8f0024be1a1a0,cedaw,cedaw,True,52,2,0,0,False,False,False,True,False,0,0,2,False
+23117,a48f5306fbf25e87,ramos,ramos,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+13894,f6c7956d17c78d08,stiff,stiff,True,22,0,0,0,False,False,False,True,False,0,0,0,False
+20718,12e6ffc26e9ba34d,mouse circuit,mouse circuit,True,5,0,0,2,True,False,False,True,False,0,0,0,False
+12536,b207e125798ded4d,door,door,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+2261,15feb4a3cded9371,12,12,True,481,1,0,0,False,True,False,True,False,0,0,1,False
+29831,c63f63bbb17d640d,toronto pearson,toronto pearson,True,19,0,0,4,True,False,False,True,False,0,0,0,False
+15821,28246b0c4bd8daca,peace,peace,True,11,2,0,0,False,False,False,True,False,0,0,2,False
+33831,5d35b91f9c66868f,video,video,True,13,0,0,0,False,False,False,True,False,0,0,0,False
+16101,45d1031388f837ee,chet,chet,True,16,1,0,0,False,False,False,True,False,0,0,1,False
+7709,a1346c793d0805ec,27,27,True,6,1,0,0,False,True,False,True,False,0,1,0,False
+33957,03c89ec516ce7287,at&t,at&t,True,5,1,0,0,False,False,True,True,False,1,0,0,True
+29299,6bb204b71c626adc,2012,2012,True,14,0,0,0,False,True,False,True,False,0,0,0,False
+4968,e57a3a10a1aa229a,erotic spirit,erotic spirit,True,23,0,0,1,True,False,False,True,False,0,0,0,False
+31625,12893765d29cdbfb,2005,2005,True,30,1,0,0,False,True,False,True,False,1,0,0,True
+9195,24b2cf4cda57bb76,ctrl,ctrl,True,5,1,0,0,False,False,False,True,False,0,1,0,False
+22895,9668bb395cc82ebd,joe bielawa,joe bielawa,True,6,0,0,1,True,False,False,True,False,0,0,0,False
+20380,024d939917989017,lugo,lugo,True,9,0,0,0,False,False,False,True,False,0,0,0,False
+20620,0dbde9f73226f797,67 1993,67 1993,True,6,0,0,0,True,True,False,True,False,0,0,0,False
+9039,e66bc25860828fc2,2012,2012,True,70,3,0,0,False,True,False,True,False,1,0,2,False
+3582,7a2ac4bf314e8cc5,basic bug activity chart,basic bug activity chart,True,914,0,0,18,True,False,False,True,False,0,0,0,False
+34343,15c0c808d5505a7d,no,no,True,12,0,0,0,False,False,False,True,True,0,0,0,False
+16576,77bc3ecd9328a3b5,money,money,True,168,2,0,0,False,False,False,True,False,1,0,1,False
+18924,79385b4ed8419a35,unanswerable,unanswerable,True,56,0,0,0,False,False,False,True,False,0,0,0,False
+34517,007d8de02b273320,yes,yes,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+29367,95d7cdfc20fb21af,while ye have light believe,while ye have light believe,True,34,0,0,6,True,False,False,True,False,0,0,0,False
+1641,892a227d1679d719,yes,yes,True,12,0,0,0,False,False,False,True,False,0,0,0,False
+5791,36cf3cd4cc9def24,851,851,True,6,0,2,0,False,True,False,True,False,0,0,0,False
+15284,d7e3423031c68550,cemetery and memorial register,cemetery and memorial register,True,4,0,0,4,True,False,False,True,False,0,0,0,False
+3634,7e427e252c212439,superiori,superiori,True,38,0,1,0,False,False,False,True,False,0,0,0,False
+2912,433d6d4a90ddd727,unanswerable,unanswerable,True,16,0,0,0,False,False,False,True,False,0,0,0,False
+24219,ee88dfabf2ae25cf,red,red,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+13263,7ca5b8dbd02e0621,johannesburg,johannesburg,True,14,1,0,0,False,False,False,True,False,0,0,1,False
+14287,513dfe72af27ac03,return,return,True,139,1,0,0,False,False,False,True,False,0,0,1,False
+10890,fb7c7fa441f89597,pantone,pantone,True,81,0,19,0,False,False,False,True,False,0,0,0,False
+21341,33e43d4084ada040,jako,jako,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+30108,0d7f8d8c9347b071,rolex,rolex,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+23930,d63e7b43b068df87,g,g,True,5,1,0,0,False,False,False,True,False,0,1,0,False
+26498,90a49373d32431fe,86-571-85800888,86-571-85800888,True,5,0,1,0,False,True,True,True,False,0,0,0,False
+20781,16cf452eee65ddd0,sf,sf,True,4,1,0,0,False,False,False,True,False,0,1,0,False
+33611,7e2e4c62f0712d78,sanpellegrino,sanpellegrino,True,31,1,0,0,False,False,False,True,False,0,1,0,False
+17045,ad766c949c51dc38,m k t,m k t,True,6,0,0,0,True,False,False,True,False,0,0,0,False
+30609,757347637fa4377a,speak now,speak now,True,27,0,0,4,True,False,False,True,False,0,0,0,False
+30323,23dd8c17caecdb3c,tissot,tissot,True,24,1,0,0,False,False,False,True,False,1,0,0,True
+20115,e7cb8245b2f2e8d5,yes,yes,True,13,0,0,0,False,False,False,True,False,0,0,0,False
+21894,53acadec98b37d27,padres,padres,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+21945,5774892a996a86e4,1976,1976,True,2,1,0,0,False,True,False,True,False,0,1,0,False
+580,c4dee4e9d981fa1c,wh725,wh725,True,5,1,0,0,False,True,False,True,False,0,1,0,False
+26275,351a2d5749219403,answering does not require reading text in the image,answering does not require reading text in the image,True,18,0,0,0,True,False,False,True,False,0,0,0,False
+30633,7bbabd81de2841d4,caoutchouc,caoutchouc,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+8501,f8574802017f1d1a,error,error,True,20,1,0,0,False,False,False,True,False,1,0,0,True
+24021,dc87948cbcac2430,55,55,True,4,1,0,0,False,True,False,True,False,0,1,0,False
+34545,a37e1fb026b80a6d,ror,ror,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+9729,15e8addeb07235ce,samsung,samsung,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+31927,4b64cb60c6a3d44a,cult,cult,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+8912,a57b7df1b4e0d714,2001,2001,True,119,1,0,0,False,True,False,True,False,0,1,0,False
+11165,27f012ead792d9f8,starbucks,starbucks,True,121,2,0,0,False,False,False,True,False,0,0,2,False
+15934,32cba2913249f99a,november 22,november 22,True,28,0,0,1,True,True,False,True,False,0,0,0,False
+31428,d01d23db738218ca,institutional ethics,institutional ethics,True,121,0,0,3,True,False,False,True,False,0,0,0,False
+6073,579169e9003c69cc,4,4,True,90,0,1,0,False,True,False,True,False,0,0,0,False
+28337,0e617f1eb453ebfe,american samoa,american samoa,False,0,0,0,0,True,False,False,True,False,0,0,0,False
+26665,e300498dcf2677ca,lg,lg,True,7,4,0,0,False,False,False,True,False,1,0,3,False
+30809,b2c238237f83a4aa,budweiser,budweiser,True,2,0,0,0,False,False,False,True,False,0,0,0,False
+29765,81478273f967ea73,caribbean,caribbean,True,6,1,0,0,False,False,False,True,False,1,0,0,True
+28680,3d06c120d1507e4c,best,best,True,12,1,0,0,False,False,False,True,False,1,0,0,True
+4461,be65da639971a443,the lives of the noble grecians and romanes compared,the lives of the noble grecians and romanes compared,True,68,0,0,13,True,False,False,True,False,0,0,0,False
+12095,5e40cdc400798d34,5,5,True,18,2,0,0,False,True,False,True,False,0,2,0,False
+17394,d47206c68aafd3f8,athlete,athlete,True,11,1,0,0,False,False,False,True,False,1,0,0,True
+4926,e1ec5278e8637fde,catherine dorchety,catherine dorchety,True,48,0,0,2,True,False,False,True,False,0,0,0,False
+21554,3ee18a1192f1b238,te,te,True,18,0,0,0,False,False,False,True,False,0,0,0,False
+16905,9ad97f6c536a55a7,science,science,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+26103,0a1312ef780d8d53,flash 8,flash 8,True,14,0,0,1,True,True,False,True,True,0,0,0,False
+4446,bce82cc3216fe26e,no more heroes,no more heroes,True,33,0,0,3,True,False,False,True,False,0,0,0,False
+20868,1b4cb69a10751a5e,littering alchocol,littering alchocol,True,19,0,0,2,True,False,False,True,False,0,0,0,False
+23655,c3fd5845152320be,bulls,bulls,True,13,1,0,0,False,False,False,True,False,0,1,0,False
+30564,6598b3b3b68fe255,1:54,1:54,True,23,0,0,0,False,True,True,True,False,0,0,0,False
+34402,049d516ccb244077,ag,ag,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+25138,3937d5b07026ab3b,only,only,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+22886,959d30e3cd5b6dbc,starbucks,starbucks,True,3,1,0,0,False,False,False,True,False,0,1,0,False
+20329,0188e73e3478081a,propartnersholding,propartnersholding,True,26,1,0,0,False,False,False,True,False,0,1,0,False
+157,3b2c78483931abb6,royal air force,royal air force,True,5,0,0,3,True,False,False,True,False,0,0,0,False
+9439,a56aa96c2892c2cc,maxdata,maxdata,True,1,1,0,0,False,False,False,True,True,1,0,0,False
+18145,00a698ae7a2bb13d,31 03 2015,31 03 2015,True,3,0,0,3,True,True,False,True,False,0,0,0,False
+22157,63502ab317f36c35,oklahoma,oklahoma,True,33,0,0,0,False,False,False,True,False,0,0,0,False
+2510,288e00334240e2a1,the dark tower,the dark tower,True,117,0,0,34,True,False,False,True,False,0,0,0,False
+18090,b38cdb7ae9b41000,hp 20b business consultant,hp 20b business consultant,True,73,0,0,5,True,True,False,True,False,0,0,0,False
+11726,20c7547fcd7fe73d,curl shaping gel,curl shaping gel,True,86,0,0,8,True,False,False,True,False,0,0,0,False
+14544,9a2995b19093ae77,616 02260,616 02260,True,37,0,0,4,True,True,False,True,False,0,0,0,False
+5919,469d85f7b2c664d6,yes,yes,True,8,0,0,0,False,False,False,True,False,0,0,0,False
+13485,a70d2315f09fd75c,ipray iii lite,ipray iii lite,True,27,0,0,3,True,False,False,True,False,0,0,0,False
+34359,b37889a9d8177d21,answering does not require reading text in the image,answering does not require reading text in the image,True,5,0,0,0,True,False,False,True,False,0,0,0,False
+28188,469acfb4e587bdcd,unanswerable,unanswerable,True,2,0,0,0,False,False,False,True,False,0,0,0,False
+2282,17ac2a9e5fd7fb83,wikipedia,wikipedia,True,23,0,0,0,False,False,False,True,False,0,0,0,False
+26828,271d9974787b36e8,chino,chino,True,12,0,0,0,False,False,False,True,False,0,0,0,False
+32189,888310d94f0306a7,2005,2005,True,15,2,0,0,False,True,False,True,False,0,0,2,False
+23047,a0bf065c5cbeae4a,t,t,True,2,2,0,0,False,False,False,True,False,1,0,1,False
+1959,02572870e212d14b,34,34,True,15,0,0,0,False,True,False,True,False,0,0,0,False
+30982,e29bb77240db700e,munchies,munchies,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+4885,df7fabf394582ee4,united states,united states,True,229,0,0,4,True,False,False,True,False,0,0,0,False
+33715,83f2ab2a212bf931,international 975 ld,international 975 ld,True,14,0,0,3,True,True,False,True,False,0,0,0,False
+18623,01623d6727ca5ec4,walmart,walmart,True,46,1,0,0,False,False,False,True,False,0,0,1,False
+16851,9630c2eca8e07485,yes,yes,True,36,0,0,0,False,False,False,True,False,0,0,0,False
+21678,45574ae907a30c35,p,p,True,4,1,0,0,False,False,False,True,False,0,1,0,False
+21084,26bc06310ca77c7a,seattle,seattle,True,10,1,0,0,False,False,False,True,False,1,0,0,True
+21963,582303bf67443a70,36,36,True,5,1,0,0,False,True,False,True,False,1,0,0,True
+32101,72b49f8ba04ed2ce,dr clark stanford,dr clark stanford,True,3,0,0,3,True,False,False,True,False,0,0,0,False
+2429,23359777b944d831,440 yen,440 yen,True,10,0,0,2,True,True,False,True,False,0,0,0,False
+23391,b55a7aef5c4e8219,rodriguez,rodriguez,True,2,1,0,0,False,False,False,True,False,0,1,0,False
+18369,dc8a647fa784f8cd,2003,2003,True,6,1,0,0,False,True,False,True,False,1,0,0,True
+29355,8a2a1b78079ebf77,v,v,True,12,1,0,0,False,False,False,True,False,0,0,1,False
+3820,8be7ba21744cff2e,wilder kaiser,wilder kaiser,True,55,0,0,2,True,False,False,True,False,0,0,0,False
+5206,fa56195f337208b9,macworld,macworld,True,136,0,0,0,False,False,False,True,False,0,0,0,False
+24559,0ad753ceffa31ebd,yes,yes,True,13,0,0,0,False,False,False,True,False,0,0,0,False
+4391,b87b771e910eed27,businesses,businesses,True,219,0,0,0,False,False,False,True,False,0,0,0,False
+27279,6248e31cc896558e,24 100,24 100,True,10,0,0,1,True,True,False,True,False,0,0,0,False
+33189,e25ea55fbf8d8f2e,usc,usc,True,2,1,0,0,False,False,False,True,False,0,1,0,False
+28371,1772ab3c3bdd29b2,wf26va,wf26va,True,6,1,0,0,False,True,False,True,False,1,0,0,True
+26337,4d49acd37e05ddfe,the green room,the green room,True,95,0,0,4,True,False,False,True,False,0,0,0,False
+20385,027b733adc59cb1a,snappers,snappers,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+2309,19693f112a4fe8d7,limits,limits,True,62,1,0,0,False,False,False,True,False,1,0,0,True
+212,4cd8d006d1aaabb8,america,america,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+18395,fbaf75a80657d036,15,15,True,5,0,0,0,False,True,False,True,False,0,0,0,False
+23556,bf056a42932808a1,5,5,True,39,1,0,0,False,True,False,True,False,1,0,0,True
+4585,c89c480d060c2742,john ruskin,john ruskin,True,18,0,0,2,True,False,False,True,False,0,0,0,False
+27439,229e83f5048cccf8,flagger,flagger,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+18721,1b12d658fd88c5b8,viridiana,viridiana,True,3,0,1,0,False,False,False,True,False,0,0,0,False
+9702,0eca2a77851ee154,10:37,10:37,True,24,1,0,0,False,True,True,True,False,0,1,0,False
+18455,061c4ad060db05ca,dilshan,dilshan,True,38,1,0,0,False,False,False,True,False,1,0,0,True
+25532,d1037638d96a3764,mytaxi,mytaxi,True,13,1,0,0,False,False,False,True,False,1,0,0,True
+770,01575cc367b8aa17,us marines,us marines,True,22,0,0,3,True,False,False,True,False,0,0,0,False
+11964,382301327abb25da,tasty boy,tasty boy,True,29,0,0,2,True,False,False,True,False,0,0,0,False
+12357,bb0925cc62659343,design transforms innovation inspires,design transforms innovation inspires,True,8,0,0,2,True,False,False,True,False,0,0,0,False
+26037,01209963ab93abd9,virginia,virginia,True,3,1,0,0,False,False,False,True,False,1,0,0,True
+3913,92b6047b0dfd7637,november 7 2006,november 7 2006,True,66,0,0,2,True,True,False,True,False,0,0,0,False
+13973,11f5905e069fc75e,nagari,nagari,True,33,2,0,0,False,False,False,True,False,0,1,1,False
+22349,7067be07c5e0c614,monteith's,monteith's,True,15,1,0,0,False,False,True,True,True,1,0,0,False
+30314,23619de08233b4c6,tag heuer,tag heuer,True,63,0,0,4,True,False,False,True,False,0,0,0,False
+11716,0929f6464d011603,act,act,True,1,1,0,0,False,False,False,True,False,0,0,1,False
+7151,de226356863dc025,unanswerable,unanswerable,True,176,0,0,0,False,False,False,True,False,0,0,0,False
+16060,42132546ea298db4,defiance,defiance,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+28022,04227bf3dded146f,dodge motor home,dodge motor home,True,258,0,0,11,True,False,False,True,False,0,0,0,False
+33824,55d81861a48792b8,5,5,True,9,1,0,0,False,True,False,True,False,1,0,0,True
+16992,a77d35aeb88b6051,nonagon,nonagon,True,11,1,0,0,False,False,False,True,False,0,1,0,False
+23984,d9bd1f5c1d23a1b6,378,378,True,2,1,0,0,False,True,False,True,False,1,0,0,True
+33539,a1f536d72d518cae,stop,stop,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+24673,578a0e1a3660985e,stop,stop,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+943,9f192148d9db7898,uss franklin,uss franklin,True,4,0,0,2,True,False,False,True,False,0,0,0,False
+32095,70fde7abab86113c,goats do roam,goats do roam,True,3,0,0,2,True,False,False,True,False,0,0,0,False
+28385,1d46a4678de640c1,virginia,virginia,True,7,1,0,0,False,False,False,True,False,0,0,1,False
+31718,23df81c12e4a41aa,2008,2008,True,7,1,0,0,False,True,False,True,False,1,0,0,True
+11642,c274ac0f21abefc8,cw,cw,True,4,0,1,0,False,False,False,True,False,0,0,0,False
+30146,100df65d0b62c99f,3:00,3:00,True,17,0,0,0,False,True,True,True,False,0,0,0,False
+19630,6050e6b39e078afe,maine,maine,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+33271,764c1ce02487d51b,2,2,True,3,1,0,0,False,True,False,True,False,1,0,0,True
+26611,c5e2771d5a3e7cdd,coca cola,coca cola,True,12,0,0,0,True,False,False,True,False,0,0,0,False
+22747,8c3aca5f7035cf53,86,86,True,11,1,0,0,False,True,False,True,False,1,0,0,True
+29959,05189c0ddf2b5e94,1,1,True,3,0,0,0,False,True,False,True,False,0,0,0,False
+1331,07df8b25084e383e,727.861.2277,727.861.2277,True,22,1,0,0,False,True,True,True,False,1,0,0,True
+13684,d00ac9188447ad4d,18:05,18:05,True,45,1,0,0,False,True,True,True,False,1,0,0,True
+33221,bad2af06b5037a56,falcons,falcons,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+21216,2d7f9a78a3bee2f8,gap,gap,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+4067,9f457ea476b87277,27 may 2009,27 may 2009,True,12,0,0,3,True,True,False,True,False,0,0,0,False
+16442,6952382dc09a1bf5,yes,yes,True,8,0,0,0,False,False,False,True,False,0,0,0,False
+34416,85627584464eaf74,red sox,red sox,True,15,0,0,2,True,False,False,True,False,0,0,0,False
+650,db12aa122717bf84,194,194,True,5,1,0,0,False,True,False,True,False,0,0,1,False
+9856,44481f5fcfc31b11,no,no,True,27,0,0,0,False,False,False,True,False,0,0,0,False
+6674,9f14c8846cbddc5f,izal,izal,True,35,3,0,0,False,False,False,True,False,0,1,2,False
+30571,673a93de54743c8f,avenue of the arts & south end,avenue of the arts & south end,True,30,0,0,12,True,False,True,True,False,0,0,0,False
+6390,7e0b5fa8775f9223,yes,yes,True,19,0,0,0,False,False,False,True,False,0,0,0,False
+12550,024ec4982caa140d,4,4,True,88,1,0,0,False,True,False,True,False,0,0,1,False
+2733,37c7140637197d4e,made in china,made in china,True,32,0,0,3,True,False,False,True,False,0,0,0,False
+19478,36b75d16e1570cf8,pepsi,pepsi,True,20,2,0,0,False,False,False,True,False,1,0,1,False
+16619,7b5b5df155708851,5 pm,5 pm,True,43,0,0,0,True,True,False,True,False,0,0,0,False
+14753,178baec6f467c5f9,pour homme,pour homme,True,9,0,0,2,True,False,False,True,False,0,0,0,False
+8360,0479fc1e2ed29881,st stephens,st stephens,True,17,0,0,2,True,False,False,True,False,0,0,0,False
+7016,c68e6a72584e4641,futbol,futbol,True,7,0,0,0,False,False,False,True,False,0,0,0,False
+3306,6181b8b2b7c4c280,beatles,beatles,True,125,2,0,0,False,False,False,True,False,1,0,1,False
+8753,4ebf1e5bca3d1c15,10,10,True,52,2,0,0,False,True,False,True,False,0,0,2,False
+4866,de43eecf3230c1a6,shining ever brighter till the full light of day,shining ever brighter till the full light of day,True,366,0,0,29,True,False,False,True,False,0,0,0,False
+1250,006c36098228cd2c,2250,2250,True,16,1,0,0,False,True,False,True,False,1,0,0,True
+13721,d6e5074ac782ed4f,hp,hp,True,108,6,0,0,False,False,False,True,False,0,0,6,False
+21981,58e2b9a9c793b57a,19,19,True,18,1,0,0,False,True,False,True,False,1,0,0,True
+12369,beda46bfe4e5c63d,yes,yes,True,4,0,0,0,False,False,False,True,False,0,0,0,False
+13488,a7aa0a74171cf149,12:55,12:55,True,20,1,0,0,False,True,True,True,False,1,0,0,True
+10783,b5c44133e74c16ef,pharmacy,pharmacy,True,6,0,1,0,False,False,False,True,False,0,0,0,False
+9079,0283794849207391,acer,acer,True,124,1,0,0,False,False,False,True,False,1,0,0,True
+6145,5fc7dd2ca1ec2667,sagres,sagres,True,48,2,0,0,False,False,False,True,False,2,0,0,False
+25680,0fa8c2a7db421962,7,7,True,36,1,0,0,False,True,False,True,False,0,1,0,False
+12236,90d6309ed846aea1,bakery,bakery,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+17333,ce6bee088c3052d2,95,95,True,13,2,0,0,False,True,False,True,False,0,1,1,False
+34206,ac8b57a976681a1e,key,key,True,19,1,0,0,False,False,False,True,False,1,0,0,True
+34102,f9330a028e7acd2c,post,post,True,19,1,0,0,False,False,False,True,False,0,1,0,False
+10275,e89c12f7409241bd,20,20,True,28,0,0,0,False,True,False,True,False,0,0,0,False
+30333,255e6c3b35dbf0ed,lukia,lukia,True,17,0,0,0,False,False,False,True,False,0,0,0,False
+677,e5e95fefd08409bf,nec,nec,True,5,1,0,0,False,False,False,True,False,1,0,0,True
+15993,3b0d2862dcfef18e,www.sana-vita.nl,www.sana-vita.nl,True,66,1,0,0,False,False,True,True,False,1,0,0,True
+26862,36b2d5d9781ee285,yes,yes,True,5,0,0,0,False,False,False,True,False,0,0,0,False
+8529,04f7e547e9b446c6,united states of america,united states of america,True,12,0,0,4,True,False,False,True,False,0,0,0,False
+19348,14e4b0653c61eec1,hanes,hanes,True,17,2,0,0,False,False,False,True,False,1,0,1,False
+18374,dd32cae94a4253b3,10,10,True,6,1,0,0,False,True,False,True,False,1,0,0,True
+9633,01f6d2518e30b02a,new visitor,new visitor,True,8,0,0,1,True,False,False,True,False,0,0,0,False
+19660,663df6a139efca6e,27,27,True,11,1,0,0,False,True,False,True,False,1,0,0,True
+27728,bdddf866b6d84bf0,unanswerable,unanswerable,True,13,0,0,0,False,False,False,True,False,0,0,0,False
+19581,5297cdaf3ad33fa7,14,14,True,3,1,0,0,False,True,False,True,False,0,1,0,False
+17325,cd83b6c8254e0f7b,hamburger hill,hamburger hill,True,204,0,0,5,True,False,False,True,True,0,0,0,False
+13917,fb8e4eae0434ff7e,evercross,evercross,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+11765,007ac6a42d3b93e5,glen echo pottery,glen echo pottery,True,3,0,0,3,True,False,False,True,False,0,0,0,False
+10415,0aa95f0593192820,akihabara,akihabara,True,14,1,0,0,False,False,False,True,False,1,0,0,True
+5508,189fa47689f9d7d8,bier,bier,True,11,2,0,0,False,False,False,True,False,2,0,0,False
+12858,2fe38b4ded6b2639,"this page is reserved for official observations, if any/","this page is reserved for official observations, if any/",True,20,0,0,10,True,False,True,True,False,0,0,0,False
+18677,0f00777074e74a49,paillet,paillet,True,10,0,0,0,False,False,False,True,False,0,0,0,False
+16873,9861d944d6b4e097,at your house,at your house,True,123,0,0,3,True,False,False,True,False,0,0,0,False
+28124,21a759a85cdb3fd0,northern,northern,True,3,1,0,0,False,False,False,True,False,0,1,0,False
+28435,39cade80422e9305,toyota prius,toyota prius,True,20,0,0,2,True,False,False,True,False,0,0,0,False
+22371,71f1394953b4b028,chicago,chicago,True,9,0,1,0,False,False,False,True,False,0,0,0,False
+28749,6068f8e373be309c,m2500,m2500,True,7,1,0,0,False,True,False,True,False,1,0,0,True
+10718,936265ee534bdf7b,story,story,True,2,1,0,0,False,False,False,True,False,0,1,0,False
+13710,d594bb2f891fa7ea,help,help,True,49,1,0,0,False,False,False,True,False,0,0,1,False
+31190,108ad1af45a36315,unanswerable,unanswerable,True,8,0,0,0,False,False,False,True,False,0,0,0,False
+1831,dcf0e3d0b4b8fa63,south shore,south shore,True,3,0,0,2,True,False,False,True,False,0,0,0,False
+16687,80ac5931a97b2c32,invaders from mars,invaders from mars,True,38,0,0,3,True,False,False,True,False,0,0,0,False
+8969,c0c46a08a5310336,10,10,True,14,1,0,0,False,True,False,True,False,1,0,0,True
+27711,b687414cac351b9b,stop,stop,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+7209,e6493e72bbbf08e2,1995,1995,True,9,1,0,0,False,True,False,True,False,0,1,0,False
+566,c16cb4323816544a,coopertires,coopertires,True,14,1,0,0,False,False,False,True,False,1,0,0,True
+2273,16726398396d7cba,new yorker,new yorker,True,20,0,0,2,True,False,False,True,False,0,0,0,False
+2559,2b076dc7d4d4772b,robert s baker and james sexton ,robert s baker and james sexton,True,17,0,0,5,True,False,False,True,False,0,0,0,False
+22613,815d5b4e63c6d975,wilson,wilson,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+21988,59062f5102964b77,chile,chile,True,18,1,0,0,False,False,False,True,False,1,0,0,True
+3864,8f17d7950dd4e4c3,mozart,mozart,True,28,1,0,0,False,False,False,True,False,1,0,0,True
+31204,146a49fd48b21c40,867 5309,867 5309,True,55,0,0,0,True,True,False,True,False,0,0,0,False
+14761,1d26c924456461de,27.99,27.99,True,26,0,1,0,False,True,True,True,False,0,0,0,False
+23478,ba0579b02995d85c,2,2,True,12,1,0,0,False,True,False,True,False,0,1,0,False
+28628,27f08a600a4da8b9,yellow,yellow,True,14,0,0,0,False,False,False,True,False,0,0,0,False
+18217,1e974a26a7699e2c,mech9.com,mech9.com,True,25,1,0,0,False,True,True,True,False,0,1,0,False
+26332,4b0f8d53b06f91e4,#wvp14,#wvp14,True,15,1,0,0,False,True,True,True,False,1,0,0,True
+21139,29ccb6a606b32ca6,cpp,cpp,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+2344,1c12e807f50a5df9,demonized,demonized,True,233,2,0,0,False,False,False,True,False,1,0,1,False
+3155,57fee25061cf61fe,answering does not require reading text in the image,answering does not require reading text in the image,True,103,0,0,0,True,False,False,True,False,0,0,0,False
+9596,f6a8e943180c8ec0,insert,insert,True,21,1,0,0,False,False,False,True,False,0,0,1,False
+428,97714718b509a758,unanswerable,unanswerable,True,14,0,0,0,False,False,False,True,False,0,0,0,False
+29150,1d437a138c383045,whoville,whoville,True,95,1,0,0,False,False,False,True,False,0,0,1,False
+20835,19d5a33b42824c87,yes,yes,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+34549,23f680dc4ed7729d,zone,zone,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+33429,9aae5672d3f4f1c7,a harvest/hbj book,a harvest/hbj book,True,6,0,0,2,True,False,True,True,False,0,0,0,False
+10439,104d0de719c2d6ce,2.19,2.19,True,62,0,0,0,False,True,True,True,False,0,0,0,False
+8645,1823d24b8e752422,1892,1892,True,30,1,0,0,False,True,False,True,False,1,0,0,True
+8472,93bb45ee02ace1ba,4,4,True,14,1,0,0,False,True,False,True,False,0,1,0,False
+435,9915c86e1a9bc41b,09,09,True,5,1,0,0,False,True,False,True,False,1,0,0,True
+11208,3d786d2a0419ad48,unanswerable,unanswerable,True,51,0,0,0,False,False,False,True,False,0,0,0,False
+18281,6890262a8a37e13b,unanswerable,unanswerable,True,13,0,0,0,False,False,False,True,False,0,0,0,False
+5060,ec8710dc69a65aa8,69,69,True,9,0,0,0,False,True,False,True,False,0,0,0,False
+8254,014e3af6657e6531,ai26 epa,ai26 epa,True,14,0,0,1,True,True,False,True,False,0,0,0,False
+16062,4282b101d2690f61,george bray,george bray,True,28,0,0,2,True,False,False,True,False,0,0,0,False
+29809,b69ee530fde82cf7,dog waste,dog waste,True,3,0,0,2,True,False,False,True,False,0,0,0,False
+15880,2ed0340dbfec6193,fare,fare,True,167,2,0,0,False,False,False,True,False,0,0,2,False
+23971,d9098683f86cfd44,galaxy,galaxy,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+8628,13382b7bfc8f7d33,1918,1918,True,6,1,0,0,False,True,False,True,False,1,0,0,True
+15017,323f42c413726877,250,250,True,10,1,0,0,False,True,False,True,False,0,1,0,False
+14505,48a2ea825e3a5247,meter,meter,True,24,2,0,0,False,False,False,True,False,1,0,1,False
+22970,9be5c3d2e4dcfa57,hudson,hudson,True,4,1,0,0,False,False,False,True,False,1,0,0,True
+11618,905b62ca0da288f5,von vera fur mai nicht vor dem flug offnen!,von vera fur mai nicht vor dem flug offnen!,True,9,0,0,7,True,False,True,True,False,0,0,0,False
+1602,6e5fd21b08dd9ae4,food,food,True,8,1,0,0,False,False,False,True,False,1,0,0,True
+16927,9cf9d0948b895c58,major,major,True,14,1,0,0,False,False,False,True,False,1,0,0,True
+9486,c10e78bdb4457b0a,esc,esc,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+15938,3324a09ad2b6954f,searching for freedom,searching for freedom,True,12,0,0,3,True,False,False,True,False,0,0,0,False
+22394,729ef265c1cb51a5,11,11,True,4,1,0,0,False,True,False,True,False,1,0,0,True
+19880,a2b263dab268fcc0,1,1,True,49,1,0,0,False,True,False,True,False,0,0,1,False
+19066,b8ad1e097d11a7a6,rock the first,rock the first,True,8,0,0,3,True,False,False,True,False,0,0,0,False
+19055,b2a12dc1e5626d32,wordpress,wordpress,True,106,1,0,0,False,False,False,True,False,1,0,0,True
+10302,f06993a0b3db49ca,microsoft visual studio,microsoft visual studio,True,156,0,0,2,True,False,False,True,False,0,0,0,False
+29520,f90be87d617d3060,11:17,11:17,True,13,0,0,0,False,True,True,True,False,0,0,0,False
+24302,f3f69a55ce2f125d,texas rangers,texas rangers,True,12,0,0,0,True,False,False,True,False,0,0,0,False
+14721,098c16326d94d8b4,agwa,agwa,True,32,2,0,0,False,False,False,True,False,1,0,1,False
+18192,0c03c641795ebf12,logitech,logitech,True,27,1,0,0,False,False,False,True,False,0,0,1,False
+4363,b683dc0fa3fd8dfb,calculus,calculus,True,122,1,0,0,False,False,False,True,False,0,0,1,False
+29142,1b77a8c8a3a93788,11:46,11:46,True,27,0,0,0,False,True,True,True,False,0,0,0,False
+11976,399d4298d6f56665,sunbeam,sunbeam,True,21,1,0,0,False,False,False,True,False,1,0,0,True
+6687,a08ef37b75b6366a,maker's mark,maker's mark,True,16,0,0,2,True,False,True,True,False,0,0,0,False
+18576,8ff31fefabdeb95b,petco,petco,True,139,1,0,0,False,False,False,True,False,1,0,0,True
+21322,32d9be05e9721508,giants,giants,True,5,1,0,0,False,False,False,True,False,0,1,0,False
+20096,e04ea49dc1e3c2f0,yes,yes,True,6,0,0,0,False,False,False,True,False,0,0,0,False
+18848,5b9010079a14e0b3,like you,like you,True,5,0,0,1,True,False,False,True,False,0,0,0,False
+1170,0b731a7fb8be5daa,te,te,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+23395,b5d528814318ec54,flying,flying,True,20,2,0,0,False,False,False,True,False,0,1,1,False
+34098,f6bef16080a98451,ruby's,ruby's,True,93,2,0,0,False,False,True,True,False,1,1,0,False
+29023,031733473703e84a,12:59,12:59,True,10,1,0,0,False,True,True,True,False,0,0,1,False
+4775,d61c24e97eaea31e,9192631770,9192631770,True,5,0,0,0,False,True,False,True,False,0,0,0,False
+15387,023182f17b71f861,ds106,ds106,True,41,0,3,0,False,True,False,True,False,0,0,0,False
+19636,6121798239949548,coca cola,coca cola,True,19,0,0,2,True,False,False,True,False,0,0,0,False
+4032,9cd42731c377f4da,amazon kindle,amazon kindle,True,109,0,0,1,True,False,False,True,False,0,0,0,False
+2803,3c8fe01e3ec3436b,gibbons,gibbons,True,10,0,0,0,False,False,False,True,False,0,0,0,False
+33988,16217e99f9be8a03,45,45,True,152,2,0,0,False,True,False,True,False,0,0,2,False
+703,edd6535ff986f0d4,fxq,fxq,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+32546,d860f7888368de82,#shareacoke,#shareacoke,True,46,1,0,0,False,False,True,True,False,1,0,0,True
+19503,3a4ae3ef98e748c6,kraft,kraft,True,38,3,0,0,False,False,False,True,False,1,0,2,False
+2296,1868c360e35721a6,john halifax,john halifax,True,18,0,0,2,True,False,False,True,False,0,0,0,False
+13937,ff2833f8171c98d8,htc,htc,True,44,1,0,0,False,False,False,True,False,1,0,0,True
+2537,29e37e427382625e,yes,yes,True,490,0,0,0,False,False,False,True,False,0,0,0,False
+33722,cc0261374e4f73bb,4:43,4:43,True,128,1,0,0,False,True,True,True,False,0,0,1,False
+12718,13e6d29e0b1f3e8e,unanswerable,unanswerable,True,3,0,0,0,False,False,False,True,False,0,0,0,False
+19922,b0ed5889747fcc34,24,24,True,4,1,0,0,False,True,False,True,False,0,0,1,False
+6160,61d449d9ee845cf5,super bock,super bock,True,24,0,0,2,True,False,False,True,False,0,0,0,False
+22638,835f39df9ccfa1e0,eca,eca,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+1745,bba9543c08969b17,fast food,fast food,True,56,0,0,2,True,False,False,True,False,0,0,0,False
+17101,b504a79c0089c108,2006,2006,True,188,2,0,0,False,True,False,True,False,1,0,1,False
+4804,d9014a22f8358021,thin mints,thin mints,True,55,0,0,4,True,False,False,True,False,0,0,0,False
+12057,542540c951e39ea0,world,world,True,26,1,0,0,False,False,False,True,False,1,0,0,True
+12964,4a5b3bc5545f9c92,carlsberg,carlsberg,True,1,1,0,0,False,False,False,True,False,1,0,0,True
+4571,c78b9d4587253b4e,3:22,3:22,True,17,0,0,0,False,True,True,True,False,0,0,0,False
+21593,40ba7d06dba71c48,9,9,True,3,1,0,0,False,True,False,True,False,1,0,0,True
+16157,4bc6f4cb55bf00c9,greetings from tallahassee florida,greetings from tallahassee florida,True,5,0,0,4,True,False,False,True,False,0,0,0,False
+11566,32aa72a2e1e74694,post card,post card,True,12,0,0,2,True,False,False,True,False,0,0,0,False
+10472,1cdd895bd95f38fe,more,more,True,20,1,0,0,False,False,False,True,False,0,0,1,False
+18068,84fd9f9452b63372,tata,tata,True,42,1,0,0,False,False,False,True,False,1,0,0,True
+17481,decf9f8df5e6399c,bones,bones,True,38,3,0,0,False,False,False,True,False,1,0,2,False
+3096,534fb17ffe23d761,kevin murphy,kevin murphy,True,9,0,0,2,True,False,False,True,False,0,0,0,False
+11052,7554ff91ce09fe1e,15:35,15:35,True,6,1,0,0,False,True,True,True,False,1,0,0,True
+7377,fe1dcfbd5a5ba201,donuts & coffee,donuts & coffee,True,23,0,0,1,True,False,True,True,False,0,0,0,False
+6718,a5ea1197ee89e186,dasani,dasani,True,6,1,0,0,False,False,False,True,False,0,1,0,False
+17136,b8f1d0f8ec77621f,gundamexia,gundamexia,True,16,1,0,0,False,False,False,True,False,1,0,0,True
+5763,33fcb46d3530245c,welch's,welch's,True,44,2,0,0,False,False,True,True,False,1,0,1,False
+25083,23bf701a5b001652,05 59 45 67 09,05 59 45 67 09,True,21,0,0,0,True,True,False,True,False,0,0,0,False
+23319,b0a1b9a2f3b6a4b6,tolteca,tolteca,True,24,2,0,0,False,False,False,True,False,1,0,1,False
+18797,3ef9832a8d8b7df3,yes,yes,True,66,0,0,0,False,False,False,True,False,0,0,0,False
+26359,56e37533ae4f67fa,acer,acer,True,11,1,0,0,False,False,False,True,False,0,1,0,False
+9885,4de878474a8330aa,eee pc,eee pc,True,8,0,0,2,True,False,False,True,False,0,0,0,False
+32914,8dce0bcb4ff295cc,answering does not require reading text in the image,answering does not require reading text in the image,True,66,0,0,0,True,False,False,True,False,0,0,0,False
+10560,488f7d33ed1dbbb9,17.75,17.75,True,56,0,1,0,False,True,True,True,False,0,0,0,False
+1614,75ac4f1b71472ad3,clines corners,clines corners,True,2,0,0,2,True,False,False,True,False,0,0,0,False
+22687,87ba113d2c9c3e26,uc san diego,uc san diego,True,8,0,0,5,True,False,False,True,True,0,0,0,False
+12797,2482740539d142a7,answering does not require reading text in the image,answering does not require reading text in the image,True,28,0,0,0,True,False,False,True,False,0,0,0,False
+4300,b07f044fa04950ba,10:00 am,10:00 am,True,830,0,0,1,True,True,True,True,False,0,0,0,False
+6154,611c78ad060c2ede,jumat kumat,jumat kumat,True,23,0,0,4,True,False,False,True,False,0,0,0,False
+22726,8b074adddba679ee,50,50,True,5,1,0,0,False,True,False,True,False,1,0,0,True
+20807,180551e205981103,whitecaps,whitecaps,True,7,1,0,0,False,False,False,True,False,1,0,0,True
+27939,003df8cf2effae50,blue sheep,blue sheep,True,14,0,0,2,True,False,False,True,False,0,0,0,False
+13055,5787e3758b981d0a,blackberry,blackberry,True,113,1,0,0,False,False,False,True,False,0,1,0,False
+25856,82dddf236d6fc0e3,nokia camera,nokia camera,True,23,0,0,4,True,False,False,True,False,0,0,0,False
+4765,d5739af0893f98e6,no,no,True,12,0,0,0,False,False,False,True,True,0,0,0,False
+26401,687f2da23ac18260,guldsegl,guldsegl,True,10,1,0,0,False,False,False,True,False,0,1,0,False
+14148,6f8028485ed8fcd8,15-17 oct 2013,15-17 oct 2013,True,75,0,0,6,True,True,True,True,False,0,0,0,False
+13892,f62404953e413e65,160,160,True,27,0,1,0,False,True,False,True,False,0,0,0,False
+21899,53eb6a5421b50de7,yes,yes,True,7,0,0,0,False,False,False,True,False,0,0,0,False
+22609,81173237106abd6b,32,32,True,10,3,0,0,False,True,False,True,False,1,0,2,False
+14456,ed27eac5c7fbc33f,answering does not require reading text in the image,answering does not require reading text in the image,True,50,0,0,2,True,False,False,True,False,0,0,0,False
+30585,6ec824cec22798df,1:07,1:07,True,58,0,0,0,False,True,True,True,False,0,0,0,False
+23131,a529f9f95abec78f,07/06/2007,07/06/2007,True,1,1,0,0,False,True,True,True,False,1,0,0,True
+11820,08463ba0392bfe64,morning tea,morning tea,True,6,0,0,2,True,False,False,True,False,0,0,0,False
+5349,0415c220e83ffad6,konig ludwig weissbier,konig ludwig weissbier,True,8,0,0,2,True,False,False,True,False,0,0,0,False
+14414,c0c8fd2d3219ed36,hb,hb,True,2,1,0,0,False,False,False,True,False,0,1,0,False
+12242,943b4bdc59d59f05,jetboil,jetboil,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+29846,d0056b0d33dc1f88,answering does not require reading text in the image,answering does not require reading text in the image,True,4,0,0,0,True,False,False,True,False,0,0,0,False
+25647,04a605c2aa93addc,news,news,True,4,1,0,0,False,False,False,True,False,0,1,0,False
+33244,b9d3ad693aaddd71,41,41,True,12,1,0,0,False,True,False,True,False,1,0,0,True
+4643,cc755eb88d2370fc,bluetooth,bluetooth,True,31,0,1,1,False,False,False,True,False,0,0,0,False
+19239,f8d497cad4d99510,yes,yes,True,18,0,0,0,False,False,False,True,False,0,0,0,False
+2605,2ded5d9c4f156e2e,human,human,True,15,1,0,0,False,False,False,True,False,0,0,1,False
+33220,00659725b6fc87d5,c,c,True,2,2,0,0,False,False,False,True,False,1,0,1,False
+29683,3b95010f23ed16d9,daily,daily,True,9,1,0,0,False,False,False,True,False,1,0,0,True
+16211,50e96b8bba05d59d,d,d,True,1,0,0,0,False,False,False,True,False,0,0,0,False
+21901,54392c5d611055ec,john,john,True,9,1,0,0,False,False,False,True,False,0,0,1,False
+18791,3bb4c51441f06078,2014,2014,True,11,1,0,0,False,True,False,True,False,1,0,0,True
+26446,77c439830e2276d3,sins,sins,True,18,2,0,0,False,False,False,True,False,0,0,2,False
+9884,4d15259e77c6949a,menu,menu,True,171,1,0,0,False,False,False,True,False,0,0,1,False
+16755,893473733351d873,order of the phoenix,order of the phoenix,True,104,0,0,24,True,False,False,True,False,0,0,0,False
+11190,33c85afa26054f8a,vine park,vine park,True,97,0,0,1,True,False,False,True,False,0,0,0,False
+5465,12664e21fa7fed44,yes,yes,True,38,0,0,0,False,False,False,True,False,0,0,0,False
+7178,e0af1dd0b0c38a3a,indigenous,indigenous,True,33,2,0,0,False,False,False,True,False,1,0,1,False
+31052,f5875ad0744f80c1,leningrad8,leningrad8,True,26,1,0,0,False,True,False,True,False,1,0,0,True
+11492,00638b89f1c6c142,283,283,True,373,0,0,0,False,True,False,True,False,0,0,0,False
+1299,04cb0a69e5e61e33,malibu,malibu,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+32920,2d5c3b2236ec849d,stella artois,stella artois,True,32,0,0,2,True,False,False,True,False,0,0,0,False
+7186,e246d66a54b0732f,snake,snake,True,2,1,0,0,False,False,False,True,False,1,0,0,True
+25256,632f00f6f6bbe25b,yes,yes,True,17,0,0,0,False,False,False,True,False,0,0,0,False
+23372,b4dc0075eb491955,michigan,michigan,True,40,1,0,0,False,False,False,True,False,0,1,0,False
+3343,6592a885992d9937,richard grant,richard grant,True,52,0,0,2,True,False,False,True,False,0,0,0,False
+19755,836d9e6d12552c8c,children's,children's,True,24,1,0,0,False,False,True,True,False,0,0,1,False
+2689,349820e8960312b7,silence,silence,True,34,0,1,0,False,False,False,True,False,0,0,0,False
+25720,1f3fc1324d7dbfeb,youtube,youtube,True,29,0,0,0,False,False,False,True,False,0,0,0,False

@@ -1,0 +1,6 @@
+{
+  "arm": "no_psu",
+  "step": 800,
+  "complete": true,
+  "best_holdout_cer_crop": 0.7038521764210434
+}

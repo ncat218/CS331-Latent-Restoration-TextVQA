@@ -1,0 +1,12 @@
+{
+  "arm": "film",
+  "step": 800,
+  "primary_step": 800,
+  "best_step": 800,
+  "best_validation_ce": 0.8586417269840604,
+  "elapsed_seconds": 0.0008782930672168732,
+  "step800_sha256": "ce6323af803cd0ad9b7980799dd017d69bd2b36758dcdc050e8915b49f1e7ea9",
+  "qwen_unchanged_samples": true,
+  "base_enhancer_hash": "4f3f60efe5e4426cd04cac12a05cbf1cfb8543b1f54cdbecbbf2e340c4a18952",
+  "run_hash": "50a8a8f1a18081c1eb565eae3aea41f2778de03256be44db8cb231758ad4b565"
+}

@@ -1,0 +1,17 @@
+{
+  "rule": "late",
+  "normalization": "divide by within-ROI maximum",
+  "queries": "OCR target prediction rows excluding EOS",
+  "keys": "clean ROI image tokens only",
+  "heads": "mean",
+  "queries_aggregation": "max",
+  "layer_groups": "middle / late / mean middle+late",
+  "layer_indices": {
+    "early": 9,
+    "middle": 18,
+    "late": 27,
+    "last": 35
+  },
+  "selection_cohort": "first 64 Notebook 06 OCR train presentations",
+  "selection_criterion": "highest median text-region enrichment among >=95% numerically valid candidates; no TextVQA results"
+}

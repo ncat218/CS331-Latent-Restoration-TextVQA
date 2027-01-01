@@ -1,0 +1,12 @@
+{
+  "s1_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk",
+  "pre_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/pre-11305-pWZx2Ojh",
+  "env": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv",
+  "paths": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/configs/paths_hpc.yaml",
+  "split": "official_val",
+  "seed": 42,
+  "cost_images": 40,
+  "flops_images": 10,
+  "training_dependency": "48633",
+  "protocol": "A0,S1b,Pre,A2; CLEAN,LR4; two-epoch checkpoints; paired image-cluster CI"
+}

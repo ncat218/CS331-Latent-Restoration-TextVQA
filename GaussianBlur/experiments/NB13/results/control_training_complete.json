@@ -1,0 +1,11 @@
+{
+  "arm": "control",
+  "step": 800,
+  "best_step": 800,
+  "best_validation_ce": 0.8729302961193025,
+  "elapsed_seconds": 4825.895622312091,
+  "checkpoint_sha256": "2bc2e194fa54435e5caff1569af8064570e115da673a3e1fcca34cc450ba8ab8",
+  "qwen_unchanged_samples": true,
+  "base_enhancer_hash": "4f3f60efe5e4426cd04cac12a05cbf1cfb8543b1f54cdbecbbf2e340c4a18952",
+  "run_hash": "0e80d41689b901a328502992de944f063a2a633ae8c8471f5ab088a395c0a3ae"
+}

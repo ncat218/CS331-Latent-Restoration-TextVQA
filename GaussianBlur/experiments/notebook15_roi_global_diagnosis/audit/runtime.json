@@ -1,0 +1,12 @@
+{
+  "run_hash": "d32c2473b84d31063e8b2d32b7171af2d85a25899b7d6ed3621b6f7c2f8bf083",
+  "qwen_model": "/datastore/dungmt/textvqa/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "vram": {
+    "allocated_gb": 8.847,
+    "reserved_gb": 9.391,
+    "free_gb": 25.289,
+    "total_gb": 34.897
+  },
+  "trainable_parameters": 0,
+  "enhancer_step": 300
+}

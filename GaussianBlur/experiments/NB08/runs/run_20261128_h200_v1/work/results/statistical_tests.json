@@ -1,0 +1,16 @@
+[
+  {
+    "comparison": "full_minus_single_level",
+    "delta": 0.00019999999999999974,
+    "p_unadjusted": 0.9853014698530147,
+    "n_images": 1000,
+    "p_holm": 1.0
+  },
+  {
+    "comparison": "full_minus_no_spatial",
+    "delta": 0.0001000000000000002,
+    "p_unadjusted": 0.965003499650035,
+    "n_images": 1000,
+    "p_holm": 1.0
+  }
+]

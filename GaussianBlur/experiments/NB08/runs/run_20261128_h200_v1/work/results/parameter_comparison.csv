@@ -1,0 +1,4 @@
+arm,trainable_parameters,enhancer_fp32_mb,step_800_checkpoint,checkpoint_bytes
+full,12900353,51.601412,/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/checkpoints/full/step_800.pt,155201395
+single_level,5003777,20.015108,/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/checkpoints/single_level/step_800.pt,60428409
+no_spatial,12896257,51.585028,/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/checkpoints/no_spatial/step_800.pt,155157875

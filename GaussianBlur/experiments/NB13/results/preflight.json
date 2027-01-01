@@ -1,0 +1,11 @@
+{
+  "n_train_vqa": 1100,
+  "n_val_vqa": 100,
+  "n_eval": 1000,
+  "roi_source": "fallback_qwen3b_grounding",
+  "run_hash": "0e80d41689b901a328502992de944f063a2a633ae8c8471f5ab088a395c0a3ae",
+  "checkpoint_step": 300,
+  "checkpoint_arm": "no_psu",
+  "train_eval_image_overlap": 0,
+  "train_val_image_overlap": 0
+}

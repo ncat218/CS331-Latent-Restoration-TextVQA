@@ -1,0 +1,25 @@
+{
+  "run_hash": "0e80d41689b901a328502992de944f063a2a633ae8c8471f5ab088a395c0a3ae",
+  "fingerprints": {
+    "film13.py": "c78da07734bc2b86b3fd5846640946b12759979f637d783f246a47d6a8f1594c",
+    "common13.py": "91a115b7f6e343c0a9863a4c415d671c61ccf2620864d4506051d730865e7836",
+    "train13.py": "fa2f6368830efa465b22c4246b6102f6806141df7731a93621555363e83c0f78",
+    "eval13.py": "22b2ac3c38d49a7036b32844fa5c65c6dea0e7fcd72e4e3359e0f79f7825e8af",
+    "configs/experiment.json": "aa09095ec4a95cd50afa46c573d3b75e550cec500dc23d946f6dd1aa2bf6ed37",
+    "configs/split.json": "44875e754eafaa4e19ef8c052fd69cf0d66250ccc6168da691c2e9a52e8028ab",
+    "input/nb06/no_psu_best.pt": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+    "input/nb06/train_manifest.json": "e4e032f6639424a6cdb6b8ccd2782caa4975af987a0edece18545f7e7ad45691",
+    "input/nb06/holdout_manifest.json": "ebe40f53f8273280f09e690a5aba587b5be04b5fd57d44dbbef2e8eb9f5084d2",
+    "input/vqa_train_manifest.json": "5b36c15df8abfc01369dd56ac01b10888938793adb101fe5195ed9396aa201a3",
+    "input/training_roi_manifest.json": "d958bbcda3a4d3e2a6a2875205e0b72d0edc512e5a14698467168b0808b6f26b",
+    "input/evaluation_manifest.json": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+    "input/recognition_selection.json": "b60b55b66811df9dd69670b0b9739d76b6a5b182f6a28a97c74f10991788c37e",
+    "source/src/enhancer.py": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+    "source/src/qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+    "source/src/train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+    "source/src/joint07.py": "c585fe6c742210c7c763e936d481881092e89e91d4d6f7ad0868487772d3bc89",
+    "source/src/roi.py": "f3f8f4c5c1dc72ccdf009078024f17af95cd7fd1b40836924ca690bab5bd8182"
+  },
+  "baseline_step": 300,
+  "baseline_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54"
+}

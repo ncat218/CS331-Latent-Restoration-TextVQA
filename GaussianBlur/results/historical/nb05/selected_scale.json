@@ -1,0 +1,14 @@
+{
+  "scale": 0.75,
+  "rule": "max development TextVQA accuracy among scales retaining >=50% original capped-macro-CER gain; within 0.2 pp choose smaller scale",
+  "eligible": [
+    0.75,
+    1.0
+  ],
+  "best_accuracy": 0.7216666666666667,
+  "equivalence_pp": 0.2,
+  "development_manifest_hash": "0e8bd652c32b544a4de93eed8445d23518bd8dff8cecfeb6252aec579221d615",
+  "confirmation_manifest_hash": "aefac1c29773780aa60095d2f4c558b22d79efdabf16b2c7e485bcd07aac88bb",
+  "checkpoint_step": 300,
+  "config_hash": "8f6e2cb52947fb61"
+}

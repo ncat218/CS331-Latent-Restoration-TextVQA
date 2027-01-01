@@ -1,0 +1,18 @@
+{
+  "b": {
+    "finite": true,
+    "warmup_steps": 2,
+    "gradient_samples": 8,
+    "shared_aux_gradient_nonzero": true,
+    "post_warmup_grad_ratio": 0.006827430522848165,
+    "discarded_warmup_state": true
+  },
+  "e": {
+    "finite": true,
+    "warmup_steps": 2,
+    "gradient_samples": 8,
+    "shared_aux_gradient_nonzero": true,
+    "post_warmup_grad_ratio": 0.005524740103415943,
+    "discarded_warmup_state": true
+  }
+}

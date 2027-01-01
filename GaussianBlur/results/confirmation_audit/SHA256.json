@@ -1,0 +1,23 @@
+{
+  "blur.py": "be8fef7b58546e3f579beaf7a3f296230a90d8e5b7166c789bbc4503474a12cf",
+  "blur_training_protocol.json": "dd7c737a849c7bfd4dab450a3dc437ed5298cf50b658331e9a153b5dc81098eb",
+  "checkpoint_metadata.json": "7fe9130c98a725df808dbc656733bff9b06d98730e07bdc267e52fce9d0ef7b2",
+  "config.py": "d3e622a97ee3423466ea9dd0fcc3b9a887ddca2a597afd7d9bcdfbe22f603036",
+  "eval_C.py": "e21cbc9933aaded96edf4b9cf5fa347d58cad83725c72c84530136f8e622d222",
+  "factorial_comparison.json": "5ea9840eb8756d9225d1ae506ed7efb4b8ab66bed043d151d2e516da1a83eb0c",
+  "metadata.json": "d6df0cab47c21f07cc056ebf9ba88e4435dcdf50667f91d6f48312ab0704c471",
+  "model_load.json": "722aba005652f899072eb42092fca6642c4d497c674cec472f19e32d0b77bd81",
+  "nb04_final_report.md": "9dcf9f3b07bcbd629fc34e23b0f55fe28b80ef5d57ea9ea7e5748309c9bd32ee",
+  "nb06_analysis.md": "1b0b477b16b8cdf835a27ff413e0b4987c71e5481cacf4f0ac5554ae9ff587f6",
+  "qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+  "read_metadata.py": "4f989c88d894a06f6dc9720ce69474d49fb8334752f7232ae352f35488b6e17e",
+  "roi-cost-522775.err": "ec3ce198b8ffc0d71d11eb8e8b9f6bcad3076b373929ecba1ebbd0d819785cc7",
+  "roi.py": "f3f8f4c5c1dc72ccdf009078024f17af95cd7fd1b40836924ca690bab5bd8182",
+  "roi_gen.py": "04f38a5948f0d94b27752900e832d3c47b00a5d35adf7dad54eceeba3ee51b59",
+  "run_guard.json": "adfac5df910241ae7d97de9b6473d28d05c232487f32ac327d480eb5e644d87f",
+  "train.py": "ada1389a37b27bee144609a1b5d3b3643745fcdb0c03b92042f1b700387c4556",
+  "trainer_nb06.py": "7216d71ade0be3420e736735a4c24ede5e693d2740f5e04f86b5857428fb9e54",
+  "train_data.py": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+  "train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+  "verification_scope.json": "3e33bb98287c7c75873332211b62384c141d246f3918f057ed48ad2b34951fd3"
+}

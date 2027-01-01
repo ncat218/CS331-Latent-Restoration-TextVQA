@@ -1,0 +1,1 @@
+{"radius": 0.0, "arm": "multi800", "question_id": 35039, "image_id": "df96ed2ac714a9db", "input_sha256": "d1be744881b8515412346a35efe025dfa84649ece0ebb99cf3c4d8a3e8967c10", "error": null, "raw": "brugal", "n_image_tokens": 1152, "image_tokens_eac

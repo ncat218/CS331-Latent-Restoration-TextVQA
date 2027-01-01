@@ -1,0 +1,38 @@
+{
+  "H1": {
+    "status": "Inconclusive",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H2": {
+    "status": "Partially supported",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H3": {
+    "status": "Not tested due to feasibility",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H4": {
+    "status": "Partially supported",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H5": {
+    "status": "Not tested due to feasibility",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H6": {
+    "status": "Not tested due to feasibility",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H7": {
+    "status": "Inconclusive",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H8": {
+    "status": "Not tested due to feasibility",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  },
+  "H9": {
+    "status": "Inconclusive",
+    "limitations": "Oracle clean features and descriptive diagnostics do not isolate a single causal bottleneck."
+  }
+}

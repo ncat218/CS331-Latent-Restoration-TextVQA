@@ -1,0 +1,52 @@
+\Needspace{8\baselineskip}
+\section{Thiết lập thực nghiệm}
+\Needspace{6\baselineskip}
+\subsection{Dataset và phân chia dữ liệu}
+TextVQA gồm ảnh cảnh tự nhiên và mười đáp án cho mỗi câu; TextOCR cung cấp vị trí và transcript từ. Khi tạo suy giảm tổng hợp, giữ nguyên câu hỏi và nhãn. Việc tách theo image ID giúp tránh ảnh giống nhau ở các câu thuộc split khác nhau.
+\originalfig[.87]{textvqa_annotation}{Ví dụ ảnh và annotation TextVQA từ tài liệu nhóm.}
+\originalfig[.87]{textocr_annotation}{Ví dụ annotation vùng chữ và transcript TextOCR từ tài liệu nhóm.}
+\begin{table}[H]\centering\caption{Phân chia dữ liệu và vai trò trong các nhánh}\begin{tabularx}{\linewidth}{@{}p{2.5cm}YY@{}}\toprule
+Tập & Gaussian Blur & LR4\\\midrule
+TextVQA train & 1.100 ảnh/câu cho đối chứng LoRA, không phải train Enhancer & train\_inner: 19.758 ảnh, 31.129 câu\\
+Inner validation & 100 ảnh/câu cho đối chứng LoRA & val\_inner: 2.195 ảnh, 3.473 câu\\
+Đánh giá chính & 1.000 ảnh, 1.000 câu lịch sử & Official validation: 3.166 ảnh, 5.000 câu\\
+TextOCR & Pool 553.112 vị trí chữ trên 19.354 ảnh; 6.400 lượt crop train; 150 crop chọn checkpoint; 200 crop đo OCR & Oracle, EDA, OCR đánh giá; không train S1b chính\\\bottomrule\end{tabularx}\end{table}
+Audit nhánh Blur ghi nhận không giao image ID giữa pool TextOCR train và cohort 1.000 ảnh NB14; không mở rộng kết luận sang mọi split. Các bảng T01--T06 dùng val\_inner hoặc tập con của nó, không dùng official validation. Val\_inner đã được sử dụng trong quá trình phát triển, nên không được gọi là test độc lập; official validation cũng đã được quan sát nhiều lần. Oracle T03 gồm 2.181 ảnh/3.452 câu có TextOCR phù hợp. T06 chọn một từ trên 2.180 ảnh. Mỗi bảng nêu rõ protocol và không trộn baseline giữa các tập.
+\Needspace{6\baselineskip}
+\subsection{Môi trường lập trình và cấu hình huấn luyện}
+Nhóm triển khai trên HPC bằng Python, PyTorch, Transformers và các checkpoint Qwen đóng băng. Các phép đo bổ sung T01 dùng H200 MIG 2g.35gb, Qwen BF16, batch size 1; phần mềm và thiết bị chi tiết của nhánh Danh cần hoàn tất đối chiếu notebook.
+\begin{table}[H]\centering\caption{Thiết lập S1b chính và các thông số tái lập}\begin{tabularx}{\linewidth}{@{}p{4.0cm}Y@{}}\toprule
+Thông số & Giá trị\\\midrule
+Backbone & Qwen/Qwen2.5-VL-3B-Instruct\\
+Optimizer & AdamW; learning rate $2\times10^{-4}$; weight decay 0,01\\
+Huấn luyện & 2 epoch, 62.258 lượt mẫu, 15.565 updates, seed 42\\
+Batch & Microbatch 1, gradient accumulation 4, gradient clip norm 1\\
+Tỷ lệ CLEAN/LR4 & Khoảng 40/60\\
+Checkpoint chính & Job 11305, checkpoint cuối\\
+Processor (protocol gốc) & min\_pixels=3136; max\_pixels=786432\\
+Decode (protocol gốc) & max\_new\_tokens=16; repetition penalty=1,05\\
+Thư viện (protocol gốc) & Transformers 4.57.6; Pillow 11.3.0; BF16/SDPA\\\bottomrule\end{tabularx}\end{table}
+Nhánh Danh dùng OCR CE, 800 updates, 8 crop/update, checkpoint VQA step 300; learning rate, optimizer và GPU chi tiết chưa xác nhận trong tài liệu hiện có. Cấu hình OCR NB03 không đồng nhất với checkpoint VQA NB14. Các thực nghiệm khác có thể dùng prompt, token budget, checkpoint khác; phải lưu manifest và config theo từng run.
+\Needspace{6\baselineskip}
+\subsection{Độ đo đánh giá}
+\Needspace{6\baselineskip}
+\subsubsection{TextVQA Soft Accuracy}
+Sử dụng evaluator MMF \cite{mmf}, chuẩn hóa câu trả lời và tính leave-one-out theo mười annotator:
+\begin{equation}s(\hat a,A)=\frac1{10}\sum_{i=1}^{10}\min\left(\frac{\sum_{j\ne i}\mathbf 1[\mathrm{norm}(\hat a)=\mathrm{norm}(a_j)]}{3},1\right).\end{equation}
+Accuracy là $100\frac{1}{N_q}\sum_i s_i$. Với số đáp án khớp 0, 1, 2, 3, ít nhất 4, điểm tương ứng 0; 0,3; 0,6; 0,9; 1. Không thay metric này bằng exact match một đáp án hay $\min(k/3,1)$ trực tiếp. Chênh lệch hai accuracy dùng điểm phần trăm (pp).
+\Needspace{6\baselineskip}
+\subsubsection{CER và Exact Match}
+Character Error Rate (CER) là $\frac{S+D+I}{N}$, trong đó $S,D,I$ là số thao tác thay thế, xóa, chèn và $N$ là độ dài chuỗi tham chiếu. Ví dụ CAT thành CT có CER $1/3$. Danh dùng capped macro CER (chặn từng mẫu tối đa 1); T06 dùng macro CER không chặn với prompt định vị từ trên toàn ảnh. Exact match T06 dùng strip và casefold. Hai CER khác protocol, không so sánh trực tiếp.
+\Needspace{6\baselineskip}
+\subsubsection{Khoảng tin cậy và Oracle gap}
+Với các câu cùng image ID, sử dụng paired bootstrap theo cụm ảnh để bảo toàn tương quan; 10.000 lượt cho các bảng chính của Tuấn và T01--T06, seed 42 ở các thực nghiệm mới. Một số stage VR/SR trước đó dùng 2.000 lượt. Danh báo paired CI và Holm khi có. CI95\% chứa 0 là chưa đủ bằng chứng về chênh lệch, không chứng minh hai phương pháp tương đương. T04 và T05 có thêm kiểm định hoán vị theo ảnh, hiệu chỉnh Holm theo họ contrast. CI theo tập đánh giá với checkpoint cố định không đại diện bất định giữa các lần train.
+
+Tỷ lệ thu hẹp khoảng cách Oracle được tính bởi
+\begin{equation}R_{\mathrm{gap}}=100\frac{\mathrm{Acc}_{\mathrm{intervention}}-\mathrm{Acc}_{\mathrm{raw}}}{\mathrm{Acc}_{\mathrm{clean}}-\mathrm{Acc}_{\mathrm{raw}}}.\end{equation}
+Chênh lệch gain giữa degraded và CLEAN (interaction) giúp kiểm tra liệu tác dụng có đặc hiệu suy giảm hay không.
+\Needspace{6\baselineskip}
+\subsubsection{Độ đo chi phí}
+Tham số bổ sung là số tham số mạng cần nạp ngoài backbone chung, khác số tham số được cập nhật tại TextVQA. Latency p50/p95 đo request; loại thời gian tải trọng số và warmup. Registered FLOPs là số phép toán được counter hỗ trợ, đơn vị TFLOPs/request ($10^{12}$ FLOPs), không phải TFLOP/s. Peak VRAM báo phạm vi tiến trình/thiết bị tương ứng. Visual token count và phạm vi selector cần ghi rõ để tránh kết luận sai về fairness. T01 đo cùng GPU, 40 ảnh $\times$ 3 lượt, FLOPs 10 ảnh, fixed 8 token decode. Các cấu hình có tiến trình riêng, chạy tuần tự; đây là hạn chế của phép đo.
+\Needspace{6\baselineskip}
+\subsection{Phương pháp đối chứng}
+Các baseline gồm Qwen gốc trên CLEAN/degraded, ROI không Enhancer, Pre-Merger, LoRA LLM (A2), LoRA Vision+Merger (VR), SwinIR-M classical SR $\times4$ pretrained DF2K \cite{swinrepo}, Oracle CLEAN và mask ngẫu nhiên. SwinIR nhận ảnh LR trước bicubic upsample; không nhận CLEAN và không train thêm trên TextVQA. Các biến thể dùng ngân sách và tập đánh giá khác được trình bày trong các bảng riêng. Kết quả thực nghiệm mới không thay thế checkpoint S1b chính đã trình bày; no-MSE là một biến thể ablation.

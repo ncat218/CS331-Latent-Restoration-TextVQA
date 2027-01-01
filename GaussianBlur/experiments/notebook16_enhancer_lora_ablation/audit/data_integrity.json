@@ -1,0 +1,21 @@
+{
+  "n_train": 1100,
+  "n_dev": 100,
+  "n_historical_eval": 1000,
+  "train_dev_image_overlap": 0,
+  "train_eval_image_overlap": 0,
+  "train_eval_question_overlap": 0,
+  "roi_entries": 1200,
+  "roi_full_image_fallback": 15,
+  "answer_count_each": 10,
+  "vqa_manifest_sha256": "5b36c15df8abfc01369dd56ac01b10888938793adb101fe5195ed9396aa201a3",
+  "roi_manifest_sha256": "d958bbcda3a4d3e2a6a2875205e0b72d0edc512e5a14698467168b0808b6f26b",
+  "eval_manifest_sha256": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "nb06_ocr_train_unique_images": 19354,
+  "nb06_ocr_train_overlap_lora_train": 1081,
+  "nb06_ocr_train_overlap_lora_dev": 99,
+  "nb06_ocr_train_overlap_historical_eval": 0,
+  "nb06_ocr_holdout_overlap_lora_train_dev": 0,
+  "nb06_ocr_holdout_overlap_historical_eval": 0
+}

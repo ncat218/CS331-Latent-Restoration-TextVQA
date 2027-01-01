@@ -1,0 +1,19 @@
+{
+  "method": "first 12 sorted question IDs in locked evaluation cohort",
+  "question_ids": [
+    34602,
+    34603,
+    34605,
+    34607,
+    34614,
+    34616,
+    34618,
+    34619,
+    34627,
+    34628,
+    34632,
+    34637
+  ],
+  "blur_radius": 2.0,
+  "outcome_based_selection": false
+}

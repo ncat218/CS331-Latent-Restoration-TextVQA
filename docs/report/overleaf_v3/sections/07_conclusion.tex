@@ -1,0 +1,35 @@
+\Needspace{8\baselineskip}
+\section{Đánh giá, nhận xét và kết luận}
+\Needspace{6\baselineskip}
+\subsection{Tổng hợp theo câu hỏi nghiên cứu}
+\begin{table}[H]\centering\small\caption{Tổng hợp bằng chứng và phạm vi kết luận}\begin{tabularx}{\linewidth}{@{}p{1cm}YY@{}}\toprule
+RQ & Kết quả chính & Giới hạn\\\midrule
+RQ1 & Qwen giảm khoảng 12--15 pp trên hai suy giảm. & Hai protocol riêng; không xếp hạng severity giữa hai tập.\\
+RQ2 & ROI Enhancer +1,18 pp trên Blur; S1b +1,266 pp trên official LR4; T04 cho thấy VQA CE quan trọng, MSE hệ số 1 chưa tối ưu. & OCR và VQA không đồng nhất; single seed; chưa tách hoàn toàn adaptation.\\
+RQ3 & Global + ROI hữu ích; S1b + crop cải thiện ở Fair và Native. & Fair reader token không khớp tổng chi phí; T02 chưa hoàn chỉnh.\\
+RQ4 & T03: text mask hơn random +10,757 pp cùng ngân sách. & Oracle dùng feature CLEAN đặc quyền, không phải inference.\\
+RQ5 & NB06 Blur sang LR4 +1,39 pp; S1b cũ LR4 sang Blur +1,500 pp; T05 có gain ở LR2/LR8/Blur4. & Một số chiều cross có CI chứa 0; chưa kiểm chứng ảnh thực.\\
+RQ6 & T01: S1b giảm 91,35\% tham số module, 45,42\% p50, 10,92\% registered FLOPs so SwinIR; accuracy thấp hơn 3,565 pp. & Chỉ áp dụng protocol T01; chi phí ROI Enhancer chưa đủ.\\\bottomrule\end{tabularx}\end{table}
+\Needspace{6\baselineskip}
+\subsection{Ưu điểm}
+Hai workflow giữ backbone đóng băng và hiệu chỉnh biểu diễn trực tiếp, không yêu cầu RGB decoder. S1b full-only nhỏ gọn, giữ nguyên số token và không cần selector, đạt cải thiện accuracy với FLOPs bổ sung nhỏ trong các phép đo. Nhánh ROI Enhancer tập trung vào thông tin liên quan câu hỏi, khai thác feature nhiều tầng và giám sát OCR, đồng thời giữ ngữ cảnh toàn cảnh. Nhóm sử dụng đối chứng có/tắt module, Oracle, paired CI, ablation và benchmark chi phí thay vì chỉ báo cáo accuracy tốt nhất.
+
+Về mặt khoa học, Oracle vùng chữ có random control củng cố vai trò của token chứa chữ. T04 cho thấy CE là tín hiệu quan trọng trong thiết lập đã thử; ép feature toàn ảnh về CLEAN với MSE hệ số 1 có thể xung đột với VQA. T06 cho thấy tăng VQA chưa đồng nghĩa với cải thiện khả năng chép từ. Những kết quả này làm rõ hướng tiếp cận phục hồi định hướng tác vụ, thay vì xem khoảng cách feature CLEAN là mục tiêu cuối cùng.
+\Needspace{6\baselineskip}
+\subsection{Hạn chế}
+\begin{itemize}
+\item Gaussian Blur và LR là suy giảm tổng hợp có kiểm soát, chưa bao phủ motion blur, mưa, thiếu sáng, nén hoặc suy giảm kết hợp. Accuracy trên LR8 và Blur4 vẫn thấp.
+\item Các nhánh dùng cohort, preprocessing, checkpoint và loss khác nhau. Chưa có benchmark thống nhất toàn bộ hai workflow; val\_inner và official validation đã được quan sát trong quá trình nghiên cứu. Một seed không đủ mô tả biến thiên huấn luyện.
+\item S1b chỉnh toàn bộ token, chưa có textness/query gate; gain trên CLEAN và interaction chưa phân giải tác dụng phục hồi đặc hiệu. ROI Enhancer chỉ sửa ROI, có thể mất thông tin do grounding sai hoặc global bị mờ. Cả hai có thể làm hỏng câu vốn đúng.
+\item MSE, residual norm và CER không tự chứng minh cơ chế nhận dạng ký tự tốt hơn. T06 dùng tọa độ và CER không chặn, khác OCR trên crop. Không khẳng định module khôi phục chính xác thông tin vật lý đã mất.
+\item T01 đo registered FLOPs, có toán tử chưa được hỗ trợ; timing tuần tự trên từng tiến trình. T02 chưa có số hoàn chỉnh; chi phí live grounding nhánh Danh và đối chứng deblurring chưa được xác nhận. Không khái quát lợi thế hiệu suất của S1b sang mọi latent module.
+\item Chưa xác nhận khả năng tái lập toàn bộ source code từ repository công khai. Các cấu hình kỹ thuật đã có được ghi trong phụ lục; các giá trị còn thiếu cần cập nhật từ handoff.
+\end{itemize}
+\Needspace{6\baselineskip}
+\subsection{Hướng phát triển}
+Trước hết, đánh giá trên tập holdout độc lập và nhiều seed để kiểm tra tính ổn định. Mở rộng suy giảm sang ảnh tự nhiên, nhiều severity và mixed degradation; bổ sung phép đo khả năng từ chối trả lời khi không đủ thông tin nếu hướng tới ứng dụng thực. Đo chi phí toàn pipeline bao gồm selector, grounding và peak memory thực tế.
+
+Về phương pháp, Oracle tạo động cơ cho text-aware hoặc query-aware selective residual, trong đó module ưu tiên vùng cần hiệu chỉnh và hạn chế tác động lên token vốn hữu ích. T04 gợi ý khảo sát giảm trọng số MSE, trọng số theo vùng hoặc loss biểu diễn có chọn lọc. Ngoài khớp từng token, có thể nghiên cứu quan hệ lân cận và tương quan giữa token bằng relational loss, đồng thời đánh giá ablation với ngân sách matched. Các hướng Utility, SR/Multi-level và kiến trúc mới chỉ là nghiên cứu tiếp, không phải kết quả đã hoàn tất trong phạm vi báo cáo này.
+\Needspace{6\baselineskip}
+\subsection{Kết luận}
+Đồ án cho thấy hiệu chỉnh latent trên một VLM đóng băng có thể cải thiện TextVQA dưới các suy giảm tổng hợp. ROI Enhancer và S1b là hai thiết kế độc lập cùng hướng đến mục tiêu downstream. Kết quả T01 định lượng sự đánh đổi giữa chi phí và accuracy: SwinIR cho accuracy cao hơn, S1b có module nhỏ và latency thấp hơn trong benchmark chung. Oracle và ablation loss chỉ ra rằng giá trị của feature đối với tác vụ không nhất thiết đồng nhất với việc tái tạo toàn bộ feature CLEAN. Các kết quả tạo cơ sở thực nghiệm cho hướng task-oriented selective latent restoration, đồng thời xác định rõ giới hạn cần giải quyết trước khi triển khai trên dữ liệu thực.

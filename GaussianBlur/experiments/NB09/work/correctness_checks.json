@@ -1,0 +1,22 @@
+{
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "frozen_model_pending_load": false,
+  "radius0_unfiltered_rgb": true,
+  "radius0_gaussian_operator_identity": true,
+  "radius2_full_image_matches_prior_operator": true,
+  "roi_real": 980,
+  "roi_full_image_fallback": 20,
+  "roi_geometry_valid": true,
+  "source_hashes_locked": true,
+  "blur_before_crop": true,
+  "manifest_content_hash": "a0706a38269922c84e0b47cf0b41098a92401f4a81421f52dc511d98276b314c",
+  "qwen_frozen": true,
+  "enhancer_frozen_inference": true,
+  "no_psu_module": true,
+  "radius2_roi_matches_notebook07_runner": true,
+  "residual_scale": 1.0,
+  "residual_cap": 0.5,
+  "global_tokens_unchanged": true,
+  "only_roi_features_replaced": true,
+  "first_question_id": 34602
+}

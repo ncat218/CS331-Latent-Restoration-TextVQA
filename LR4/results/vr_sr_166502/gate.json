@@ -1,0 +1,22 @@
+{
+ "dev_run": "/datastore/dungmt/textvqa/Tuan/qlrg-restore2/runs/r2-20261126",
+ "rule": "VR-A0 LR4 ci_low > 0 and VR-A0 CLEAN delta >= -1.0",
+ "run": true,
+ "lr4": {
+  "ci_high": 2.8422901810786168,
+  "ci_low": 0.8627177400621632,
+  "delta_pp": 1.8571839907860639,
+  "improved": 254,
+  "n": 3473,
+  "worsened": 192
+ },
+ "clean": {
+  "ci_high": 0.2855067705941489,
+  "ci_low": -0.7896675180151418,
+  "delta_pp": -0.2591419522027066,
+  "improved": 67,
+  "n": 3473,
+  "worsened": 80
+ },
+ "reason": "passed"
+}

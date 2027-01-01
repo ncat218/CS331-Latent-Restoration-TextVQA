@@ -1,0 +1,187 @@
+{
+  "n_boot": 10000,
+  "seed": 1515,
+  "cluster": "image_id",
+  "comparisons": {
+    "B12_minus_B11": {
+      "a": "B11",
+      "b": "B12",
+      "delta": -0.181,
+      "ci95": [
+        -0.2117,
+        -0.1505
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "wins": 80,
+      "losses": 271,
+      "ties": 649,
+      "both_full_correct": 338,
+      "both_not_full_correct": 388,
+      "a_only_full_correct": 211,
+      "b_only_full_correct": 63,
+      "changed_answers": 643,
+      "changed_scores": 351,
+      "p_holm": 0.0008999100089991002
+    },
+    "B6_minus_B11": {
+      "a": "B11",
+      "b": "B6",
+      "delta": 0.0183,
+      "ci95": [
+        0.00010000000000000143,
+        0.0365
+      ],
+      "p_raw": 0.044995500449955005,
+      "wins": 68,
+      "losses": 48,
+      "ties": 884,
+      "both_full_correct": 512,
+      "both_not_full_correct": 393,
+      "a_only_full_correct": 37,
+      "b_only_full_correct": 58,
+      "changed_answers": 405,
+      "changed_scores": 116,
+      "p_holm": 0.22497750224977503
+    },
+    "B6_minus_B12": {
+      "a": "B12",
+      "b": "B6",
+      "delta": 0.1993,
+      "ci95": [
+        0.17149750000000002,
+        0.228
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "wins": 262,
+      "losses": 52,
+      "ties": 686,
+      "both_full_correct": 364,
+      "both_not_full_correct": 393,
+      "a_only_full_correct": 37,
+      "b_only_full_correct": 206,
+      "changed_answers": 632,
+      "changed_scores": 314,
+      "p_holm": 0.0008999100089991002
+    },
+    "B14_minus_B12": {
+      "a": "B12",
+      "b": "B14",
+      "delta": 0.006900000000000001,
+      "ci95": [
+        -0.0087,
+        0.023202499999999966
+      ],
+      "p_raw": 0.38876112388761125,
+      "wins": 47,
+      "losses": 41,
+      "ties": 912,
+      "both_full_correct": 370,
+      "both_not_full_correct": 559,
+      "a_only_full_correct": 31,
+      "b_only_full_correct": 40,
+      "changed_answers": 441,
+      "changed_scores": 88,
+      "p_holm": 1
+    },
+    "B14_minus_B3": {
+      "a": "B3",
+      "b": "B14",
+      "delta": 0.021799999999999996,
+      "ci95": [
+        0.0022975000000000014,
+        0.041400000000000006
+      ],
+      "p_raw": 0.030396960303969604,
+      "wins": 78,
+      "losses": 53,
+      "ties": 869,
+      "both_full_correct": 344,
+      "both_not_full_correct": 550,
+      "a_only_full_correct": 40,
+      "b_only_full_correct": 66,
+      "changed_answers": 542,
+      "changed_scores": 131,
+      "p_holm": 0.18238176182381763
+    },
+    "C35_roi_minus_C20_roi": {
+      "a": "B12",
+      "b": "C35_ROI",
+      "delta": 0.006199999999999999,
+      "ci95": [
+        -0.0111,
+        0.023799999999999998
+      ],
+      "p_raw": 0.49265073492650735,
+      "wins": 53,
+      "losses": 50,
+      "ties": 897,
+      "both_full_correct": 363,
+      "both_not_full_correct": 556,
+      "a_only_full_correct": 38,
+      "b_only_full_correct": 43,
+      "changed_answers": 369,
+      "changed_scores": 103,
+      "p_holm": 1
+    },
+    "C50_roi_minus_C20_roi": {
+      "a": "B12",
+      "b": "C50_ROI",
+      "delta": 0.0429,
+      "ci95": [
+        0.0227,
+        0.06360249999999996
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "wins": 86,
+      "losses": 44,
+      "ties": 870,
+      "both_full_correct": 368,
+      "both_not_full_correct": 527,
+      "a_only_full_correct": 33,
+      "b_only_full_correct": 72,
+      "changed_answers": 416,
+      "changed_scores": 130,
+      "p_holm": 0.0008999100089991002
+    },
+    "C35_fusion_minus_C20_fusion": {
+      "a": "B6",
+      "b": "C35_FUSION",
+      "delta": 0.0066,
+      "ci95": [
+        -0.0038000000000000004,
+        0.017302499999999964
+      ],
+      "p_raw": 0.22777722227777222,
+      "wins": 25,
+      "losses": 18,
+      "ties": 957,
+      "both_full_correct": 556,
+      "both_not_full_correct": 410,
+      "a_only_full_correct": 14,
+      "b_only_full_correct": 20,
+      "changed_answers": 135,
+      "changed_scores": 43,
+      "p_holm": 0.9111088891110889
+    },
+    "C50_fusion_minus_C20_fusion": {
+      "a": "B6",
+      "b": "C50_FUSION",
+      "delta": 0.005199999999999999,
+      "ci95": [
+        -0.0073999999999999995,
+        0.0179
+      ],
+      "p_raw": 0.43475652434756523,
+      "wins": 30,
+      "losses": 26,
+      "ties": 944,
+      "both_full_correct": 550,
+      "both_not_full_correct": 406,
+      "a_only_full_correct": 20,
+      "b_only_full_correct": 24,
+      "changed_answers": 172,
+      "changed_scores": 56,
+      "p_holm": 1
+    }
+  }
+}

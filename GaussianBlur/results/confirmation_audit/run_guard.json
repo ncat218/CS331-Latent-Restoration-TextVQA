@@ -1,0 +1,10 @@
+{
+  "eval_manifest_sha256": "962b80e3d15109ad44ed862f5ab48ab1064fb564762c6b24b5c3fd221ae8be23",
+  "source_qwen_sha256": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+  "source_metrics_sha256": "b2a8870ddd1f0114cc257e41d8b6dd8d55b764674389910b62d703bdc4c5e517",
+  "tuan_lr4_source_sha256": "7948f7c5ea344f893b3f762fd033966f6b6d306bb8a77857159f1adba511e4d8",
+  "ckpt_sha256": {
+    "B1_blur": "ab6a903b7bff72115e96baa8e3ad8fd4d351c081991bef9ad38ab95cb157e2b8",
+    "B2_lr4": "a7c9a0fd61ff840da9b56fabbfbfb009f06bfeaf9b2cf5d58ecf514597edadb1"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "dataset_counts": {
+    "textvqa_train_qa": 34602,
+    "textvqa_train_images": 21953,
+    "textocr_train_images": 21778,
+    "textocr_train_anns": 1052354
+  },
+  "all_train": {
+    "n": 34602,
+    "unique_images": 21953,
+    "textocr_images": 34331,
+    "exact_any": 16375,
+    "exact_unique": 12780,
+    "exact_multiple": 3595,
+    "relaxed_only": 1239,
+    "partial_only": 8934,
+    "unmatched": 8071,
+    "multiword": 10163,
+    "numeric": 7972,
+    "punctuation": 3653,
+    "roi_available": 0,
+    "roi_fallback": 0,
+    "exact_inside_any": 0,
+    "exact_clipped_any": 0,
+    "exact_outside_any": 0,
+    "usable_unique_exact_inside": 0
+  },
+  "roi_train_1200": {
+    "n": 1200,
+    "unique_images": 1200,
+    "textocr_images": 1188,
+    "exact_any": 569,
+    "exact_unique": 434,
+    "exact_multiple": 135,
+    "relaxed_only": 36,
+    "partial_only": 317,
+    "unmatched": 280,
+    "multiword": 359,
+    "numeric": 281,
+    "punctuation": 100,
+    "roi_available": 1200,
+    "roi_fallback": 15,
+    "exact_inside_any": 319,
+    "exact_clipped_any": 135,
+    "exact_outside_any": 208,
+    "usable_unique_exact_inside": 250
+  },
+  "leakage": {
+    "roi_train_vs_eval_qid": 0,
+    "roi_train_vs_eval_image": 0,
+    "all_train_vs_eval_image": 0,
+    "eval_manifest_results_seen": true
+  }
+}

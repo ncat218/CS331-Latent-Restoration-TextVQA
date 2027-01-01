@@ -1,0 +1,83 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5,T1]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{mathptmx}
+\usepackage[a4paper,left=3cm,right=2.5cm,top=2.5cm,bottom=2.5cm,headheight=13pt,headsep=10pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array,longtable,multirow,caption,float,enumitem,xcolor,fancyhdr,titlesec,setspace,tikz,hyperref,url,needspace,xurl}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{uitblue}{HTML}{1E3278}
+\definecolor{sectionblue}{HTML}{3478F6}
+\definecolor{grayhead}{HTML}{505050}
+\hypersetup{colorlinks=true,linkcolor=uitblue,citecolor=uitblue,urlcolor=uitblue,pdftitle={CS331 - Latent Visual Feature Restoration},pdfauthor={Nguyen Chau Anh Tuan; Nguyen Duc Danh}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{grayhead}CS331 -- Thị giác máy tính nâng cao}
+\fancyhead[R]{\small\color{grayhead}UIT -- ĐHQG TP.HCM}
+\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\section}{\large\bfseries\color{uitblue}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{sectionblue}}{\thesubsection}{0.65em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{uitblue}}{\thesubsubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .5ex}{1.2ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .4ex}{.8ex}
+\setcounter{tocdepth}{2}\setstretch{1.35}\setlength{\parindent}{1cm}\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em,topsep=4pt,itemsep=2pt}
+\captionsetup{font=small,labelfont={bf,color=uitblue},labelsep=colon,skip=6pt}
+\captionsetup[table]{position=top}
+\renewcommand{\arraystretch}{1.18}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\fig}[3][.95]{\begin{figure}[H]\centering\includegraphics[width=#1\linewidth]{figures/#2}\caption{#3}\end{figure}}
+% Hình gốc: upload đúng tên vào figures/. Ưu tiên PDF vector, sau đó PNG/JPG.
+\newcommand{\asset}[3]{% width, max height, filename without extension
+  \IfFileExists{figures/#3.pdf}{\includegraphics[width=#1,height=#2,keepaspectratio]{figures/#3.pdf}}{%
+  \IfFileExists{figures/#3.png}{\includegraphics[width=#1,height=#2,keepaspectratio]{figures/#3.png}}{%
+  \IfFileExists{figures/#3.jpg}{\includegraphics[width=#1,height=#2,keepaspectratio]{figures/#3.jpg}}{%
+  \fbox{\parbox[c][#2][c]{\dimexpr#1-2\fboxsep-2\fboxrule\relax}{\centering\small\color{grayhead}Chờ hình gốc\\[4pt]\texttt{\detokenize{#3}}}}}}}%
+}
+\newcommand{\originalfig}[3][.95]{\begin{figure}[H]\centering\asset{#1\linewidth}{.22\textheight}{#2}\caption{#3}\end{figure}}
+
+\newcommand{\pending}[1]{\textcolor{grayhead}{[Chưa xác nhận: #1]}}
+\newcommand{\pp}{\,\text{pp}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2194}{\ensuremath{\leftrightarrow}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\leq}}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\DeclareUnicodeCharacter{2193}{\ensuremath{\downarrow}}
+\DeclareUnicodeCharacter{2011}{-}
+\DeclareUnicodeCharacter{2013}{--}
+\DeclareUnicodeCharacter{2014}{---}
+\DeclareUnicodeCharacter{2019}{'}
+\DeclareUnicodeCharacter{201C}{``}
+\DeclareUnicodeCharacter{201D}{''}
+\DeclareUnicodeCharacter{00A0}{~}
+\graphicspath{{figures/}}
+% Khi chỉ chỉnh văn bản: bỏ dấu % ở dòng sau để bỏ qua render ảnh.
+% \setkeys{Gin}{draft}
+\addto\captionsvietnamese{\renewcommand{\contentsname}{MỤC LỤC}\renewcommand{\listfigurename}{Danh mục hình}\renewcommand{\listtablename}{Danh mục bảng}\renewcommand{\refname}{Tài liệu tham khảo}}
+\begin{document}
+\input{sections/00_cover}
+\pagenumbering{roman}
+\input{sections/00_frontmatter}
+\clearpage
+\tableofcontents
+\clearpage
+\listoffigures
+\listoftables
+\clearpage
+\pagenumbering{arabic}
+\input{sections/01_introduction}
+\input{sections/02_background}
+\input{sections/03_problem}
+\input{sections/04_method}
+\input{sections/05_setup}
+\input{sections/06_results}
+\input{sections/07_conclusion}
+\clearpage
+\input{sections/references}
+\clearpage
+\appendix
+\input{sections/appendix}
+\end{document}

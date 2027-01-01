@@ -1,0 +1,9 @@
+selection,arm,checkpoint_step,n,soft_accuracy
+fixed,raw,,1000,0.6802
+fixed,full,800,1000,0.6908
+fixed,single_level,800,1000,0.6906
+fixed,no_spatial,800,1000,0.6907000000000001
+best,raw,,1000,0.6802
+best,full,300,1000,0.6892999999999999
+best,single_level,800,1000,0.6906
+best,no_spatial,800,1000,0.6907000000000001

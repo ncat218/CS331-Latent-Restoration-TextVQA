@@ -1,0 +1,40 @@
+{
+  "n_questions": 1000,
+  "n_images": 1000,
+  "seed": 1806,
+  "n_boot": 10000,
+  "accuracy": {
+    "A0": 0.6802,
+    "A1": 0.6371,
+    "A2": 0.692,
+    "A3": 0.651
+  },
+  "gain_blur": {
+    "mean": 0.011800000000000001,
+    "ci95": [
+      0.0005,
+      0.0235
+    ],
+    "improved": 36,
+    "worsened": 22,
+    "unchanged": 942
+  },
+  "gain_lr4": {
+    "mean": 0.013900000000000001,
+    "ci95": [
+      0.0028,
+      0.0254
+    ],
+    "improved": 35,
+    "worsened": 18,
+    "unchanged": 947
+  },
+  "delta_gain_lr4_minus_blur": {
+    "mean": 0.0020999999999999986,
+    "ci95": [
+      -0.011999999999999999,
+      0.0158
+    ]
+  },
+  "unit": "accuracy fraction; multiply by 100 for percentage points"
+}

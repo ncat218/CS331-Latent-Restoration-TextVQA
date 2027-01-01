@@ -1,0 +1,31 @@
+{
+  "architecture": "Full Enhancer",
+  "reference": "Notebook 06 no_psu step 800",
+  "branches": {
+    "b": "OCR CE + token KD",
+    "c": "OCR CE + token KD + teacher attention VF",
+    "d": "OCR CE + token KD + TextOCR polygon VF"
+  },
+  "optimizer": "Notebook 06 AdamW",
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_steps": 50,
+  "updates_per_branch": 800,
+  "effective_batch": 8,
+  "blur_radius": 2.0,
+  "kd_temperature": 4.0,
+  "loss_weights": {
+    "lambda_k": 1.3715057681229086,
+    "lambda_attention": 14.69662417918899,
+    "lambda_polygon": 14.69662417918899
+  },
+  "attention_rule": "late",
+  "psu": false,
+  "vqa_loss": false,
+  "semantic_contrastive": false,
+  "residual_scale": 1.0,
+  "residual_cap": 0.5,
+  "vision_dtype": "fp32",
+  "llm_dtype": "fp16",
+  "ocr_holdout_selection": "minimum capped macro CER every 100 steps"
+}

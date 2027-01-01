@@ -1,0 +1,10 @@
+{
+  "run_hash": "53b84f0fe92836e53433203f92fbbc95fa36cb542112a0e4001a080415829e10",
+  "checkpoint_step": 300,
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "n_questions": 1000,
+  "n_images": 1000,
+  "n_unique_rois": 1000,
+  "roi_source": "fallback_qwen3b_grounding",
+  "validation": "image and ROI bounds checked"
+}

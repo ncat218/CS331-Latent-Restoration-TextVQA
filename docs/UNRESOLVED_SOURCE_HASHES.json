@@ -1,0 +1,80 @@
+[
+  {
+    "metadata": "LR4/src/snapshots/qlrg-crossdeg/preflight-20261210/binding.json",
+    "field": "worker_hashes.selector.py",
+    "sha256": "8f8ca4cfdd04324e1981aaea7bad6fb22bf958e2a08f231798228d7fd9cee107",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/results/post_report/T01_T06/protocol.json",
+    "field": "sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/results/post_report/T01_T06/T03.json",
+    "field": "protocol.sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/results/post_report/T01_T06/T05.json",
+    "field": "protocol.sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/results/post_report/T04_recovery_audit/T04.json",
+    "field": "protocol.sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/experiments/post_report/completion-bench-v1/protocol.json",
+    "field": "sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/experiments/post_report/completion-bench-v1/T01.json",
+    "field": "protocol.sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/experiments/post_report/completion-bench-v1/T03.json",
+    "field": "protocol.sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/experiments/post_report/completion-bench-v1/T04.json",
+    "field": "protocol.sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "LR4/experiments/post_report/completion-bench-v1/T05.json",
+    "field": "protocol.sources./datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/sdrpn_select.py",
+    "sha256": "63fac7df20f472079690128531334bb7eccf3b4ecd6481c46c0f199956c33d92",
+    "matching_files": []
+  },
+  {
+    "metadata": "GaussianBlur/results/confirmation_audit/SHA256.json",
+    "field": "read_metadata.py",
+    "sha256": "4f989c88d894a06f6dc9720ce69474d49fb8334752f7232ae352f35488b6e17e",
+    "matching_files": []
+  },
+  {
+    "metadata": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/runs/B2_lr4_v2/run_guard.json",
+    "field": "source_hashes.src/train_pair.py",
+    "sha256": "cbae1d9b19191204cfbf8bbfb16ffe33e73c5384c9d1c096fd95376558a0acee",
+    "matching_files": []
+  },
+  {
+    "metadata": "GaussianBlur/experiments/NB08/runs/run_20261128_h200_v1/work/run_lock_v1.json",
+    "field": "source_hashes.experiment08.py",
+    "sha256": "06f6297160e2224b5c2aa680e8cc3f8255cc4410148058426509997d36a63de7",
+    "matching_files": []
+  }
+]

@@ -1,0 +1,43 @@
+\Needspace{8\baselineskip}
+\section{Phát biểu bài toán}
+\Needspace{6\baselineskip}
+\subsection{Đầu vào và đầu ra (Input, Output)}
+Cho tập dữ liệu $\mathcal D=\{(I_i,q_i,A_i)\}_{i=1}^{n}$, trong đó $I_i$ là ảnh RGB gốc kích thước $W\times H$, $q_i$ là câu hỏi và $A_i=\{a_i^{(1)},\ldots,a_i^{(10)}\}$ là tập đáp án tham chiếu. Ảnh suy giảm được tạo bởi toán tử $D_d$:
+\begin{equation}\widetilde I_i=D_d(I_i),\qquad d\in\{\text{Blur},\text{LR4}\}.\end{equation}
+Đầu vào khi suy luận là $(\widetilde I_i,q_i)$; đầu ra là chuỗi đáp án ngắn $\hat a_i$. Ảnh CLEAN, transcript và đáp án chỉ được dùng cho huấn luyện hoặc đánh giá/chẩn đoán khi phù hợp, không phải đầu vào của phương pháp chính khi suy luận.
+\Needspace{6\baselineskip}
+\subsection{Mô hình hóa suy giảm}
+Gaussian Blur có thể biểu diễn dưới dạng tích chập $D_{\mathrm{Blur}}(I)=K*I$ với kernel làm trơn Gaussian. Thiết lập chính sử dụng radius $r=2$; radius của thư viện không được tự đồng nhất với $\sigma$. LR4 giảm mỗi chiều bốn lần bằng bicubic và phóng về kích thước gốc:
+\begin{equation}D_{\mathrm{LR4}}(I)=\operatorname{Up}_{W,H}\left(\operatorname{Down}_{\max(1,\lfloor W/4\rfloor),\max(1,\lfloor H/4\rfloor)}(I)\right).\end{equation}
+Ví dụ ảnh $1200\times800$ được giảm còn $300\times200$ rồi phóng về $1200\times800$. Số pixel trung gian giảm xấp xỉ 16 lần.
+\Needspace{6\baselineskip}
+\subsection{Mô hình hóa hiệu chỉnh latent}
+Gọi $E$ là Vision Encoder, $M$ là Merger, $G$ là LLM. Với view đầu vào $U$ (toàn ảnh hoặc crop), đặc trưng cơ sở và đặc trưng sau hiệu chỉnh được viết:
+\begin{align}F_d &= M(E(U)),\\ F_r &= F_d+\Delta_\theta.\end{align}
+Trong S1b, $\Delta_\theta=R_\theta(F_d)$; trong ROI Enhancer, module nhận thêm các feature trung gian của ViT. LLM dự đoán:
+\begin{align}\hat a_{\mathrm{LR4}}&=G(F_r,q),\\ \hat a_{\mathrm{Blur}}&=G(F_g,F_r,q),\end{align}
+trong đó $F_g$ là đặc trưng toàn cảnh giữ nguyên. Mục tiêu downstream là tối đa hóa kỳ vọng điểm VQA $\mathbb E[s(\hat a,A)]$; đây là mục tiêu đánh giá, không phải loss khả vi trực tiếp. Hai phương pháp dùng surrogate loss khác nhau.
+\Needspace{6\baselineskip}
+\subsection{Ràng buộc kiểm chứng}
+Backbone đóng băng, chỉ cập nhật module bổ sung. Không cung cấp ảnh CLEAN, nhãn TextOCR hay đáp án chuẩn khi suy luận. Oracle được tách khỏi pipeline triển khai. Mỗi đối chứng phải sử dụng cùng tập câu, điều kiện suy giảm và protocol; khác biệt token, thiết bị, checkpoint và phạm vi profiler phải công bố. Soft Accuracy là tiêu chí chính, CER và feature alignment là chỉ báo bổ trợ. Đồ án không yêu cầu tái tạo ảnh RGB.
+
+\Needspace{8\baselineskip}
+\subsection{Hình minh họa bài toán}\label{subsec:problem-illustration}
+Xét cùng một ảnh chứa chữ trong cảnh tự nhiên. Ba điều kiện CLEAN, Gaussian Blur ($r=2$) và LR4 được tạo từ cùng ảnh gốc, giữ nguyên câu hỏi và đáp án tham chiếu. Gaussian Blur làm nhòe nét chữ, còn LR4 làm mất chi tiết do giảm lấy mẫu rồi phóng về kích thước ban đầu.
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{.31\linewidth}\centering
+\asset{\linewidth}{36mm}{example_clean}\\[3pt]\textbf{(a) CLEAN}
+\end{minipage}\hfill
+\begin{minipage}[t]{.31\linewidth}\centering
+\asset{\linewidth}{36mm}{example_blur}\\[3pt]\textbf{(b) Blur ($r=2$)}
+\end{minipage}\hfill
+\begin{minipage}[t]{.31\linewidth}\centering
+\asset{\linewidth}{36mm}{example_lr4}\\[3pt]\textbf{(c) LR4}
+\end{minipage}
+\caption{Minh họa ba điều kiện đầu vào trên cùng ảnh (Q34803).}\label{fig:degradation-example}
+\end{figure}
+\noindent\textbf{Câu hỏi:} \textit{What does the text below the Japanese characters say?}\\
+\textbf{Đáp án tham chiếu:} JR HIGHWAY BUS.
+
+Mục tiêu của bài toán là trả lời đúng câu hỏi từ ảnh suy giảm, không yêu cầu phục hồi toàn bộ ảnh RGB hoặc mọi dòng chữ trong ảnh. Hình~\ref{fig:degradation-example} chỉ minh họa đầu vào, không đại diện cho một phép đo accuracy.

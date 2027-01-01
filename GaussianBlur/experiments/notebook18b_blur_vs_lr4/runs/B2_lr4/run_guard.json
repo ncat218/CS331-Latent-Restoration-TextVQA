@@ -1,0 +1,13 @@
+{
+  "arm": "B2_lr4",
+  "source_train_llm_sha256": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+  "source_train_data_sha256": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+  "source_trainer_sha256": "7216d71ade0be3420e736735a4c24ede5e693d2740f5e04f86b5857428fb9e54",
+  "tuan_lr4_source_sha256": "7948f7c5ea344f893b3f762fd033966f6b6d306bb8a77857159f1adba511e4d8",
+  "train_manifest_sha256": "04f5c9222d1c80007e74aacf6df074dcec09f7b5d10951dcea5384d7eee11929",
+  "dev_manifest_sha256": "c1cf0e65e2299fd2e7e829af020f589c93fac4e3bbdc6b864626eb4949e9fb03",
+  "nb06_checkpoint_reference_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "optimizer_updates": 800,
+  "effective_batch": 8,
+  "degradation": "Tuan LR4 bicubic floor-div4 up-original"
+}

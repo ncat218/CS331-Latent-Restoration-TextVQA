@@ -1,0 +1,68 @@
+{
+  "film_minus_baseline": {
+    "a": "baseline",
+    "b": "film",
+    "delta": -0.0066,
+    "ci95": [
+      -0.013800000000000002,
+      9.999999999999987e-05
+    ],
+    "p_unadjusted": 0.0807919208079192,
+    "improved": 5,
+    "worsened": 12,
+    "unchanged": 983,
+    "changed_answers": 67,
+    "p_holm": 0.24237576242375763,
+    "ocr": {
+      "delta_capped_cer": -6.802721088435354e-05,
+      "ci95": [
+        -0.0002040816326530606,
+        0.0
+      ]
+    }
+  },
+  "control_minus_baseline": {
+    "a": "baseline",
+    "b": "control",
+    "delta": -0.0023,
+    "ci95": [
+      -0.008,
+      0.0027
+    ],
+    "p_unadjusted": 0.48465153484651535,
+    "improved": 4,
+    "worsened": 6,
+    "unchanged": 990,
+    "changed_answers": 41,
+    "p_holm": 0.48465153484651535,
+    "ocr": {
+      "delta_capped_cer": 0.0036686430978899974,
+      "ci95": [
+        -0.006224100461148884,
+        0.014540833633648362
+      ]
+    }
+  },
+  "film_minus_control": {
+    "a": "control",
+    "b": "film",
+    "delta": -0.0043,
+    "ci95": [
+      -0.0108,
+      0.0019000000000000004
+    ],
+    "p_unadjusted": 0.2243775622437756,
+    "improved": 4,
+    "worsened": 9,
+    "unchanged": 987,
+    "changed_answers": 56,
+    "p_holm": 0.4487551244875512,
+    "ocr": {
+      "delta_capped_cer": -0.0037366703087743512,
+      "ci95": [
+        -0.014579701338762768,
+        0.0063099179644299334
+      ]
+    }
+  }
+}

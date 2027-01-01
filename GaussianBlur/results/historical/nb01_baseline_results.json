@@ -1,0 +1,108 @@
+{
+  "configs": [
+    "A",
+    "B",
+    "C"
+  ],
+  "n_manifest_entries": 1000,
+  "n_excluded_common": 0,
+  "excluded": {},
+  "n_failed_per_config": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "subsets": {
+    "all": {
+      "n": 1000,
+      "accuracy": {
+        "A": 78.72,
+        "B": 66.43,
+        "C": 66.44
+      },
+      "accuracy_ci95": {
+        "A": [
+          76.36,
+          81.05
+        ],
+        "B": [
+          63.68000000000001,
+          69.14025000000001
+        ],
+        "C": [
+          63.67999999999999,
+          69.21000000000001
+        ]
+      },
+      "exp1_B_minus_A": {
+        "diff": -12.29000000000001,
+        "ci95": [
+          -14.67,
+          -9.879999999999999
+        ],
+        "improved": 51,
+        "worsened": 190,
+        "unchanged": 759
+      },
+      "exp2_C_minus_B": {
+        "diff": 0.010000000000002274,
+        "ci95": [
+          -1.5,
+          1.53
+        ],
+        "improved": 49,
+        "worsened": 49,
+        "unchanged": 902
+      }
+    },
+    "real_roi": {
+      "n": 982,
+      "accuracy": {
+        "A": 78.75763747454175,
+        "B": 66.9857433808554,
+        "C": 67.15885947046843
+      },
+      "accuracy_ci95": {
+        "A": [
+          76.32357433808554,
+          81.08961303462321
+        ],
+        "B": [
+          64.15478615071282,
+          69.74541751527494
+        ],
+        "C": [
+          64.31771894093686,
+          69.96945010183299
+        ]
+      },
+      "exp1_B_minus_A": {
+        "diff": -11.771894093686356,
+        "ci95": [
+          -14.276985743380855,
+          -9.348268839103868
+        ],
+        "improved": 50,
+        "worsened": 180,
+        "unchanged": 752
+      },
+      "exp2_C_minus_B": {
+        "diff": 0.17311608961303926,
+        "ci95": [
+          -1.364562118126273,
+          1.6904276985743378
+        ],
+        "improved": 49,
+        "worsened": 46,
+        "unchanged": 887
+      }
+    }
+  },
+  "meta": {
+    "n_boot": 10000,
+    "bootstrap_seed": 1337,
+    "manifest_hash": "bf78737b5e3bc152422fc5b2bcf6bb704fac14e3773573696acc67a32a062a44",
+    "roi_source": "fallback_qwen3b_grounding (zero-shot Qwen3B, KHÔNG phải Vision-RL2)",
+    "note": "Đo lại trên Kaggle T4 (vision FP32 + LM FP16); KHÔNG so sánh với số H200."
+  }
+}

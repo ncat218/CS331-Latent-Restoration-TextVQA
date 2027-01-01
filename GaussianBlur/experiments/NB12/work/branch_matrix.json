@@ -1,0 +1,27 @@
+{
+  "main": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e0",
+    "e",
+    "f",
+    "g",
+    "h",
+    "h0"
+  ],
+  "planned_primary": [
+    "b-a",
+    "c-b",
+    "d-c",
+    "e-a",
+    "f-e",
+    "g-f",
+    "h-g"
+  ],
+  "controlled": [
+    "e-e0",
+    "h-h0"
+  ]
+}

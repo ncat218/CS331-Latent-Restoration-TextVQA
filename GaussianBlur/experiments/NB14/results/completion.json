@@ -1,0 +1,8 @@
+{
+  "run_hash": "53b84f0fe92836e53433203f92fbbc95fa36cb542112a0e4001a080415829e10",
+  "factorial_complete": true,
+  "feature_diagnostics_complete": true,
+  "general_ocr_complete": true,
+  "postprocess_complete": true,
+  "annotation_dependent_skipped": true
+}

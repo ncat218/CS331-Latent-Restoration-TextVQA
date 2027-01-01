@@ -1,0 +1,15 @@
+{
+  "question_embeddings_differ": true,
+  "question_embedding_dim": 2048,
+  "qwen_frozen": true,
+  "vqa_train_unique": 1100,
+  "vqa_validation_unique": 100,
+  "ocr_pool_after_exclusion": 550757,
+  "qwen_model": "/datastore/dungmt/textvqa/data/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "initial_gpu_vram": {
+    "allocated_gb": 8.847,
+    "reserved_gb": 9.328,
+    "free_gb": 25.351,
+    "total_gb": 34.897
+  }
+}

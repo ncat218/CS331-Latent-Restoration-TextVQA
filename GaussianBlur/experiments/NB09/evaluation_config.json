@@ -1,0 +1,21 @@
+{
+  "radii": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "questions": 1000,
+  "recognition_crops": 200,
+  "systems": [
+    "raw",
+    "enhanced"
+  ],
+  "checkpoint": "Notebook 06 no_psu/best.pt, step 300",
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "roi_policy": "fixed coordinates generated at radius 2",
+  "blur": "PIL.ImageFilter.GaussianBlur(radius=r) on full image before crop; r=0 uses unfiltered RGB image",
+  "training": false,
+  "evaluation": "retrospective locked Notebook 07 cohort"
+}

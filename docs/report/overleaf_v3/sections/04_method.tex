@@ -1,0 +1,85 @@
+\Needspace{8\baselineskip}
+\section{Phương pháp giải quyết}
+\Needspace{6\baselineskip}
+\subsection{Tổng quan hai workflow}
+Hai nhánh của nhóm cùng giữ Qwen2.5-VL-3B-Instruct đóng băng, hiệu chỉnh visual token tại đầu ra Merger và để LLM sinh đáp án. Nhánh Gaussian Blur tập trung vào ROI (Region of Interest) theo câu hỏi; nhánh LR4 xây dựng module S1b toàn ảnh. Chúng khác về kiến trúc, dữ liệu, phạm vi hiệu chỉnh và tín hiệu học. Việc chọn hai thiết kế cho phép nghiên cứu vai trò thông tin cục bộ và toàn cảnh, nhưng không tạo thành so sánh chỉ thay đổi một yếu tố.
+\Needspace{6\baselineskip}
+\subsection{Workflow A: PlugNet-inspired ROI Enhancer}
+\Needspace{6\baselineskip}
+\subsubsection{Grounding, crop và mã hóa hai view}
+Ảnh mờ toàn cảnh cung cấp ngữ cảnh; crop từ ảnh mờ cung cấp góc nhìn tập trung vào vùng có thể chứa chữ liên quan. Qwen grounding nhận ảnh và câu hỏi, dự đoán hộp $[x_1,y_1,x_2,y_2]$. Tọa độ được quy đổi về kích thước ảnh đầu vào, mở rộng thêm 20\% chiều rộng và chiều cao về mỗi phía, giới hạn trong biên ảnh. Đây là cấu hình lấy thêm ngữ cảnh, không phải tỷ lệ tối ưu đã chứng minh. Không sử dụng hộp TextOCR chuẩn khi inference.
+\originalfig{roi_workflow}{Luồng global giữ nguyên và luồng ROI được hiệu chỉnh.}
+Global và ROI được encode độc lập bởi Vision Encoder và Merger dùng chung trọng số. Chuỗi global $F_g$ giữ nguyên; chuỗi ROI $x\in\mathbb R^{N_r\times2048}$ được hiệu chỉnh. LLM nhận cả hai view cùng câu hỏi theo cơ chế multi-image của Qwen. Crop diễn ra ở pixel, nhưng enhancement diễn ra ở latent.
+\Needspace{6\baselineskip}
+\subsubsection{Multi-level feature fusion}
+Bốn ViT tap ở block 7, 15, 23, 31 cung cấp đặc trưng tại các độ sâu khác nhau. Các feature được căn lưới ROI bằng cách ghép nhóm bốn patch để có shape $[N_r,5120]$. Mỗi tap qua LayerNorm và Linear $5120\rightarrow512$. Token hậu Merger qua một nhánh LayerNorm và Linear $2048\rightarrow512$. Năm vector ở cùng vị trí được cộng, không concatenate tại bước fusion:
+\begin{equation}Z=\operatorname{GELU}\left(\sum_{k=1}^4 P_k(H_k)+P_x(x)\right),\quad Z\in\mathbb R^{N_r\times512}.\end{equation}
+\originalfig{multilevel_fusion}{Hợp nhất năm nguồn đặc trưng bằng phép cộng element-wise và GELU.}
+Các phép chiếu có trọng số riêng. Cách căn cùng lưới tránh tăng chiều theo số tap sau fusion. Không khẳng định bốn tầng được chọn là tối ưu; mục tiêu là khai thác thông tin bổ sung từ nhiều độ sâu.
+\Needspace{6\baselineskip}
+\subsubsection{Residual enhancement, gate và norm cap}
+$Z$ được đưa về lưới không gian để thực hiện depthwise convolution $3\times3$. Sau đó MLP với hai Linear $512\rightarrow512\rightarrow2048$ và GELU ở giữa dự đoán cập nhật. Công thức theo audit kỹ thuật của nhóm:
+\begin{align}Z_s &= Z+\operatorname{DWConv}_{3\times3}(Z),\\ \Delta_i &= \operatorname{MLP}(Z_{s,i}),\qquad u_i=\alpha\Delta_i,\\ y_i &=x_i+\operatorname{cap}(u_i,x_i),\\ \operatorname{cap}(u,x)&=u\,\min\left(1,\frac{0.5\lVert x\rVert_2}{\lVert u\rVert_2+\varepsilon}\right).
+\end{align}
+Công thức cap thể hiện nguyên lý giới hạn độ lớn cập nhật (với $\varepsilon$ nhỏ tránh chia 0); giá trị epsilon cụ thể cần đối chiếu code. Scalar gate $\alpha$ học chung, khởi tạo 0,1 và nhân trước cap. Với mỗi token, $\lVert y_i-x_i\rVert_2\leq0.5\lVert x_i\rVert_2$. Module có 12.900.353 tham số học được. Skip giữ lại biểu diễn cơ sở, gate và cap hạn chế thay đổi quá lớn, nhưng không đảm bảo mọi dự đoán tốt hơn.
+\originalfig{roi_enhancer}{Kiến trúc ROI Enhancer: residual DWConv, MLP, scalar gate trước norm cap và cộng residual với ROI gốc.}
+\Needspace{6\baselineskip}
+\subsubsection{Huấn luyện OCR và chuyển giao sang VQA}
+Trong huấn luyện, ảnh TextOCR được làm mờ rồi crop vùng chữ. Prompt OCR là \textit{Read all the text in the image.} Transcript hợp lệ là target; teacher forcing cấp prefix đúng. Với transcript gồm $T$ token $y_t$, loss là
+\begin{equation}\mathcal L_{\mathrm{OCR}}=-\frac1T\sum_{t=1}^T\log p_G(y_t\mid y_{<t},F_e,p_{\mathrm{OCR}}).\end{equation}
+$F_e$ là feature ROI đã hiệu chỉnh. Chỉ cập nhật Enhancer; gradient qua LLM frozen. Recipe có 800 updates với 8 crop/update (6.400 lượt lấy crop, có thể lặp); checkpoint no-PSU dùng cho NB14 được chọn tại bước 300. PSU và các loss khác chỉ là biến thể đã khảo sát. Trong suy luận VQA, thay prompt OCR bằng câu hỏi và bổ sung global context. Không dùng transcript chuẩn. Việc học OCR có thể hữu ích cho VQA nhưng khả năng chuyển giao phải được đo riêng.
+\originalfig{ocr_training}{Giám sát OCR qua LLM đóng băng; chỉ module Enhancer nhận cập nhật.}
+\Needspace{6\baselineskip}
+\subsection{Workflow B: Q-LRG S1b Full-image Restorer}
+\Needspace{6\baselineskip}
+\subsubsection{Động cơ từ Oracle S0}
+Trước khi xét thiết kế module, nhóm khảo sát liệu feature CLEAN tại vùng chữ có giá trị cho TextVQA. Giữ lưới token CLEAN và LR4 tương ứng; dùng mask $M_{\mathrm{text}}$ từ TextOCR để thay token ở vị trí vùng chữ:
+\begin{equation}F_{O2}=(1-M_{\mathrm{text}})\odot F_{\mathrm{LR4}}+M_{\mathrm{text}}\odot F_c.\end{equation}
+\originalfig{oracle}{Oracle thay feature cùng vị trí, không loại bỏ token.}
+Trên 792 câu hỏi thuộc 500 ảnh, thay trung bình 15,58\% token thu hẹp khoảng 92\% khoảng cách accuracy CLEAN--LR4. Đây là thí nghiệm chẩn đoán sử dụng thông tin CLEAN đặc quyền; không phải hệ thống inference. Đối chứng random trên tập lớn hơn được trình bày ở Mục~\ref{subsec:oracle}. Dù Oracle gợi ý phục hồi chọn lọc, S1b được thiết kế full-image trước để cô lập bài toán học residual khỏi sai số định vị, duy trì ngữ cảnh và không cần detector hoặc nhãn vùng chữ ở inference.
+\Needspace{6\baselineskip}
+\subsubsection{Kiến trúc S1b}
+S1b nhận toàn bộ post-Merger feature $F_d\in\mathbb R^{N\times2048}$. Module gồm LayerNorm, Linear $2048\rightarrow224$, GELU, reshape thành lưới $H_m\times W_m\times224$, hai SpatialBlock và Linear $224\rightarrow2048$ sau flatten. Linear cuối khởi tạo bằng 0 để ban đầu $F_r=F_d$. Không thay đổi số lượng hay thứ tự token; câu hỏi chỉ đi vào LLM, không cấp trực tiếp vào S1b.
+\originalfig{s1b_arch}{Kiến trúc S1b và residual connection.}
+Một SpatialBlock có công thức
+\begin{equation}Z'=Z+\operatorname{PWConv}_{1\times1}(\operatorname{GELU}(\operatorname{DWConv}_{3\times3}(Z))).\end{equation}
+DWConv học lân cận theo từng channel; PWConv trộn channel tại cùng vị trí. Hai khối tạo receptive field cục bộ tối đa $5\times5$ trên lưới feature (feature ViT vốn đã chứa ngữ cảnh). Bottleneck và convolution tách chiều giảm số tham số so với convolution đầy đủ; không có token pruning.
+\originalfig{spatial}{SpatialBlock: khai thác lân cận và kết hợp channel. Ô tô màu chỉ minh họa vị trí; kernel DWConv thực tế là $3\times3$.}
+\begin{table}[H]\centering\caption{Shape minh họa và số tham số của S1b}\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+Thành phần & Shape (ảnh $448\times448$) & Tham số\\\midrule
+LayerNorm & $256\times2048$ & 4.096\\
+Linear + GELU & $256\times224$ & 458.976\\
+Reshape + SpatialBlock 1 & $16\times16\times224$ & 52.640\\
+SpatialBlock 2 & $16\times16\times224$ & 52.640\\
+Flatten + Linear & $256\times2048$ & 460.800\\
+Residual addition & $256\times2048$ & 0\\\midrule
+\textbf{Tổng} & & \textbf{1.029.152}\\\bottomrule\end{tabularx}\end{table}
+Với 224 kênh, convolution $3\times3$ đầy đủ có $9\cdot224^2+224=451.808$ tham số. DWConv và PWConv có $9\cdot224+224+224^2+224=52.640$, giảm khoảng 88,35\% trong phép so sánh này. Đây là lợi thế từ thiết kế S1b, không phải tính chất bắt buộc của mọi latent restorer.
+\Needspace{6\baselineskip}
+\subsubsection{Loss và huấn luyện}
+Sử dụng cặp ảnh CLEAN--LR4. Teacher CLEAN qua Vision Encoder và Merger frozen tạo $F_c$ không gradient; student nhận CLEAN (40\%) hoặc LR4 (60\%). Đáp án train được sử dụng để tính CE chỉ trên answer tokens. Loss gồm:
+\begin{align}\mathcal L_{\mathrm{VQA}}&=-\frac1T\sum_t\log p_G(a_t\mid a_{<t},F_r,q),\\ \mathcal L_{\mathrm{feat}}&=\operatorname{MSE}(F_r,F_c),\\ \mathcal L_{\mathrm{reg}}&=\operatorname{mean}(\Delta^2),\\ \mathcal L_{\mathrm{S1b}}&=\mathcal L_{\mathrm{VQA}}+1.0\,\mathcal L_{\mathrm{feat}}+\lambda_{\mathrm{reg}}\mathcal L_{\mathrm{reg}},\\ \lambda_{\mathrm{reg}}&=\begin{cases}0.01,&\text{LR4},\\0.11,&\text{CLEAN}.\end{cases}\end{align}
+CE hướng tới tác vụ; MSE là neo tham chiếu về CLEAN; regularization hạn chế sửa đổi quá mức, mạnh hơn đối với CLEAN. Không giả định từng thành phần có lợi riêng trước khi ablation. T04 kiểm tra chính giả thuyết này.
+\originalfig{s1b_train}{Huấn luyện S1b với teacher CLEAN và student CLEAN/LR4.}
+
+Backbone đóng băng không đồng nghĩa ngăn gradient truyền qua LLM tới feature. Inference chỉ thực hiện ảnh suy giảm, encoder, Merger, S1b, LLM và câu hỏi.
+\Needspace{6\baselineskip}
+\subsection{Mở rộng Question-guided Crop Fusion}
+Vision-RL$^2$ 7B chọn bounding box dựa trên ảnh suy giảm và câu hỏi, mở rộng padding 20\% và crop. Full image đi qua S1b; crop được encode riêng và giữ nguyên feature. LLM nhận chuỗi token hai view theo giao diện multi-image, không học mạng fusion mới, không dùng checkpoint ROI Enhancer của Danh. Nếu không có ROI hợp lệ, sử dụng fallback full theo protocol.
+
+\originalfig{crop_fusion}{Pipeline Question-guided Crop Fusion: S1b chỉ hiệu chỉnh full image, crop giữ nguyên.}
+Fair 576 khớp ngân sách reader: full 576 token hoặc full + crop mỗi view 288. Native cho phép số token động. Fair token không đồng nghĩa chi phí toàn hệ thống bằng nhau vì có selector và encode ROI. Mục tiêu của mở rộng là khai thác ngữ cảnh toàn ảnh cùng một view tập trung; crop không tự tái tạo chi tiết đã mất.
+\Needspace{6\baselineskip}
+\subsection{So sánh và điểm khác biệt của phương pháp đề xuất}
+\begin{table}[H]\centering\caption{Tổng hợp phương pháp của hai nhánh}\begin{tabularx}{\linewidth}{@{}p{2.5cm}YY@{}}\toprule
+Tiêu chí & ROI Enhancer (Danh) & S1b (Tuấn)\\\midrule
+Suy giảm chính & Gaussian Blur $r=2$ & LR4 bicubic\\
+Phạm vi & Global + ROI; chỉ chỉnh ROI & Toàn ảnh; tất cả visual token\\
+Feature & 4 ViT taps + Post-Merger & Post-Merger\\
+Kiến trúc & Sum fusion, DWConv, MLP, gate/cap & Bottleneck, 2 SpatialBlock, residual\\
+Dữ liệu & TextOCR crop & TextVQA CLEAN/LR4\\
+Loss & OCR CE & VQA CE + MSE + Reg\\
+Tham số & 12.900.353 & 1.029.152\\
+Câu hỏi & Grounding và LLM & LLM (full-only)\\
+Chi phí thêm & Grounding, encode ROI, Enhancer & Module nhỏ, không thêm token/selector\\\bottomrule\end{tabularx}\end{table}
+Cả hai phương pháp hướng đến TextVQA và không tạo ảnh RGB phục hồi. Khác biệt thiết kế được phân tích bằng đối chứng nội bộ; không quy mọi chênh lệch giữa hai nhánh về phạm vi phục hồi.

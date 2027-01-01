@@ -1,0 +1,18 @@
+{
+  "single_level": {
+    "initial_ce": 6.65432596206665,
+    "final_ce": 6.612985134124756,
+    "weights_changed": true,
+    "free_before": "Soy",
+    "free_after": "Soy",
+    "finite_updates": true
+  },
+  "no_spatial": {
+    "initial_ce": 6.65432596206665,
+    "final_ce": 6.5686798095703125,
+    "weights_changed": true,
+    "free_before": "Soy",
+    "free_after": "Soy",
+    "finite_updates": true
+  }
+}

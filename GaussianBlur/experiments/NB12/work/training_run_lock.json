@@ -1,0 +1,27 @@
+{
+  "run_hash": "d2f5acd9000a56cb46df069c216e6eb3a8af2139b45f409c9018172838109b3e",
+  "fingerprints": {
+    "train12.py": "d5b2db502fb148654dd2cad9cb4230919622a3eca75c352eb0ece4ada7fe3cd9",
+    "cam12.py": "efb32f6d1b184ca785b266fce4d083dc7c9b3c88822a30ccf10c2dc889141bc0",
+    "targets12.py": "28ed06db0628a3bd1e16947d5816bca8ec154fcd7dc5916e8ee07dbe4ac8cd4f",
+    "losses12.py": "7adcb1c5b238a78cfbcfe31cb0670456021857b42c86a065687c45f94f6b77e8",
+    "objective12.py": "efc0da9071b39e6244324a294eb3ab09ce7cc3a2bd414b682b576df50d15e59f",
+    "context12.py": "2cb56d68b331c71375111eeac08a5286c571b9876bf45c70c397696243080a2b",
+    "source/src/enhancer.py": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+    "source/src/train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+    "source/src/qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+    "source/src/train_data.py": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+    "source/src/blur.py": "be8fef7b58546e3f579beaf7a3f296230a90d8e5b7166c789bbc4503474a12cf",
+    "input/nb06/train_manifest.json": "e4e032f6639424a6cdb6b8ccd2782caa4975af987a0edece18545f7e7ad45691",
+    "input/nb06/holdout_manifest.json": "ebe40f53f8273280f09e690a5aba587b5be04b5fd57d44dbbef2e8eb9f5084d2",
+    "input/nb06/train_log.jsonl": "0d26495ed84bc630155bd9d6d8063e9cab8c57b3691a72464ad104fca823200b",
+    "input/nb06/no_psu_last.pt": "8fa11a1d95a4011d1aae415aa688ba706edcbe3e00e2bcdde439bd1956f348da",
+    "input/textocr_train.json": "5bac8303c5999a3ddf630efde8ac9743b4461be6022b193a1075df90fbd2ce0c",
+    "work/glyph_vocabulary.json": "6b3bcbd55d895c8ca7b4beb1f7b57e0542a971bc7b11546a2e1e98c8912f3cdb",
+    "work/glyph_target_audit.json": "b36c7805a1b12d447c8dd3fe248ca9cdef0cc008c0c9ca27ba3756d54590b20c",
+    "work/mask_geometry_audit.json": "22771d45d600898928a07fab943d1de981bd3e18f2040651866b42f5475139f1",
+    "work/loss_calibration.json": "05d860ef59a06e9fdc95fd758e6d7ae52fd7883f51d14b0629c4c47558932ed8",
+    "work/training_config.json": "bd75a9eafd31d19cc85bc29921b5985106d2f17c189f0c146585fa0b1dc283d9",
+    "work/branch_matrix.json": "e04583b3d6f4cec2915d9e33586a58aa66113c95e2d5a9214dc5a28cb00168a2"
+  }
+}

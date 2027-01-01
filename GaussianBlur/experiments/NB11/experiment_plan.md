@@ -1,0 +1,7 @@
+# Notebook 11 locked experiment
+
+Train B (OCR CE + token KD), C (same CE/KD + Qwen Teacher Attention visual focus), and D (same CE/KD + TextOCR polygon visual focus) for 800 valid optimizer updates each. Historical Notebook 06 no-PSU step 800 is A. All branches use the same deterministic TextOCR sample sequence and radius-2 Gaussian blur; B/C/D reconstruct A's exact initial Enhancer state and independent optimizer/scaler states. Qwen stays frozen. No Notebook 10 checkpoint is read.
+
+Before training: audit 32 deterministic clean/blur crop pairs, teacher quality, causal target rows, actual Qwen attention extraction and TextOCR polygon masks. Compare middle, late and combined attention masks on a locked 64-sample training subset. Calibrate fixed KD and VF weights from per-loss Enhancer gradient norms. Fail without training if numerical or attention correctness checks fail. An attention map that does not resemble the polygon mask is an observation, not a reason to discard C. Select best checkpoint on the same radius-2 150-crop OCR holdout, never TextVQA.
+
+Evaluate A/B/C/D plus raw on the prior fixed-ROI 1,000-question TextVQA cohort and 200 TextOCR crops at radius 2. Primary comparisons at equal step 800 are B−A, C−B, D−B and C−D, with image-cluster paired bootstrap and multiple-comparison correction. Best-checkpoint comparisons are secondary. The prior cohort is retrospective and there is one training seed.

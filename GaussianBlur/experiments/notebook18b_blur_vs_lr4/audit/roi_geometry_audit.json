@@ -1,0 +1,7 @@
+{
+  "n": 1000,
+  "n_full_image_fallback": 20,
+  "invalid_bboxes": 0,
+  "examples": [],
+  "coordinate_convention": "xyxy, floor lower edges, ceil upper edges; evaluated on source-sized RGB and LR4 upsampled to source size"
+}

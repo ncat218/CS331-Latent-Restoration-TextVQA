@@ -1,0 +1,24 @@
+{
+  "source": "/datastore/dungmt/textvqa/Tuan/qlrg-ocr-supervision-0c4d81a/qlrg/data.py",
+  "source_sha256": "7948f7c5ea344f893b3f762fd033966f6b6d306bb8a77857159f1adba511e4d8",
+  "protocol": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+  "pillow": "11.3.0",
+  "resize_1": "RGB clean to (max(1,W//4),max(1,H//4)) BICUBIC",
+  "resize_2": "upscale to original W,H BICUBIC",
+  "noise": false,
+  "extra_blur": false,
+  "compression": false,
+  "storage": "generated on the fly from clean source",
+  "native_tuan_qwen_config": {
+    "source": "/datastore/dungmt/textvqa/Tuan/qlrg-ocr-supervision-0c4d81a/configs/model_qwen.yaml",
+    "min_pixels": 3136,
+    "max_pixels": 786432,
+    "dtype": "bfloat16",
+    "processor": "fast",
+    "prompt": "Answer the question using the image. Return only the short answer, with no explanation. Question: {question}",
+    "max_new_tokens": 16,
+    "repetition_penalty": 1.05
+  },
+  "p1_status": "controlled NB06 two-image Qwen pipeline with Tuan LR4 image degradation",
+  "p2_status": "separate native Tuan Qwen configuration, not equivalent to P1; pending"
+}

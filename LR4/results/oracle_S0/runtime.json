@@ -1,0 +1,1 @@
+{"device": "NVIDIA H200 MIG 2g.35gb", "job_id": "10756", "peak_allocated_bytes_this_job": 7892244480, "peak_reserved_bytes_this_job": 8313110528, "prediction_rows": 2826, "rows_per_arm": {"O0": 792, "O1": 792, "O2": 792, "O3": 150, "O4": 150, "O5": 150}}

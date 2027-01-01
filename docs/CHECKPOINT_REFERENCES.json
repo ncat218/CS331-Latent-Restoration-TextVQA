@@ -1,0 +1,1466 @@
+[
+  {
+    "metadata": "configs/paths.example.json",
+    "record": {
+      "A_S1b": "/path/to/S1b/checkpoint.pt",
+      "A_S1a": "/path/to/S1a/checkpoint.pt",
+      "A_A1": "/path/to/A1/checkpoint.pt",
+      "A_A2": "/path/to/A2/checkpoint.pt",
+      "A_Pre": "/path/to/pre.pt",
+      "A_S1b_blur": "/path/to/S1b_blur2/checkpoint.pt",
+      "B_NB06": "/path/to/no_psu_best.pt",
+      "B_B1": "/path/to/B1/best.pt",
+      "B_B2": "/path/to/B2/best.pt",
+      "SwinIR": "/path/to/001_classicalSR_DF2K_s64w8_SwinIR-M_x4.pth"
+    }
+  },
+  {
+    "metadata": "LR4/src/snapshots/qlrg-crossdeg/config.json",
+    "record": {
+      "source_snapshot": "/datastore/dungmt/textvqa/Tuan/qlrg-checkpoint-matrix-3ca5992",
+      "reference_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/run.json",
+      "reference_checkpoint": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "python": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv/bin/python",
+      "selector_python": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv/bin/python",
+      "selector_site_packages": "/datastore/dungmt/textvqa/Danh/envs/nckh_restart_v1_sdrpn/lib/python3.10/site-packages",
+      "selector_worker": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/visionrl2_select.py",
+      "selector_repo": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop",
+      "selector_vendor": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/local/visionrl2/source",
+      "selector_checkpoint": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/local/visionrl2/hub/models--YuhengSSS--VisionRL2-Qwen2.5-VL-7B/snapshots/47d656abd90a837d902d296c4f986ca6acc7415d",
+      "selector_processor": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/local/visionrl2/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "selector_libexpat": "/datastore/dungmt/textvqa/Danh/miniconda3/lib/libexpat.so.1.13.0",
+      "train_images": 6400,
+      "seed": 1337,
+      "epochs": 1,
+      "accumulate": 8,
+      "warmup_updates": 50,
+      "questions_per_image": 1,
+      "checkpoint_writes_per_arm": 5,
+      "latency_images": 40,
+      "latency_repeats": 3,
+      "flop_images": 10,
+      "cost_decode_tokens": 8,
+      "eval_split": "official_val",
+      "account": "uit",
+      "partition": "normal",
+      "qos": "mig2-35",
+      "gres": "gpu:2g.35gb:1",
+      "cpus": 8,
+      "memory": "48G",
+      "time": "2-00:00:00"
+    }
+  },
+  {
+    "metadata": "LR4/src/snapshots/qlrg-crossdeg/preflight-20261210/binding.json",
+    "record": {
+      "account": "uit",
+      "accumulate": 8,
+      "checkpoint_writes_per_arm": 5,
+      "cost_decode_tokens": 8,
+      "cpus": 8,
+      "epochs": 1,
+      "eval_split": "official_val",
+      "flop_images": 10,
+      "gres": "gpu:2g.35gb:1",
+      "latency_images": 40,
+      "latency_repeats": 3,
+      "memory": "48G",
+      "partition": "normal",
+      "python": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv/bin/python",
+      "qos": "mig2-35",
+      "questions_per_image": 1,
+      "reference_checkpoint": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "reference_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/run.json",
+      "seed": 1337,
+      "selector_checkpoint": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/local/visionrl2/hub/models--YuhengSSS--VisionRL2-Qwen2.5-VL-7B/snapshots/47d656abd90a837d902d296c4f986ca6acc7415d",
+      "selector_libexpat": "/datastore/dungmt/textvqa/Danh/miniconda3/lib/libexpat.so.1.13.0",
+      "selector_processor": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/local/visionrl2/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "selector_python": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv/bin/python",
+      "selector_repo": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop",
+      "selector_site_packages": "/datastore/dungmt/textvqa/Danh/envs/nckh_restart_v1_sdrpn/lib/python3.10/site-packages",
+      "selector_vendor": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/local/visionrl2/source",
+      "selector_worker": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/scripts/visionrl2_select.py",
+      "source_snapshot": "/datastore/dungmt/textvqa/Tuan/qlrg-checkpoint-matrix-3ca5992",
+      "time": "2-00:00:00",
+      "train_images": 6400,
+      "warmup_updates": 50
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "arm": "A2",
+      "s1_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "arm": "S1b",
+      "s1_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+      "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f",
+      "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "baseline_kept": false,
+      "checkpoint_binding": "505838beae7d4873ae3048e9331446e179781e278b5cd5d040f8e6daef3d0370",
+      "examples": 103804,
+      "method": "restoration",
+      "refit_epochs": 2.9999421998728395,
+      "selected_examples": 93384,
+      "selection_binding": "01190d74e2453bc893d7b72fbebbee3dbd70007de7a537f55ed3bed2bb1451e8",
+      "selection_checkpoint_sha256": "215107ba52ca9ab672f508e934786413d0cd30c43da2a3ae3abde673743ac601",
+      "selection_source": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict/crop/selection/best.pt",
+      "sha256": "75eada6c399a8adba2617001382e4b751b3ad8284fbc80a6a38e4dacfc837d1b",
+      "source": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict/crop/refit/latest.pt",
+      "summary_sha256": "b8aa6a6863ad7facbf66e0c4b6efe6112ea0a409359b292c42609d801e0d5080",
+      "training_binding": {
+        "base_config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 250,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 2,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "dev_manifest_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "official_train_hash": "f538b14cc4adb89b0159f1669cbb29d41dd2f409a2b23b6e49492616aa2602ff",
+        "policy_sha256": "57bf9798f6f6ae237809991fb349ef895df17e980f16d63b7e8117dc468fb2dd",
+        "proposal_source": {
+          "config_sha256": "fbe9c0a57959923a7a8164ccb9550e40fbc9266a8c1aa41fc747bedb807aa76b",
+          "labels_in_request": false,
+          "model": "YuhengSSS/VisionRL2-Qwen2.5-VL-7B",
+          "padding_per_side": 0.2,
+          "request_hash": "ec6d78f4237418e39f8cea350b2aef9e224815a9533df37daa2e6182abd108de",
+          "revision": "47d656abd90a837d902d296c4f986ca6acc7415d",
+          "vendor_revision": "2141e48cf57f374ae63f0a862ecdd3c3185cc2a5",
+          "weight_index_sha256": "359ab99a34bddb03b2ba77229c0068177844c511db9c05191827f3a817c56ff7"
+        },
+        "settings": {
+          "accumulate": 4,
+          "checkpoint_every_updates": 2000,
+          "clean_tolerance_pp": 1.0,
+          "evaluate_every_epoch_fraction": 0.5,
+          "feature_disk_cache": false,
+          "initialization": "fresh_same_seed",
+          "learning_rate": 0.0002,
+          "max_epochs": 8,
+          "min_delta_pp": 0.1,
+          "min_epochs": 2,
+          "patience": 4,
+          "refit_official_train": true,
+          "retained_checkpoints_per_view_per_stage": 2,
+          "seed": 42
+        },
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "source_11305_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+        "stage": "s1_convergence",
+        "train_manifest_hash": "851ddc3e488a60088a5e22da3e1d69678baf67b006ea3347a69d0ba04e1e5c4a",
+        "view": "crop",
+        "worker_sha256": "2e2de79898434ddd72517254debb9bc1c954842f358b7ed4ca8f64b33105b68f"
+      },
+      "training_run": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict",
+      "view": "crop"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "baseline_kept": false,
+      "checkpoint_binding": "eb876ba423e2e4963a96e1ef906045431a3c0a71d34af4a546d88de4fd31f052",
+      "examples": 34600,
+      "method": "restoration",
+      "refit_epochs": 0.9999421998728397,
+      "selected_examples": 31128,
+      "selection_binding": "4661d17b6ac8078032042a97be4e9bf7674bb58a34f5536e1f6e2e31f8b885c2",
+      "selection_checkpoint_sha256": "8f2d4a3b3f4fc7af6b5f0589732cc1957afe3048a3536a646820b0f54249de9d",
+      "selection_source": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict/full/selection/best.pt",
+      "sha256": "0f35dec9980bf2fa3204e93d398de452ddb96160feb34091b31b64abf4940286",
+      "source": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict/full/refit/latest.pt",
+      "summary_sha256": "4970bb4643769c9c13d24df73786e2449422a71ba3558e69f152d5baf98c2856",
+      "training_binding": {
+        "base_config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 250,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 2,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "dev_manifest_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "official_train_hash": "f538b14cc4adb89b0159f1669cbb29d41dd2f409a2b23b6e49492616aa2602ff",
+        "policy_sha256": "57bf9798f6f6ae237809991fb349ef895df17e980f16d63b7e8117dc468fb2dd",
+        "proposal_source": null,
+        "settings": {
+          "accumulate": 4,
+          "checkpoint_every_updates": 2000,
+          "clean_tolerance_pp": 1.0,
+          "evaluate_every_epoch_fraction": 0.5,
+          "feature_disk_cache": false,
+          "initialization": "fresh_same_seed",
+          "learning_rate": 0.0002,
+          "max_epochs": 8,
+          "min_delta_pp": 0.1,
+          "min_epochs": 2,
+          "patience": 4,
+          "refit_official_train": true,
+          "retained_checkpoints_per_view_per_stage": 2,
+          "seed": 42
+        },
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "source_11305_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+        "stage": "s1_convergence",
+        "train_manifest_hash": "851ddc3e488a60088a5e22da3e1d69678baf67b006ea3347a69d0ba04e1e5c4a",
+        "view": "full",
+        "worker_sha256": "2e2de79898434ddd72517254debb9bc1c954842f358b7ed4ca8f64b33105b68f"
+      },
+      "training_run": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict",
+      "view": "full"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "baseline_kept": false,
+      "checkpoint_binding": "70c1b3d0eb1d16e315476384efa4d38b13e54f2c565bdb35c45b8cbe8bc441e8",
+      "examples": 17300,
+      "method": "ce_only",
+      "refit_epochs": 0.49997109993641986,
+      "selected_examples": 15564,
+      "selection_binding": "8603e849aee43bae696d791fde4efaf14f71edd51069a26bd158018fdd098f98",
+      "selection_checkpoint_sha256": "69283f8266ded38b781850590c7108ef7c946543272429f2f250181a2054d6d7",
+      "selection_source": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/crop/ce_only/selection/best.pt",
+      "sha256": "d6fab0e7c1852467a6677746b45b1feacee9cd1ba948a7e5fe57aaaf874982cb",
+      "source": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/crop/ce_only/refit/latest.pt",
+      "summary_sha256": "53ef276ddabd4ed044385a205e91c854e6ab4b6ab332ff21806bfa4f919c802d",
+      "training_binding": {
+        "a2": {
+          "example_visits": 62258,
+          "frozen": true,
+          "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+          "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+          "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+        },
+        "a2_state_digest": "9610faa062a0cb086a3afa525410e17f2c7800e822056ebb95fda8c4b37bc095",
+        "base_config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 250,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 2,
+          "feature_weight": 0.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "dev_manifest_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "engine_sha256": "d458acc70ff24b5ca6e2e386160d5f6c08e7538bf249124af52a89fecef1b2fb",
+        "method": "ce_only",
+        "official_train_hash": "f538b14cc4adb89b0159f1669cbb29d41dd2f409a2b23b6e49492616aa2602ff",
+        "policy_sha256": "57bf9798f6f6ae237809991fb349ef895df17e980f16d63b7e8117dc468fb2dd",
+        "proposal_source": {
+          "config_sha256": "fbe9c0a57959923a7a8164ccb9550e40fbc9266a8c1aa41fc747bedb807aa76b",
+          "labels_in_request": false,
+          "model": "YuhengSSS/VisionRL2-Qwen2.5-VL-7B",
+          "padding_per_side": 0.2,
+          "request_hash": "ec6d78f4237418e39f8cea350b2aef9e224815a9533df37daa2e6182abd108de",
+          "revision": "47d656abd90a837d902d296c4f986ca6acc7415d",
+          "vendor_revision": "2141e48cf57f374ae63f0a862ecdd3c3185cc2a5",
+          "weight_index_sha256": "359ab99a34bddb03b2ba77229c0068177844c511db9c05191827f3a817c56ff7"
+        },
+        "reader": "A2",
+        "settings": {
+          "accumulate": 4,
+          "checkpoint_every_updates": 2000,
+          "clean_tolerance_pp": 1.0,
+          "evaluate_every_epoch_fraction": 0.5,
+          "feature_disk_cache": false,
+          "freeze_a2": true,
+          "initialization": "fresh_same_seed",
+          "learning_rate": 0.0002,
+          "max_epochs": 8,
+          "methods": [
+            "restoration",
+            "ce_only"
+          ],
+          "min_delta_pp": 0.1,
+          "min_epochs": 2,
+          "patience": 4,
+          "reader": "A2",
+          "refit_official_train": true,
+          "retained_checkpoints_per_view_per_stage": 2,
+          "seed": 42
+        },
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "s1_a2_convergence",
+        "train_manifest_hash": "851ddc3e488a60088a5e22da3e1d69678baf67b006ea3347a69d0ba04e1e5c4a",
+        "view": "crop",
+        "worker_sha256": "b7920e69938bf66b0736b4746b692469db42cf20573da550e8b08e68428a43fd"
+      },
+      "training_run": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix",
+      "view": "crop"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "example_visits": 62258,
+      "frozen": true,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "baseline_kept": true,
+      "method": "ce_only",
+      "reason": "No trained checkpoint beat the eligible frozen-A2 baseline.",
+      "selected_examples": 0,
+      "selection_binding": "a1a37278f5cff89f7fb88a1c81716d465709c8625c202f8debde05de4df0488a",
+      "selection_checkpoint_sha256": "7ae3987105c9c9bd044d85f69f00b4cd7c7bea968528c6f4924f20e909a86c0a",
+      "selection_source": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/full/ce_only/selection/best.pt",
+      "sha256": null,
+      "source": null,
+      "summary_sha256": "bc6061e28b851510742c3bdf8713cdc5c77ef0f73d5a80ad0e1ff162f8fd07c3",
+      "training_binding": {
+        "a2": {
+          "example_visits": 62258,
+          "frozen": true,
+          "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+          "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+          "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+        },
+        "a2_state_digest": "9610faa062a0cb086a3afa525410e17f2c7800e822056ebb95fda8c4b37bc095",
+        "base_config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 250,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 2,
+          "feature_weight": 0.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "dev_manifest_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "engine_sha256": "d458acc70ff24b5ca6e2e386160d5f6c08e7538bf249124af52a89fecef1b2fb",
+        "method": "ce_only",
+        "official_train_hash": "f538b14cc4adb89b0159f1669cbb29d41dd2f409a2b23b6e49492616aa2602ff",
+        "policy_sha256": "57bf9798f6f6ae237809991fb349ef895df17e980f16d63b7e8117dc468fb2dd",
+        "proposal_source": null,
+        "reader": "A2",
+        "settings": {
+          "accumulate": 4,
+          "checkpoint_every_updates": 2000,
+          "clean_tolerance_pp": 1.0,
+          "evaluate_every_epoch_fraction": 0.5,
+          "feature_disk_cache": false,
+          "freeze_a2": true,
+          "initialization": "fresh_same_seed",
+          "learning_rate": 0.0002,
+          "max_epochs": 8,
+          "methods": [
+            "restoration",
+            "ce_only"
+          ],
+          "min_delta_pp": 0.1,
+          "min_epochs": 2,
+          "patience": 4,
+          "reader": "A2",
+          "refit_official_train": true,
+          "retained_checkpoints_per_view_per_stage": 2,
+          "seed": 42
+        },
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "s1_a2_convergence",
+        "train_manifest_hash": "851ddc3e488a60088a5e22da3e1d69678baf67b006ea3347a69d0ba04e1e5c4a",
+        "view": "full",
+        "worker_sha256": "b7920e69938bf66b0736b4746b692469db42cf20573da550e8b08e68428a43fd"
+      },
+      "training_run": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix",
+      "view": "full"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "example_visits": 62258,
+      "frozen": true,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "baseline_kept": false,
+      "checkpoint_binding": "e28bf20aced9ce17aa16d7fe7e3cd0c945cff80323844cbcd632ac93ceb1beb6",
+      "examples": 86504,
+      "method": "restoration",
+      "refit_epochs": 2.49997109993642,
+      "selected_examples": 77820,
+      "selection_binding": "ebd603dfffc44799f47e3713255d120f557086ae7fd36d81f6278e08fa438066",
+      "selection_checkpoint_sha256": "9d0cc69a85524691a839fae4be9669bf541753599595bce9b9daf3a46469e24d",
+      "selection_source": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/crop/restoration/selection/best.pt",
+      "sha256": "dd5e3456ee50ad9fe21c8a6ff5833f65278995c30056be93a257d05368a64d05",
+      "source": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/crop/restoration/refit/latest.pt",
+      "summary_sha256": "7f384509b536c11435e67b7f50c150be72f283c6b86bd53ec8e4384ad47cb16e",
+      "training_binding": {
+        "a2": {
+          "example_visits": 62258,
+          "frozen": true,
+          "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+          "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+          "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+        },
+        "a2_state_digest": "9610faa062a0cb086a3afa525410e17f2c7800e822056ebb95fda8c4b37bc095",
+        "base_config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 250,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 2,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "dev_manifest_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "engine_sha256": "d458acc70ff24b5ca6e2e386160d5f6c08e7538bf249124af52a89fecef1b2fb",
+        "method": "restoration",
+        "official_train_hash": "f538b14cc4adb89b0159f1669cbb29d41dd2f409a2b23b6e49492616aa2602ff",
+        "policy_sha256": "57bf9798f6f6ae237809991fb349ef895df17e980f16d63b7e8117dc468fb2dd",
+        "proposal_source": {
+          "config_sha256": "fbe9c0a57959923a7a8164ccb9550e40fbc9266a8c1aa41fc747bedb807aa76b",
+          "labels_in_request": false,
+          "model": "YuhengSSS/VisionRL2-Qwen2.5-VL-7B",
+          "padding_per_side": 0.2,
+          "request_hash": "ec6d78f4237418e39f8cea350b2aef9e224815a9533df37daa2e6182abd108de",
+          "revision": "47d656abd90a837d902d296c4f986ca6acc7415d",
+          "vendor_revision": "2141e48cf57f374ae63f0a862ecdd3c3185cc2a5",
+          "weight_index_sha256": "359ab99a34bddb03b2ba77229c0068177844c511db9c05191827f3a817c56ff7"
+        },
+        "reader": "A2",
+        "settings": {
+          "accumulate": 4,
+          "checkpoint_every_updates": 2000,
+          "clean_tolerance_pp": 1.0,
+          "evaluate_every_epoch_fraction": 0.5,
+          "feature_disk_cache": false,
+          "freeze_a2": true,
+          "initialization": "fresh_same_seed",
+          "learning_rate": 0.0002,
+          "max_epochs": 8,
+          "methods": [
+            "restoration",
+            "ce_only"
+          ],
+          "min_delta_pp": 0.1,
+          "min_epochs": 2,
+          "patience": 4,
+          "reader": "A2",
+          "refit_official_train": true,
+          "retained_checkpoints_per_view_per_stage": 2,
+          "seed": 42
+        },
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "s1_a2_convergence",
+        "train_manifest_hash": "851ddc3e488a60088a5e22da3e1d69678baf67b006ea3347a69d0ba04e1e5c4a",
+        "view": "crop",
+        "worker_sha256": "b7920e69938bf66b0736b4746b692469db42cf20573da550e8b08e68428a43fd"
+      },
+      "training_run": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix",
+      "view": "crop"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "example_visits": 62258,
+      "frozen": true,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "baseline_kept": true,
+      "method": "restoration",
+      "reason": "No trained checkpoint beat the eligible frozen-A2 baseline.",
+      "selected_examples": 0,
+      "selection_binding": "5682a2305119e895ec2b2a90fb90d2f5bf7b7276355cac1ecbf7e9983f2d072a",
+      "selection_checkpoint_sha256": "ef31dc7ba6ad2ced1c0796daefba5008861f7f5144df28cf533950aa7f05f34f",
+      "selection_source": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/full/restoration/selection/best.pt",
+      "sha256": null,
+      "source": null,
+      "summary_sha256": "8b20ea921abbf8c7f539014facf60638cd63170a2f217a9fb128f90d33e86bd4",
+      "training_binding": {
+        "a2": {
+          "example_visits": 62258,
+          "frozen": true,
+          "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+          "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+          "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+        },
+        "a2_state_digest": "9610faa062a0cb086a3afa525410e17f2c7800e822056ebb95fda8c4b37bc095",
+        "base_config": {
+          "accumulate": 4,
+          "bootstrap_resamples": 10000,
+          "checkpoint_every": 250,
+          "clean_controls": true,
+          "clean_fraction": 0.4,
+          "clean_residual_weight": 0.1,
+          "epochs": 2,
+          "feature_weight": 1.0,
+          "hidden": 224,
+          "learning_rate": 0.0002,
+          "lora_alpha": 8,
+          "lora_rank": 4,
+          "max_answer_tokens": 32,
+          "max_grad_norm": 1.0,
+          "residual_weight": 0.01,
+          "seed": 42,
+          "spatial_blocks": 2,
+          "train_images": "all",
+          "weight_decay": 0.01
+        },
+        "dev_manifest_hash": "7e8ebed15524c287f57ebd782fc12163fc45ea0e60c55ff9491321fa3807481c",
+        "engine_sha256": "d458acc70ff24b5ca6e2e386160d5f6c08e7538bf249124af52a89fecef1b2fb",
+        "method": "restoration",
+        "official_train_hash": "f538b14cc4adb89b0159f1669cbb29d41dd2f409a2b23b6e49492616aa2602ff",
+        "policy_sha256": "57bf9798f6f6ae237809991fb349ef895df17e980f16d63b7e8117dc468fb2dd",
+        "proposal_source": null,
+        "reader": "A2",
+        "settings": {
+          "accumulate": 4,
+          "checkpoint_every_updates": 2000,
+          "clean_tolerance_pp": 1.0,
+          "evaluate_every_epoch_fraction": 0.5,
+          "feature_disk_cache": false,
+          "freeze_a2": true,
+          "initialization": "fresh_same_seed",
+          "learning_rate": 0.0002,
+          "max_epochs": 8,
+          "methods": [
+            "restoration",
+            "ce_only"
+          ],
+          "min_delta_pp": 0.1,
+          "min_epochs": 2,
+          "patience": 4,
+          "reader": "A2",
+          "refit_official_train": true,
+          "retained_checkpoints_per_view_per_stage": 2,
+          "seed": 42
+        },
+        "shared": {
+          "a0_path_hash": "786a7b319e54830c990f43e2c92309049b37c83aad15eb19a32f085eaeaebb2b",
+          "device": "NVIDIA H200 MIG 2g.35gb",
+          "model": {
+            "attention": "sdpa",
+            "dtype": "bfloat16",
+            "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+            "max_new_tokens": 16,
+            "max_pixels": 786432,
+            "min_pixels": 3136,
+            "prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+            "repetition_penalty": 1.05,
+            "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+            "source_sha256": "f5051523300145f66de080765c06bd8080350c15692c096d2c38e73fe9d03099",
+            "transformers": "4.57.6"
+          },
+          "packages": {
+            "Pillow": "11.3.0",
+            "huggingface-hub": "0.36.0",
+            "numpy": "2.2.6",
+            "safetensors": "0.7.0",
+            "tokenizers": "0.22.2",
+            "torch": "2.14.1+cu130",
+            "torchvision": "0.29.1+cu130",
+            "transformers": "4.57.6"
+          },
+          "paths": {
+            "hf_hub": "/datastore/dungmt/textvqa/data/huggingface/hub",
+            "textocr": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textocr_0_1_train_json/TextOCR_0.1_train.json",
+            "textvqa": "/datastore/dungmt/textvqa/data/benchmark_v1/raw/textvqa_clean/TextVQA"
+          },
+          "preprocessing": "rgb-raw-orientation-pillow11.3.0-bicubic-floor-div4-up-original-v1",
+          "source_hash": "dffd55a18d71e8d2f3a341b7a26392a4fa7bb6b2f83d060b47e7fc3e48bb01f1",
+          "torch_build": "2.14.1+cu130",
+          "torch_cuda": "13.0"
+        },
+        "stage": "s1_a2_convergence",
+        "train_manifest_hash": "851ddc3e488a60088a5e22da3e1d69678baf67b006ea3347a69d0ba04e1e5c4a",
+        "view": "full",
+        "worker_sha256": "b7920e69938bf66b0736b4746b692469db42cf20573da550e8b08e68428a43fd"
+      },
+      "training_run": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix",
+      "view": "full"
+    }
+  },
+  {
+    "metadata": "LR4/results/checkpoint_matrix_112448/run.json",
+    "record": {
+      "example_visits": 62258,
+      "frozen": true,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/fusion_68268/run.json",
+    "record": {
+      "arm": "A2",
+      "s1_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt"
+    }
+  },
+  {
+    "metadata": "LR4/results/fusion_68268/run.json",
+    "record": {
+      "arm": "S1b",
+      "s1_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+      "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f",
+      "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt"
+    }
+  },
+  {
+    "metadata": "LR4/results/fusion_68268_supplement/source_run.json",
+    "record": {
+      "arm": "A2",
+      "s1_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt"
+    }
+  },
+  {
+    "metadata": "LR4/results/fusion_68268_supplement/source_run.json",
+    "record": {
+      "arm": "S1b",
+      "s1_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6",
+      "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f",
+      "source": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt"
+    }
+  },
+  {
+    "metadata": "LR4/results/historical_audit/52963_run.json",
+    "record": {
+      "example_visits": 62258,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/historical_audit/52963_run.json",
+    "record": {
+      "example_visits": 62258,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/pre-11305-pWZx2Ojh/pre.pt",
+      "sha256": "7e02b9e640c327767d206b98c7df88c90ec124bb188053ae4e865b3c40214a92",
+      "training_binding": "048c09d571818d2c39b2c4d44fec616bbc99072f69705efd14b7f8aa6364237d"
+    }
+  },
+  {
+    "metadata": "LR4/results/historical_audit/52963_run.json",
+    "record": {
+      "example_visits": 62258,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/official_52963/run.json",
+    "record": {
+      "example_visits": 62258,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/official_52963/run.json",
+    "record": {
+      "example_visits": 62258,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-crop/runs/pre-11305-pWZx2Ojh/pre.pt",
+      "sha256": "7e02b9e640c327767d206b98c7df88c90ec124bb188053ae4e865b3c40214a92",
+      "training_binding": "048c09d571818d2c39b2c4d44fec616bbc99072f69705efd14b7f8aa6364237d"
+    }
+  },
+  {
+    "metadata": "LR4/results/official_52963/run.json",
+    "record": {
+      "example_visits": 62258,
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f",
+      "training_binding": "1d902fc3134098331a0ae77d4ab1146ebe714b66112f4b04d7b2fe40fb0633f6"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/srmatrix/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/srmatrix/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/qlrg-restore2/assets/swinir/001_classicalSR_DF2K_s64w8_SwinIR-M_x4.pth",
+      "sha256": "4e78e33f22c1aa8a773db0cf4a7381bae97c2362c717f155439ebc690cbd9215"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/srmatrix_smoke/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/srmatrix_smoke/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/qlrg-restore2/assets/swinir/001_classicalSR_DF2K_s64w8_SwinIR-M_x4.pth",
+      "sha256": "4e78e33f22c1aa8a773db0cf4a7381bae97c2362c717f155439ebc690cbd9215"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/vr_smoke/eval_vr/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/vr_smoke/eval_vr/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/vr_smoke/eval_vr/settings.json",
+    "record": {
+      "parameters": 11429888,
+      "path": "/datastore/dungmt/textvqa/Tuan/qlrg-restore2/runs/r2-20261126/train/final.pt",
+      "sha256": "ff05b0c4af35bfd3e0e0e9b199f6088f3bb7f7eeab71208cee942a668fb27ab4"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/vr/eval_vr/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/A2/checkpoint.pt",
+      "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/vr/eval_vr/settings.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f"
+    }
+  },
+  {
+    "metadata": "LR4/results/vr_sr_166502/vr/eval_vr/settings.json",
+    "record": {
+      "parameters": 11429888,
+      "path": "/datastore/dungmt/textvqa/Tuan/qlrg-restore2/runs/r2-20261126/train/final.pt",
+      "sha256": "ff05b0c4af35bfd3e0e0e9b199f6088f3bb7f7eeab71208cee942a668fb27ab4"
+    }
+  },
+  {
+    "metadata": "LR4/experiments/post_report/mixture-20261214/binding.json",
+    "record": {
+      "account": "uit",
+      "bootstrap_resamples": 10000,
+      "checkpoint_writes_per_arm": 5,
+      "cost_images": 40,
+      "cost_repeats": 3,
+      "cpus": 8,
+      "epochs": 2,
+      "eval_images": 2195,
+      "eval_questions": 3473,
+      "eval_split": "val_inner",
+      "fixed_decode_tokens": 8,
+      "flop_images": 10,
+      "gres": "gpu:2g.35gb:1",
+      "mask_overlap": 0.05,
+      "memory": "48G",
+      "mixture_time": "2-00:00:00",
+      "partition": "normal",
+      "python": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv/bin/python",
+      "qos": "mig2-35",
+      "reference_checkpoint": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "reference_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/run.json",
+      "seed": 42,
+      "selective_time": "1-00:00:00",
+      "source_snapshot": "/datastore/dungmt/textvqa/Tuan/qlrg-checkpoint-matrix-3ca5992",
+      "train_images": 19758
+    }
+  },
+  {
+    "metadata": "LR4/experiments/post_report/mixture-20261214/config.json",
+    "record": {
+      "account": "uit",
+      "bootstrap_resamples": 10000,
+      "checkpoint_writes_per_arm": 5,
+      "cost_images": 40,
+      "cost_repeats": 3,
+      "cpus": 8,
+      "epochs": 2,
+      "eval_images": 2195,
+      "eval_questions": 3473,
+      "eval_split": "val_inner",
+      "fixed_decode_tokens": 8,
+      "flop_images": 10,
+      "gres": "gpu:2g.35gb:1",
+      "mask_overlap": 0.05,
+      "memory": "48G",
+      "mixture_time": "2-00:00:00",
+      "partition": "normal",
+      "python": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/.venv/bin/python",
+      "qos": "mig2-35",
+      "reference_checkpoint": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/variants/S1b/checkpoint.pt",
+      "reference_run": "/datastore/dungmt/textvqa/Tuan/Q-LRG-Robust-Scene-Text-VQA/runs/s1-20261107T051836Z-wymhdtwk/s1/run.json",
+      "seed": 42,
+      "selective_time": "1-00:00:00",
+      "source_snapshot": "/datastore/dungmt/textvqa/Tuan/qlrg-checkpoint-matrix-3ca5992",
+      "train_images": 19758
+    }
+  },
+  {
+    "metadata": "GaussianBlur/results/confirmation_audit/checkpoint_metadata.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook14_h200/input/nb06/no_psu_best.pt",
+      "sha": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+      "keys": [
+        "step",
+        "best_holdout_metric",
+        "config_hash",
+        "rng",
+        "modules",
+        "optimizers",
+        "scheduler",
+        "scaler",
+        "history",
+        "arm",
+        "initial_hash",
+        "requested_updates"
+      ],
+      "step": 300,
+      "arm": "no_psu",
+      "parameter_count": 12900353,
+      "config_hash": "8f6e2cb52947fb61",
+      "optimizer_keys": [
+        "main"
+      ],
+      "history_type": "<class 'dict'>",
+      "history_keys": [
+        "train",
+        "eval"
+      ],
+      "train_last": [
+        {
+          "step": 300,
+          "arm": "no_psu",
+          "sample_keys": [
+            "5c9d45fff5ee4fa4|2|0",
+            "67e13c166a92b870|3|0",
+            "7d92ffdafdbd3e65|0|0",
+            "decf9f8df5e6399c|17|0",
+            "22644ced5ae38016|8|0",
+            "0bf36835f38ef50b|1|0",
+            "c744c79d536f93d3|17|0",
+            "c2beab075470d6fa|62|0"
+          ],
+          "seconds": 7.799492819000079,
+          "ce": 3.021336255595088,
+          "sr": 0.0,
+          "total": 3.021336255595088,
+          "ident_med": 0.5,
+          "n_tgt_tokens": 8.625,
+          "grad_norm": 0.7173945307731628,
+          "skipped": 0,
+          "n_nonfinite_loss": 0,
+          "loss_scale": 4096.0,
+          "alpha": 0.11121996492147446,
+          "lr": 0.000155,
+          "n_crops": 8
+        }
+      ],
+      "sum_step_seconds": 2378.74242746199
+    }
+  },
+  {
+    "metadata": "GaussianBlur/results/confirmation_audit/checkpoint_metadata.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/runs/B1_blur_v3/checkpoints/no_psu/best.pt",
+      "sha": "ab6a903b7bff72115e96baa8e3ad8fd4d351c081991bef9ad38ab95cb157e2b8",
+      "keys": [
+        "step",
+        "best_holdout_metric",
+        "config_hash",
+        "rng",
+        "modules",
+        "optimizers",
+        "scheduler",
+        "scaler",
+        "history",
+        "arm",
+        "initial_hash",
+        "requested_updates"
+      ],
+      "step": 300,
+      "arm": "no_psu",
+      "parameter_count": 12900353,
+      "config_hash": "8f6e2cb52947fb61",
+      "optimizer_keys": [
+        "main"
+      ],
+      "history_type": "<class 'dict'>",
+      "history_keys": [
+        "train",
+        "eval"
+      ],
+      "train_last": [
+        {
+          "step": 300,
+          "arm": "no_psu",
+          "sample_keys": [
+            "5c9d45fff5ee4fa4|2|0",
+            "67e13c166a92b870|3|0",
+            "7d92ffdafdbd3e65|0|0",
+            "decf9f8df5e6399c|17|0",
+            "22644ced5ae38016|8|0",
+            "0bf36835f38ef50b|1|0",
+            "c744c79d536f93d3|17|0",
+            "c2beab075470d6fa|62|0"
+          ],
+          "seconds": 2.0031836559064686,
+          "ce": 3.0241245329380035,
+          "sr": 0.0,
+          "total": 3.0241245329380035,
+          "ident_med": 0.5,
+          "n_tgt_tokens": 8.625,
+          "grad_norm": 0.6683411598205566,
+          "skipped": 0,
+          "n_nonfinite_loss": 0,
+          "loss_scale": 4096.0,
+          "alpha": 0.11151889711618423,
+          "lr": 0.000155,
+          "n_crops": 8
+        }
+      ],
+      "sum_step_seconds": 622.9392884997651
+    }
+  },
+  {
+    "metadata": "GaussianBlur/results/confirmation_audit/checkpoint_metadata.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/runs/B2_lr4_v3/checkpoints/no_psu/best.pt",
+      "sha": "a7c9a0fd61ff840da9b56fabbfbfb009f06bfeaf9b2cf5d58ecf514597edadb1",
+      "keys": [
+        "step",
+        "best_holdout_metric",
+        "config_hash",
+        "rng",
+        "modules",
+        "optimizers",
+        "scheduler",
+        "scaler",
+        "history",
+        "arm",
+        "initial_hash",
+        "requested_updates"
+      ],
+      "step": 300,
+      "arm": "no_psu",
+      "parameter_count": 12900353,
+      "config_hash": "8f6e2cb52947fb61",
+      "optimizer_keys": [
+        "main"
+      ],
+      "history_type": "<class 'dict'>",
+      "history_keys": [
+        "train",
+        "eval"
+      ],
+      "train_last": [
+        {
+          "step": 300,
+          "arm": "no_psu",
+          "sample_keys": [
+            "5c9d45fff5ee4fa4|2|0",
+            "67e13c166a92b870|3|0",
+            "7d92ffdafdbd3e65|0|0",
+            "decf9f8df5e6399c|17|0",
+            "22644ced5ae38016|8|0",
+            "0bf36835f38ef50b|1|0",
+            "c744c79d536f93d3|17|0",
+            "c2beab075470d6fa|62|0"
+          ],
+          "seconds": 1.9764554649591446,
+          "ce": 2.9611418349668384,
+          "sr": 0.0,
+          "total": 2.9611418349668384,
+          "ident_med": 0.5,
+          "n_tgt_tokens": 8.625,
+          "grad_norm": 0.7782012820243835,
+          "skipped": 0,
+          "n_nonfinite_loss": 0,
+          "loss_scale": 4096.0,
+          "alpha": 0.10944607108831406,
+          "lr": 0.000155,
+          "n_crops": 8
+        }
+      ],
+      "sum_step_seconds": 622.34351304546
+    }
+  },
+  {
+    "metadata": "GaussianBlur/results/confirmation_audit/metadata.json",
+    "record": {
+      "protocol": "independent image-to-answer runs, batch=1, Blur radius=2 before crop, live Qwen bbox per arm",
+      "cohort": "historical NB14 evaluation manifest; previously inspected; cost only",
+      "gpu": "NVIDIA H200 MIG 2g.35gb",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.6",
+      "seed": 20261228,
+      "warmup": 5,
+      "latency_cases": 100,
+      "flops_cases": 12,
+      "manifest_sha256": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+      "checkpoint_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook14_h200/input/nb06/no_psu_best.pt",
+      "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+      "model_config_sha256": "6486d5ff81eca8e89e28199f52147f4cbdb7d16a8c36d9603ed1adf69f03a2e4",
+      "benchmark_sha256": "c71356f676992990630ef043e626e53f5282136df4fe665272ab71dbe5d9f28b",
+      "demo_reference_sha256": "a22b1e245caa1bfec8c6b1dc1ab74927c6ae04a01b7171746de92b1260aac548",
+      "roi_gen_sha256": "04f38a5948f0d94b27752900e832d3c47b00a5d35adf7dad54eceeba3ee51b59",
+      "roi_preprocess_hook_sha256": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+      "enhancer_source_sha256": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+      "fusion_reader_sha256": "0371e04f32645ccf6d9e6d6270891f5ee664a9a9e4a90c397c3509c61a327c5c",
+      "qwen_reader_sha256": "06324f4e995945707cd21f3a7b338d50d8f81c690ac639d22019cd52319012b3",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "answer_prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+      "grounding_prompt_source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook14_h200/source/src/roi_gen.py",
+      "answer_max_new_tokens": 16,
+      "grounding_max_new_tokens": 64,
+      "precision": "Qwen BF16; NB06 enhancer FP32",
+      "flops_scope": "FlopCounterMode registered PyTorch operators only; excludes PIL, tokenizer, CPU bbox/resize and unsupported operators. Profile pass separate from latency."
+    }
+  },
+  {
+    "metadata": "GaussianBlur/results/post_report/D01_522775/metadata.json",
+    "record": {
+      "protocol": "independent image-to-answer runs, batch=1, Blur radius=2 before crop, live Qwen bbox per arm",
+      "cohort": "historical NB14 evaluation manifest; previously inspected; cost only",
+      "gpu": "NVIDIA H200 MIG 2g.35gb",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.6",
+      "seed": 20261228,
+      "warmup": 5,
+      "latency_cases": 100,
+      "flops_cases": 12,
+      "manifest_sha256": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+      "checkpoint_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook14_h200/input/nb06/no_psu_best.pt",
+      "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+      "model_config_sha256": "6486d5ff81eca8e89e28199f52147f4cbdb7d16a8c36d9603ed1adf69f03a2e4",
+      "benchmark_sha256": "c71356f676992990630ef043e626e53f5282136df4fe665272ab71dbe5d9f28b",
+      "demo_reference_sha256": "a22b1e245caa1bfec8c6b1dc1ab74927c6ae04a01b7171746de92b1260aac548",
+      "roi_gen_sha256": "04f38a5948f0d94b27752900e832d3c47b00a5d35adf7dad54eceeba3ee51b59",
+      "roi_preprocess_hook_sha256": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+      "enhancer_source_sha256": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+      "fusion_reader_sha256": "0371e04f32645ccf6d9e6d6270891f5ee664a9a9e4a90c397c3509c61a327c5c",
+      "qwen_reader_sha256": "06324f4e995945707cd21f3a7b338d50d8f81c690ac639d22019cd52319012b3",
+      "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "answer_prompt": "Answer the question using the image. Return only the short answer, with no explanation.\nQuestion: {question}",
+      "grounding_prompt_source": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook14_h200/source/src/roi_gen.py",
+      "answer_max_new_tokens": 16,
+      "grounding_max_new_tokens": 64,
+      "precision": "Qwen BF16; NB06 enhancer FP32",
+      "flops_scope": "FlopCounterMode registered PyTorch operators only; excludes PIL, tokenizer, CPU bbox/resize and unsupported operators. Profile pass separate from latency."
+    }
+  },
+  {
+    "metadata": "GaussianBlur/results/historical/nb04/nb04/independent_metrics.json",
+    "record": {
+      "n_questions": 1000,
+      "n_images": 1000,
+      "accuracy_C": 0.6827000000000001,
+      "accuracy_D": 0.6885,
+      "D_minus_C": 0.0058,
+      "question_bootstrap_ci95": [
+        -0.006502499999999998,
+        0.017802499999999968
+      ],
+      "image_cluster_bootstrap_ci95": [
+        -0.006502499999999998,
+        0.017802499999999968
+      ],
+      "improved": 32,
+      "worsened": 26,
+      "unchanged": 942,
+      "n_changed_predictions": 285,
+      "n_changed_scores": 58,
+      "mean_latency_C_s": 3.3964928855895997,
+      "mean_latency_D_s": 3.3982624583244325,
+      "manifest_hash": "a0706a38269922c84e0b47cf0b41098a92401f4a81421f52dc511d98276b314c",
+      "peak_gpu_gb_this_session": 9.497887232,
+      "checkpoint_path": "/kaggle/input/notebooks/cdanht2/02b-plugnet-llm-reader-training-v2/ckpt_llm/best.pt",
+      "checkpoint_step": 300,
+      "config_hash": "8f6e2cb52947fb61",
+      "cohort_lock_sha256": "62325db8fb53cdb595830e0a4178d77a232795d04b6c49745eb00f34645fb879"
+    }
+  },
+  {
+    "metadata": "GaussianBlur/results/historical/nb03/nb03/textvqa_summary.json",
+    "record": {
+      "n": 1000,
+      "accuracy_C": 0.6644000000000001,
+      "accuracy_D": 0.6733,
+      "D_minus_C": 0.008899999999999998,
+      "ci95": [
+        -0.0026024999999999985,
+        0.0209
+      ],
+      "improved": 31,
+      "worsened": 23,
+      "unchanged": 946,
+      "mean_latency_C_s": 3.2829632143974306,
+      "mean_latency_D_s": 3.2110270671844483,
+      "peak_gpu_C_gb": 9.485892608,
+      "peak_gpu_D_gb": 9.502948352,
+      "checkpoint": "/kaggle/input/notebooks/cdanht2/02b-plugnet-llm-reader-training-v2/ckpt_llm/best.pt",
+      "checkpoint_step": 300,
+      "config_hash": "8f6e2cb52947fb61"
+    }
+  },
+  {
+    "metadata": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/audit/checkpoint_audit.json",
+    "record": {
+      "path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook08_h200/runs/run_20261128_h200_v1/input/nb06/no_psu_best.pt",
+      "sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+      "step": 300,
+      "arm": "no_psu",
+      "modules": [
+        "enhancer"
+      ],
+      "config_hash": "8f6e2cb52947fb61"
+    }
+  },
+  {
+    "metadata": "GaussianBlur/experiments/NB07/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/experiment_config.json",
+    "record": {
+      "experiment": "nb07_no_psu_roi_v2",
+      "run_hash": "0846be0e23e37b22",
+      "psu_policy": "drop",
+      "psu_weight": 0,
+      "ocr_only_weights": {
+        "ocr": 1.0,
+        "vqa": 0.0
+      },
+      "joint_weights": {
+        "ocr": 0.5,
+        "vqa": 0.5
+      },
+      "updates": 300,
+      "microbatches_per_update": 8,
+      "ocr_only_ocr": 8,
+      "joint_ocr": 4,
+      "joint_vqa": 4,
+      "enhancer_lr": 0.0001,
+      "psu_lr": null,
+      "residual_scale": 1.0,
+      "seed": 1707,
+      "lm_grad_checkpointing": false,
+      "vqa_activation_offload": "cpu_nonleaf",
+      "memory_helper_sha256": "8b5c31744eebe2a8197d51ddc47f1047fe51c2b68daab1b18deef021a7e1c98f",
+      "source_hashes": {
+        "train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+        "roi_gen.py": "04f38a5948f0d94b27752900e832d3c47b00a5d35adf7dad54eceeba3ee51b59",
+        "qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+        "roi.py": "f3f8f4c5c1dc72ccdf009078024f17af95cd7fd1b40836924ca690bab5bd8182",
+        "blur.py": "be8fef7b58546e3f579beaf7a3f296230a90d8e5b7166c789bbc4503474a12cf",
+        "config.py": "d3e622a97ee3423466ea9dd0fcc3b9a887ddca2a597afd7d9bcdfbe22f603036",
+        "enhancer.py": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+        "checkpoint.py": "2f266866dcf8fdf91fccb4323a1961390dda5735819b53ed786d9d0efed6df0a",
+        "manifest.py": "8b59a823282120b132811acce0c9814aa926bd6a72de51d8e1e2d2f205d11868",
+        "eval_runner.py": "dac9f27b945ec88ad68b3956c42ec9273ed58bf425366676c3689a43c3d60052",
+        "train_data.py": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+        "data_textvqa.py": "4708e909d9cf50a684747edabf82d5a132dc35c477593335a27d379f6b3cd4f5",
+        "data_textocr.py": "9ecd9f6c78ee76acf826f075b54a7d3dcd13b031f9b9f3b4d2ecebf40eb05195",
+        "joint07.py": "c585fe6c742210c7c763e936d481881092e89e91d4d6f7ad0868487772d3bc89",
+        "joint07_trainer.py": "7b93287cd868025372bc7265f4fd0a03c76d2a97aaa568ab60c72d54850b1230",
+        "roi_audit07.py": "8bd23513e5cd363ac656264ac1e6f8ec355fc4975e083e05cd77719780bbde62",
+        "evaluator.py": "cefa151ca7f6a6568e24dfdcf17132938afbbb7faab62bae71a5167e0aa1e11a"
+      },
+      "reference_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+      "llm_config_hash": "8f6e2cb52947fb61",
+      "config_module_sha256": "d3e622a97ee3423466ea9dd0fcc3b9a887ddca2a597afd7d9bcdfbe22f603036",
+      "ocr_manifest_sha256": "729266ef53c89a75d78afd1cb799a86dc92ccd2655de4e7dec182ce2ca964222",
+      "vqa_manifest_sha256": "5b36c15df8abfc01369dd56ac01b10888938793adb101fe5195ed9396aa201a3",
+      "roi_manifest_sha256": "d958bbcda3a4d3e2a6a2875205e0b72d0edc512e5a14698467168b0808b6f26b",
+      "evaluation_manifest_hash": "a0706a38269922c84e0b47cf0b41098a92401f4a81421f52dc511d98276b314c",
+      "roi_cache_dir": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook07_h200/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/roi_cache_v2",
+      "reference_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook07_h200/runs/run_20261128_h200_v1/input/notebooks/nb06/checkpoints/no_psu/best.pt",
+      "gpu_execution": "sequential_cuda_0_unverified_dual_process_fit"
+    }
+  },
+  {
+    "metadata": "GaussianBlur/experiments/NB07/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/psu_policy.json",
+    "record": {
+      "rule": "Notebook 06 complete: keep iff TextVQA PSU-minus-noPSU > 0 and recognition CER PSU-minus-noPSU <= 0; otherwise 02b_v2 step-300 fallback with PSU",
+      "psu_policy": "drop",
+      "notebook06_vqa_delta": -0.0040999999999999995,
+      "notebook06_cer_delta": -0.0071988163554434735,
+      "reference_source": "completed_notebook06",
+      "reference_arm": "no_psu",
+      "reference_step": 300,
+      "reference_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook07_h200/runs/run_20261128_h200_v1/input/notebooks/nb06/checkpoints/no_psu/best.pt",
+      "reference_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54"
+    }
+  }
+]

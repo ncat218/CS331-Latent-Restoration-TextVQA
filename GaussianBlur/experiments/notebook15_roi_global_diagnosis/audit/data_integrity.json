@@ -1,0 +1,9 @@
+{
+  "n_questions": 1000,
+  "n_images": 1000,
+  "fallback_full_image": 20,
+  "real_roi": 980,
+  "roi_source": "fallback_qwen3b_grounding",
+  "radius": 2.0,
+  "run_hash": "d32c2473b84d31063e8b2d32b7171af2d85a25899b7d6ed3621b6f7c2f8bf083"
+}

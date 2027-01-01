@@ -1,0 +1,217 @@
+[
+  {
+    "id": "A_S1b",
+    "method": "S1b full image",
+    "step": 62258,
+    "step_unit": "processed questions",
+    "sha256": "e94d739466192bf61bb5ae158ea8a70841df84fe3fdb81dce359d905f951d77f",
+    "config": "LR4/experiments/s1_11305/run.json",
+    "experiments": [
+      "LR4/results/official_52963"
+    ],
+    "download_url": null,
+    "availability": "External weights; not included",
+    "retrieval": "See recorded HPC paths in the linked metadata. Public distribution URL has not been supplied."
+  },
+  {
+    "id": "A_A2",
+    "method": "LLM attention LoRA",
+    "step": 62258,
+    "step_unit": "processed questions",
+    "sha256": "978e31823703d25b3731145b88e8590e62d74f7c7f76836716936001b2a06515",
+    "config": "LR4/experiments/s1_11305/run.json",
+    "experiments": [
+      "LR4/results/official_52963"
+    ],
+    "download_url": null,
+    "availability": "External weights; not included",
+    "retrieval": "See recorded HPC paths in the linked metadata. Public distribution URL has not been supplied."
+  },
+  {
+    "id": "A_Pre",
+    "method": "Pre-Merger correction",
+    "step": null,
+    "step_unit": "not confirmed",
+    "sha256": "7e02b9e640c327767d206b98c7df88c90ec124bb188053ae4e865b3c40214a92",
+    "config": "LR4/experiments/pre_48633",
+    "experiments": [
+      "LR4/results/official_52963"
+    ],
+    "download_url": null,
+    "availability": "External weights; not included",
+    "retrieval": "See recorded HPC paths in the linked metadata. Public distribution URL has not been supplied."
+  },
+  {
+    "id": "SwinIR",
+    "method": "SwinIR-M x4, DF2K pretrained",
+    "step": null,
+    "step_unit": "not confirmed",
+    "sha256": "4e78e33f22c1aa8a773db0cf4a7381bae97c2362c717f155439ebc690cbd9215",
+    "config": "LR4/scripts/setup_swinir_assets.sh",
+    "experiments": [
+      "LR4/results/vr_sr_166502"
+    ],
+    "download_url": "https://github.com/JingyunLiang/SwinIR/releases",
+    "availability": "External weights; not included",
+    "retrieval": "Use scripts/setup_swinir_assets.sh; verify SHA-256"
+  },
+  {
+    "id": "B_NB06",
+    "method": "ROI Enhancer no-PSU",
+    "step": 300,
+    "step_unit": "optimizer updates",
+    "sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+    "original_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook14_h200/input/nb06/no_psu_best.pt",
+    "config": "GaussianBlur/results/confirmation_audit/checkpoint_metadata.json",
+    "experiments": [
+      "GaussianBlur/experiments/NB14"
+    ],
+    "download_url": null,
+    "availability": "Private HPC; not included",
+    "retrieval": "Copy this file using authorized SSH/SCP. No public checkpoint URL is available."
+  },
+  {
+    "id": "B_B1",
+    "method": "ROI Enhancer no-PSU",
+    "step": 300,
+    "step_unit": "optimizer updates",
+    "sha256": "ab6a903b7bff72115e96baa8e3ad8fd4d351c081991bef9ad38ab95cb157e2b8",
+    "original_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/runs/B1_blur_v3/checkpoints/no_psu/best.pt",
+    "config": "GaussianBlur/results/confirmation_audit/checkpoint_metadata.json",
+    "experiments": [
+      "GaussianBlur/experiments/notebook18b_blur_vs_lr4"
+    ],
+    "download_url": null,
+    "availability": "Private HPC; not included",
+    "retrieval": "Copy this file using authorized SSH/SCP. No public checkpoint URL is available."
+  },
+  {
+    "id": "B_B2",
+    "method": "ROI Enhancer no-PSU",
+    "step": 300,
+    "step_unit": "optimizer updates",
+    "sha256": "a7c9a0fd61ff840da9b56fabbfbfb009f06bfeaf9b2cf5d58ecf514597edadb1",
+    "original_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook18b_blur_vs_lr4/runs/B2_lr4_v3/checkpoints/no_psu/best.pt",
+    "config": "GaussianBlur/results/confirmation_audit/checkpoint_metadata.json",
+    "experiments": [
+      "GaussianBlur/experiments/notebook18b_blur_vs_lr4"
+    ],
+    "download_url": null,
+    "availability": "Private HPC; not included",
+    "retrieval": "Copy this file using authorized SSH/SCP. No public checkpoint URL is available."
+  },
+  {
+    "id": "A_S1a",
+    "method": "A_S1a",
+    "step": null,
+    "sha256": null,
+    "config": "LR4/experiments/s1_11305",
+    "experiments": [
+      "LR4/results/official_52963"
+    ],
+    "download_url": null,
+    "availability": "Private HPC; checksum not yet confirmed in export",
+    "retrieval": "Locate using the recorded result/run metadata. A missing checksum must not be treated as verified."
+  },
+  {
+    "id": "A_A1",
+    "method": "A_A1",
+    "step": null,
+    "sha256": null,
+    "config": "LR4/experiments/s1_11305",
+    "experiments": [
+      "LR4/results/official_52963"
+    ],
+    "download_url": null,
+    "availability": "Private HPC; checksum not yet confirmed in export",
+    "retrieval": "Locate using the recorded result/run metadata. A missing checksum must not be treated as verified."
+  },
+  {
+    "id": "A_S1b_blur",
+    "method": "A_S1b_blur",
+    "step": null,
+    "sha256": null,
+    "config": "LR4/experiments/post_report/blur_s1b_recovery_binding.json",
+    "experiments": [
+      "LR4/results/official_52963"
+    ],
+    "download_url": null,
+    "availability": "Private HPC; checksum not yet confirmed in export",
+    "retrieval": "Locate using the recorded result/run metadata. A missing checksum must not be treated as verified."
+  },
+  {
+    "id": "RECORDED_11",
+    "method": "restoration crop",
+    "config": "LR4/results/checkpoint_matrix_112448/run.json",
+    "experiments": [
+      "LR4/results/checkpoint_matrix_112448/run.json"
+    ],
+    "download_url": null,
+    "availability": "External checkpoint; original metadata reference, not bundled",
+    "sha256": "75eada6c399a8adba2617001382e4b751b3ad8284fbc80a6a38e4dacfc837d1b",
+    "original_path": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict/crop/refit/latest.pt",
+    "step": 103804,
+    "step_unit": "processed questions",
+    "retrieval": "Authorized copy from original path; no public download URL supplied"
+  },
+  {
+    "id": "RECORDED_12",
+    "method": "restoration full",
+    "config": "LR4/results/checkpoint_matrix_112448/run.json",
+    "experiments": [
+      "LR4/results/checkpoint_matrix_112448/run.json"
+    ],
+    "download_url": null,
+    "availability": "External checkpoint; original metadata reference, not bundled",
+    "sha256": "0f35dec9980bf2fa3204e93d398de452ddb96160feb34091b31b64abf4940286",
+    "original_path": "/datastore/dungmt/textvqa/Tuan/qlrg-s1-crop-81bcfd0/runs/s1_convergence-q8cefict/full/refit/latest.pt",
+    "step": 34600,
+    "step_unit": "processed questions",
+    "retrieval": "Authorized copy from original path; no public download URL supplied"
+  },
+  {
+    "id": "RECORDED_13",
+    "method": "ce_only crop",
+    "config": "LR4/results/checkpoint_matrix_112448/run.json",
+    "experiments": [
+      "LR4/results/checkpoint_matrix_112448/run.json"
+    ],
+    "download_url": null,
+    "availability": "External checkpoint; original metadata reference, not bundled",
+    "sha256": "d6fab0e7c1852467a6677746b45b1feacee9cd1ba948a7e5fe57aaaf874982cb",
+    "original_path": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/crop/ce_only/refit/latest.pt",
+    "step": 17300,
+    "step_unit": "processed questions",
+    "retrieval": "Authorized copy from original path; no public download URL supplied"
+  },
+  {
+    "id": "RECORDED_14",
+    "method": "restoration crop",
+    "config": "LR4/results/checkpoint_matrix_112448/run.json",
+    "experiments": [
+      "LR4/results/checkpoint_matrix_112448/run.json"
+    ],
+    "download_url": null,
+    "availability": "External checkpoint; original metadata reference, not bundled",
+    "sha256": "dd5e3456ee50ad9fe21c8a6ff5833f65278995c30056be93a257d05368a64d05",
+    "original_path": "/datastore/dungmt/textvqa/Tuan/qlrg-a2-train-cffa357/runs/s1_a2_convergence-6y3mfbix/crop/restoration/refit/latest.pt",
+    "step": 86504,
+    "step_unit": "processed questions",
+    "retrieval": "Authorized copy from original path; no public download URL supplied"
+  },
+  {
+    "id": "RECORDED_15",
+    "method": "See checkpoint metadata",
+    "config": "LR4/results/vr_sr_166502/vr_smoke/eval_vr/settings.json",
+    "experiments": [
+      "LR4/results/vr_sr_166502/vr_smoke/eval_vr/settings.json"
+    ],
+    "download_url": null,
+    "availability": "External checkpoint; original metadata reference, not bundled",
+    "sha256": "ff05b0c4af35bfd3e0e0e9b199f6088f3bb7f7eeab71208cee942a668fb27ab4",
+    "original_path": "/datastore/dungmt/textvqa/Tuan/qlrg-restore2/runs/r2-20261126/train/final.pt",
+    "step": null,
+    "step_unit": "as recorded in metadata; unit requires inspection",
+    "retrieval": "Authorized copy from original path; no public download URL supplied"
+  }
+]

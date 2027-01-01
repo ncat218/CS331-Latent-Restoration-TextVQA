@@ -1,0 +1,9 @@
+{
+  "n_questions": 1000,
+  "n_annotated_with_words": 984,
+  "n_missing_or_size_mismatch": 13,
+  "n_no_words": 3,
+  "fraction_any_clipped_among_covered": 0.6565040650406504,
+  "mean_text_area_retained": 0.34255439740463633,
+  "limitation": "text coverage is not answer ROI correctness"
+}

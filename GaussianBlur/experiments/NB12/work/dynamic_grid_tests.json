@@ -1,0 +1,152 @@
+{
+  "regular_grid": [
+    {
+      "hw": [
+        1,
+        3
+      ],
+      "identity_max_abs_error": 5.960464477539063e-08,
+      "one_column_translation_max_abs_error": 0.0,
+      "out_of_bounds_zero": true
+    },
+    {
+      "hw": [
+        3,
+        1
+      ],
+      "identity_max_abs_error": 5.960464477539063e-08,
+      "one_column_translation_max_abs_error": 0.0,
+      "out_of_bounds_zero": true
+    },
+    {
+      "hw": [
+        2,
+        5
+      ],
+      "identity_max_abs_error": 0.0,
+      "one_column_translation_max_abs_error": 4.291534423828125e-06,
+      "out_of_bounds_zero": true
+    },
+    {
+      "hw": [
+        5,
+        2
+      ],
+      "identity_max_abs_error": 0.0,
+      "one_column_translation_max_abs_error": 0.0,
+      "out_of_bounds_zero": true
+    },
+    {
+      "hw": [
+        4,
+        7
+      ],
+      "identity_max_abs_error": 1.1920928955078125e-07,
+      "one_column_translation_max_abs_error": 1.1920928955078125e-07,
+      "out_of_bounds_zero": true
+    },
+    {
+      "hw": [
+        8,
+        8
+      ],
+      "identity_max_abs_error": 0.0,
+      "one_column_translation_max_abs_error": 0.0,
+      "out_of_bounds_zero": true
+    }
+  ],
+  "arms": [
+    {
+      "arm": "b",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "c",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "d",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "e0",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "e",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "f",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "g",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "h",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    },
+    {
+      "arm": "h0",
+      "tokens": 10,
+      "zero_init_identity": true,
+      "cap_upper_bound": 0.5,
+      "output_row_major_shape": [
+        10,
+        2048
+      ]
+    }
+  ],
+  "test_environment": "local CPU synthetic tensors",
+  "qwen_integration": "separate H200 calibration and training gates"
+}

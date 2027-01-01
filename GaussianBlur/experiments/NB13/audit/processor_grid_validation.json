@@ -1,0 +1,147 @@
+[
+  {
+    "qid": 13929,
+    "roi_image_wh": [
+      532,
+      392
+    ],
+    "grid_thw": [
+      [
+        1,
+        42,
+        74
+      ],
+      [
+        1,
+        28,
+        38
+      ]
+    ],
+    "roi_hw_actual": [
+      14,
+      19
+    ],
+    "gallery_hw_pred": [
+      14,
+      19
+    ],
+    "equal": true,
+    "image_tokens": 1043
+  },
+  {
+    "qid": 24414,
+    "roi_image_wh": [
+      532,
+      392
+    ],
+    "grid_thw": [
+      [
+        1,
+        48,
+        74
+      ],
+      [
+        1,
+        28,
+        38
+      ]
+    ],
+    "roi_hw_actual": [
+      14,
+      19
+    ],
+    "gallery_hw_pred": [
+      14,
+      19
+    ],
+    "equal": true,
+    "image_tokens": 1154
+  },
+  {
+    "qid": 34372,
+    "roi_image_wh": [
+      504,
+      420
+    ],
+    "grid_thw": [
+      [
+        1,
+        74,
+        48
+      ],
+      [
+        1,
+        30,
+        36
+      ]
+    ],
+    "roi_hw_actual": [
+      15,
+      18
+    ],
+    "gallery_hw_pred": [
+      15,
+      18
+    ],
+    "equal": true,
+    "image_tokens": 1158
+  },
+  {
+    "qid": 5893,
+    "roi_image_wh": [
+      532,
+      392
+    ],
+    "grid_thw": [
+      [
+        1,
+        54,
+        74
+      ],
+      [
+        1,
+        28,
+        38
+      ]
+    ],
+    "roi_hw_actual": [
+      14,
+      19
+    ],
+    "gallery_hw_pred": [
+      14,
+      19
+    ],
+    "equal": true,
+    "image_tokens": 1265
+  },
+  {
+    "qid": 7451,
+    "roi_image_wh": [
+      728,
+      308
+    ],
+    "grid_thw": [
+      [
+        1,
+        54,
+        74
+      ],
+      [
+        1,
+        22,
+        52
+      ]
+    ],
+    "roi_hw_actual": [
+      11,
+      26
+    ],
+    "gallery_hw_pred": [
+      11,
+      26
+    ],
+    "equal": true,
+    "image_tokens": 1285
+  }
+]

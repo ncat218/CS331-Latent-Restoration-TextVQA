@@ -1,0 +1,12 @@
+{
+  "reference_step": 300,
+  "reference_arm": "no_psu",
+  "ocr_train_ids": 19484,
+  "ocr_train_images_present": 19484,
+  "recognition_crops": 200,
+  "recognition_images_missing": [],
+  "evaluation_questions": 1000,
+  "evaluation_images_missing": [],
+  "textvqa_train_questions": 34602,
+  "textvqa_val_questions": 5000
+}

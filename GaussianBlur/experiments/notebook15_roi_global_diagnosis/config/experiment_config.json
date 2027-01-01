@@ -1,0 +1,53 @@
+{
+  "experiment": "NB15 ROI/global/crop diagnostic, fixed letterbox token geometry",
+  "seed": 1515,
+  "blur_radius": 2.0,
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "cohort_size": 1000,
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "global576_hw": [
+    24,
+    24
+  ],
+  "roi576_hw": [
+    24,
+    24
+  ],
+  "branch288_hw": [
+    16,
+    18
+  ],
+  "pixel_per_merged_token": 28,
+  "padding_rgb": [
+    127,
+    127,
+    127
+  ],
+  "padding_ratios": [
+    0.2,
+    0.35,
+    0.5
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 1515,
+  "primary_comparisons": [
+    "B12_minus_B11",
+    "B6_minus_B11",
+    "B6_minus_B12",
+    "B14_minus_B12",
+    "B14_minus_B3",
+    "C35_roi_minus_C20_roi",
+    "C50_roi_minus_C20_roi",
+    "C35_fusion_minus_C20_fusion",
+    "C50_fusion_minus_C20_fusion"
+  ],
+  "historical_cohort": true,
+  "oracle_arms": [
+    "B2",
+    "B5",
+    "B8",
+    "B9",
+    "B10",
+    "B13"
+  ]
+}

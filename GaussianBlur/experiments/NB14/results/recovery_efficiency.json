@@ -1,0 +1,9 @@
+{
+  "stable_denominator": true,
+  "point_ratio": 0.2388663967611336,
+  "ci95": [
+    0.007933027011974408,
+    0.491769623605069
+  ],
+  "warning": "ratio of accuracy gaps, not percent recovered information"
+}

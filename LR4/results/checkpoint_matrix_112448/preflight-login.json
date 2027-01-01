@@ -1,0 +1,12 @@
+{
+  "source_matrix_verified": true,
+  "verified_training_records": [
+    "new_A0_full",
+    "new_A0_crop"
+  ],
+  "pending_training_groups": [
+    "new_A2_restoration",
+    "new_A2_ce_only"
+  ],
+  "ready": false
+}

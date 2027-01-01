@@ -1,0 +1,8 @@
+{
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "baseline_step": 300,
+  "reference_enhancer_state_hash": "4f3f60efe5e4426cd04cac12a05cbf1cfb8543b1f54cdbecbbf2e340c4a18952",
+  "question_embeddings_differ": true,
+  "trainable_parameters_per_arm": 2102272,
+  "run_hash": "50a8a8f1a18081c1eb565eae3aea41f2778de03256be44db8cb231758ad4b565"
+}

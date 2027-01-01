@@ -1,0 +1,11 @@
+subset,row,n,accuracy,ci95_lo,ci95_hi,improved,worsened,unchanged
+all,Config_A,1000,78.72,,,,,
+all,Config_B,1000,66.43,,,,,
+all,Config_C,1000,66.44,,,,,
+all,exp1_B_minus_A,1000,-12.29,-14.67,-9.88,51.0,190.0,759.0
+all,exp2_C_minus_B,1000,0.01,-1.5,1.53,49.0,49.0,902.0
+real_roi,Config_A,982,78.758,,,,,
+real_roi,Config_B,982,66.986,,,,,
+real_roi,Config_C,982,67.159,,,,,
+real_roi,exp1_B_minus_A,982,-11.772,-14.277,-9.348,50.0,180.0,752.0
+real_roi,exp2_C_minus_B,982,0.173,-1.365,1.69,49.0,46.0,887.0

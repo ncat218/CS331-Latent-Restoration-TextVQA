@@ -1,0 +1,36 @@
+{
+  "run": {
+    "helpers": true,
+    "config": true,
+    "env": true,
+    "cuda": true,
+    "textvqa_json": [
+      "train",
+      "val"
+    ],
+    "val_images_all_present": true,
+    "data_audit": true,
+    "roi_files": 0,
+    "textocr": true,
+    "bbox_format": "xywh",
+    "architecture": "ok",
+    "roi_fallback": 887,
+    "qwen_vram": {
+      "allocated_gb": 8.856,
+      "reserved_gb": 9.423,
+      "free_gb": 6.072,
+      "total_gb": 15.636
+    },
+    "roi_final": 1000,
+    "roi_full_image": 18,
+    "roi_pending": 0,
+    "manifest": true,
+    "split": true,
+    "gate1": true,
+    "resources": true
+  },
+  "todo": [
+    "ROI đang dùng là fallback_qwen3b_grounding (KHÁC Vision-RL2): đo lại Config B/C với ROI này, không so với số liệu Vision-RL2.",
+    "Xác nhận đính chính tên PSU = 'Pluggable Super-resolution Unit' và sửa glossary trong requirements.md."
+  ]
+}

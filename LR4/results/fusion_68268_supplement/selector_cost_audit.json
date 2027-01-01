@@ -1,0 +1,14 @@
+{
+  "selector": "Vision-RL2 Qwen2.5-VL-7B, archived query ROI timings",
+  "unique_questions": 5000,
+  "unique_images": 3166,
+  "selector_mean_ms": 155.20517299024505,
+  "selector_p50_ms": 153.22931550326757,
+  "selector_p95_ms": 165.20638165529817,
+  "selector_total_seconds_over_unique_questions": 776.0258649512252,
+  "fallback_questions": 10,
+  "timing_repeated_across_arms_verified": true,
+  "fresh_end_to_end_benchmark": false,
+  "selector_flops_measured": false,
+  "caveat": "Archived selector timings; vision/restorer timings reused. Pipeline percentiles are computed per row after addition, not by adding component percentiles. GPU allocations/warm-up differ from other jobs."
+}

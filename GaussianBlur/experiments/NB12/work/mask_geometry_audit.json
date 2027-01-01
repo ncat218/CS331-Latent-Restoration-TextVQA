@@ -1,0 +1,8 @@
+{
+  "target": "TextOCR matched word polygon coverage",
+  "valid_policy": "matched polygon cells weight 1; uncertain exterior weak-negative weight 0.1, not a trusted background label",
+  "n_samples": 256,
+  "median_positive_cells": 75.0,
+  "binary_empty": 0,
+  "row_major_post_merger": true
+}

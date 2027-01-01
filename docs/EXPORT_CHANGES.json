@@ -1,0 +1,127 @@
+[
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/00_setup_and_data_audit.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "30a3b22e4e921eaed511ecc125880db7a21d30157ebc6707d86b151b2041bac6"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/01_baseline_evaluation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "b6c38b5105e013423dbdec78f9463729da0da2cea357a5bf1f5aef2e97b65fc7"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/02b_plugnet_llm_reader_training.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "f3aa5631ab27134b72309b9a8d1b5b850741d67b5792d5812faca1328a0b966d"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/02_plugnet_adaptation_training.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "3adbdc5635ae5af02b541a770d8b1504698788ba3c4e63e47794a6af636096d2"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/03_proposed_method_evaluation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "5d7dd86359de058bc85353c88a453b09e8ca585c99e1d9fa09baab5c1600225b"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/04_error_analysis_validation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "f199b98dc03a5d1731dfc84e0a00e9c8bdbd669bb6dfe5d45646cf3dccde5528"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/05_residual_strength_ablation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "ffd1ed66d8669c3312320ca6f984a0b6b30e3c2a96250a133e914fe0f25a1ec8"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/06_psu_ablation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "c02843f6ae866a52895a5fa9d5f5509e2a60700225fa863a0abea0ffa944efe9"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/06_psu_ablation_resume.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "faf6932d7b5242e8338fba2abfc3598068ee7c15ac54bf9d8a4126bbfbfb14b9"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/07_joint_ocr_vqa_training.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "25badbea6a0190014462cc0cc1906670e8c7ccb2465e4c98531db9eb6e430ee1"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/07_joint_ocr_vqa_training_no_psu_resume.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "bdde6220875874a875225f5517c79b54712141b6b4d37c053428f16a3180e2e2"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/07_joint_ocr_vqa_training_no_psu_roi_v2.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "7201fb836a5d9d0196bda25990459960339668b61e929b4b251887dace507e83"
+  },
+  {
+    "path": "GaussianBlur/src/snapshots/kaggle_NB00_NB07/07_joint_ocr_vqa_training_resume.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "2f718d1377a571b025eff27185a7196637b0006f07a9e9a0c76e915b5abd21de"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB07/07_joint_ocr_vqa_training_h200.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "66180f754d00534f27404af70639a29c22d64817cdb659581f1f2fc86e09abe7"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB08/08_architecture_ablation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "0c41f74a9a849d683db9fee5255426b13fe2f2b3f4eb2ca9961ec7ccf74ad3c6"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB09/09_blur_robustness_evaluation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "1b315c28584c7708e707f8398f764e93b929f9c04290860a767cab86e695bb4f"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB10/10_multi_severity_training.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "77c1ada3c98345e6e14a57b457f9ecb41a2a1f07cea4d0dc43a2ee0f0507500e"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB11/11_kdltr_attention_vs_polygon_distillation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "32b1b5504c34cfbf2166de5a6b3c2f2567db7ffaaf5f957278d3fa6372ffff16"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB12/12_cam_text_aware_latent_refinement.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "e47802aadf2dc977960116ff70857276f575ebf04364be8d2ea3516144fd71a2"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB13/13_question_conditioned_film.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "554ed18ec7309a2c520425808a5087db2782517423509152d85862136f98fcf0"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB13b/13b_question_conditioned_film_vqa_only.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "9a7bfa6ebd604ebf6dbf4086eb3c36d00194e8b07ee8041e2af1b00d6bd2d8d2"
+  },
+  {
+    "path": "GaussianBlur/experiments/NB14/14_bottleneck_diagnosis_oracle_analysis.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "f42f22977912c5bcfdfa44c4ffc0b37553d50fd00d470a4fe3209ad8ef07d104"
+  },
+  {
+    "path": "GaussianBlur/experiments/notebook15_roi_global_diagnosis/notebook15_roi_global_diagnosis.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "d9f93f12b6a303c47cfb89cd127860a4a0008b6e43eebe9503787cd45060d22f"
+  },
+  {
+    "path": "GaussianBlur/experiments/notebook16_enhancer_lora_ablation/notebook16_enhancer_lora_ablation.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "b4879e69288fe202c63ab2b597d1af02a6badbd782c80c5b8139903ad3e7c381"
+  },
+  {
+    "path": "GaussianBlur/experiments/notebook18b_blur_vs_lr4/18b_blur_vs_lr4_feature_enhancement.ipynb",
+    "change": "clear notebook outputs/execution counts; code cells preserved",
+    "original_sha256": "7355a2b20beb22d3240acd5998b40392a9d3ddcd03c6d7d57370e038218757ff"
+  }
+]

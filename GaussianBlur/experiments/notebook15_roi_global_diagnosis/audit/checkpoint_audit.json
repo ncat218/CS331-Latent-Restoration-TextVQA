@@ -1,0 +1,10 @@
+{
+  "path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook08_h200/runs/run_20261128_h200_v1/input/nb06/no_psu_best.pt",
+  "sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "step": 300,
+  "arm": "no_psu",
+  "modules": [
+    "enhancer"
+  ],
+  "config_hash": "8f6e2cb52947fb61"
+}

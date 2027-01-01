@@ -1,0 +1,42 @@
+{
+  "n": 1200,
+  "qid_image_mismatch": 0,
+  "bbox_invalid": 0,
+  "expanded_invalid": 0,
+  "source_count": {
+    "fallback_qwen3b_grounding": 1200
+  },
+  "fallback_count": 15,
+  "example_grid_sizes": [
+    [
+      14,
+      19,
+      14,
+      266
+    ],
+    [
+      31,
+      14,
+      19,
+      266
+    ],
+    [
+      70,
+      15,
+      18,
+      270
+    ],
+    [
+      149,
+      7,
+      37,
+      259
+    ],
+    [
+      150,
+      7,
+      39,
+      273
+    ]
+  ]
+}

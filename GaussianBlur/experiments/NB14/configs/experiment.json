@@ -1,0 +1,18 @@
+{
+  "experiment": "NB14 controlled clean-feature oracle",
+  "seed": 1414,
+  "blur_radius": 2.0,
+  "cohort_size": 1000,
+  "primary_configs": [
+    "O00",
+    "R1",
+    "O01",
+    "O10",
+    "O11"
+  ],
+  "feature_subset_n": 200,
+  "bootstrap_seed": 1414,
+  "bootstrap_draws": 10000,
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "status": "pre_registered_before_gpu"
+}

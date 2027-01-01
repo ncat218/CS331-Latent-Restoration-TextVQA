@@ -1,0 +1,5 @@
+variant,measure,comparison,delta,ci95_low,ci95_high
+gray,stability,F-B,0.03,-0.005,0.065
+gray,original_gt_match,F-B,0.018000000000000002,-0.01451249999999999,0.0525
+other_image,stability,F-B,0.0,-0.035,0.035
+other_image,original_gt_match,F-B,0.015999999999999997,-0.010500000000000002,0.0435

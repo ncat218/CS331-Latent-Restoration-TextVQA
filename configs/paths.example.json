@@ -1,0 +1,18 @@
+{
+  "textvqa": "/path/to/TextVQA",
+  "textocr": "/path/to/TextOCR_0.1_train.json",
+  "hf_hub": "/path/to/huggingface/hub",
+  "output_root": "/path/to/cs331-output",
+  "checkpoints": {
+    "A_S1b": "/path/to/S1b/checkpoint.pt",
+    "A_S1a": "/path/to/S1a/checkpoint.pt",
+    "A_A1": "/path/to/A1/checkpoint.pt",
+    "A_A2": "/path/to/A2/checkpoint.pt",
+    "A_Pre": "/path/to/pre.pt",
+    "A_S1b_blur": "/path/to/S1b_blur2/checkpoint.pt",
+    "B_NB06": "/path/to/no_psu_best.pt",
+    "B_B1": "/path/to/B1/best.pt",
+    "B_B2": "/path/to/B2/best.pt",
+    "SwinIR": "/path/to/001_classicalSR_DF2K_s64w8_SwinIR-M_x4.pth"
+  }
+}

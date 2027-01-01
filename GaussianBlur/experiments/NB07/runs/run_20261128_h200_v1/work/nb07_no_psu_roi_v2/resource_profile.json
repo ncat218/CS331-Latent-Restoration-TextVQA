@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "step": 0,
+      "ocr_ce": 0.1565573513507843,
+      "vqa_ce": 0.30662691593170166
+    },
+    {
+      "step": 1,
+      "ocr_ce": 0.13106879591941833,
+      "vqa_ce": 0.25956860184669495
+    },
+    {
+      "step": 2,
+      "ocr_ce": 0.11158876121044159,
+      "vqa_ce": 0.21999384462833405
+    }
+  ],
+  "elapsed_seconds": 9.949458190239966,
+  "peak_gpu_gb": 10.178101248,
+  "enhancer_changed": true,
+  "pass": true,
+  "main_training_reset": true,
+  "ocr_prediction_before": "BY AVERY",
+  "ocr_prediction_after": "BY AVERY",
+  "vqa_prediction_before": "zain",
+  "vqa_prediction_after": "zain",
+  "ocr_target": "BY AVERY",
+  "vqa_target": "zain"
+}

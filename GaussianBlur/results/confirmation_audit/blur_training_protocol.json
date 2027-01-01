@@ -1,0 +1,22 @@
+{
+  "source": "NB06 no-PSU train source and manifests",
+  "blur_radius": 2.0,
+  "blur_order": "whole clean image before ROI crop",
+  "optimizer_updates": 800,
+  "effective_batch": 8,
+  "sample_exposures": 6400,
+  "seed": 1337,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_steps": 50,
+  "grad_clip": 1.0,
+  "eval_every": 100,
+  "checkpoint_every": 50,
+  "checkpoint_selection": "capped macro CER",
+  "checkpoint_step": 300,
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "pool_positions": 553112,
+  "pool_images": 19354,
+  "dev_crops": 150,
+  "qa_training": 0
+}

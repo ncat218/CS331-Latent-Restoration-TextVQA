@@ -1,0 +1,20 @@
+{
+  "source_hashes": {
+    "eval10.py": "ab41e04ac0aa9b6cf5a581cae29e5a8e122a8427587f1b0d50fd9abc556abfa5",
+    "qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+    "eval_runner.py": "dac9f27b945ec88ad68b3956c42ec9273ed58bf425366676c3689a43c3d60052",
+    "train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+    "train_data.py": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+    "blur.py": "be8fef7b58546e3f579beaf7a3f296230a90d8e5b7166c789bbc4503474a12cf",
+    "metrics.py": "b2a8870ddd1f0114cc257e41d8b6dd8d55b764674389910b62d703bdc4c5e517"
+  },
+  "manifest_sha256": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+  "recognition_selection_sha256": "b60b55b66811df9dd69670b0b9739d76b6a5b182f6a28a97c74f10991788c37e",
+  "checkpoint_shas": {
+    "fixed_best": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+    "fixed800": "8fa11a1d95a4011d1aae415aa688ba706edcbe3e00e2bcdde439bd1956f348da",
+    "multi800": "15592ceb806d1d226aedb3951e8f2a88ecea6e6b119517a899f328a5f6a5cd39",
+    "multi_best": "f41fb2e89eb26c19d3bbb7519eb4c2c0079f496f076783ba2bcd8dbd14090219"
+  },
+  "nb09_run_hash": "8e3b16db0c0fb0dc700bb583c9ea15a2e3d8fd793359d4d2d42078fced0ecfbf"
+}

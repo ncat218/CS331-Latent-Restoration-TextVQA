@@ -1,0 +1,7 @@
+{
+  "step": 10,
+  "question_affine_max_diff": 0.024213168770074844,
+  "feature_max_abs_change_vs_nb06": 0.10284900665283203,
+  "gamma_mean_abs": 0.027906017377972603,
+  "beta_mean_abs": 0.02589174173772335
+}

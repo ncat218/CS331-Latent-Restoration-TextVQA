@@ -1,0 +1,521 @@
+\Needspace{8\baselineskip}
+\section{Kết quả thực nghiệm và phân tích}\label{sec:results}
+Các kết quả được tổ chức theo câu hỏi nghiên cứu: tác động của suy giảm, giá trị thông tin vùng chữ, hiệu quả hai workflow, ảnh hưởng kiến trúc và giám sát, ngữ cảnh, khả năng tổng quát hóa, rồi chi phí. Các thực nghiệm chính và thực nghiệm bổ sung đều được phân tích theo protocol tương ứng. Không trộn giá trị accuracy từ các tập đánh giá khác nhau.
+\Needspace{6\baselineskip}
+\subsection{Ảnh hưởng của suy giảm đến Qwen2.5-VL (RQ1)}
+
+\begin{table}[H]\centering\small\caption{Soft Accuracy của Qwen gốc trên CLEAN và ảnh suy giảm}
+\begin{tabularx}{\linewidth}{@{}Ylll@{}}\toprule
+
+Điều kiện nghiên cứu & Qwen gốc CLEAN & Qwen gốc suy giảm & Mức giảm\\\midrule
+
+Gaussian blur r=2, NB01, 1.000 câu & 78,72\% & 66,43\% & -12,29 pp\\
+
+LR4, job 52963, 5.000 câu & 78,992\% & 63,692\% & -15,300 pp\\
+
+\bottomrule\end{tabularx}\end{table}
+
+Gaussian Blur làm giảm 12,29 pp (CI95\% của Blur trừ CLEAN: [-14,67; -9,88] pp, NB01). LR4 làm giảm 15,300 pp trong job 52963. Hai hàng thuộc cohort riêng nên không kết luận LR4 nghiêm trọng hơn Blur chỉ từ hai mức giảm. Chúng xác nhận mô hình nền gặp khó khăn khi ảnh mất thông tin chữ.
+\Needspace{6\baselineskip}
+\subsection{Oracle và vai trò của token vùng chữ (RQ4)}\label{subsec:oracle}
+\Needspace{6\baselineskip}
+\subsubsection{Oracle S0: khảo sát ban đầu}
+
+\begin{table}[H]\centering\small\caption{Oracle S0 trên 792 câu hỏi / 500 ảnh val\_inner}
+\begin{tabularx}{\linewidth}{@{}Yl@{}}\toprule
+
+Cấu hình & Soft accuracy\\\midrule
+
+O0: giữ feature LR4 & 66,20\%\\
+
+O2: thay feature ở vùng chữ TextOCR & 82,92\%\\
+
+O1: thay toàn feature CLEAN & 84,37\%\\
+
+\bottomrule\end{tabularx}\end{table}
+
+O2 chỉ thay trung bình 15,58\% token nhưng đạt 82,92\% so với 84,37\% của CLEAN, thu hẹp khoảng 92,02\% khoảng cách. S0 đưa ra động cơ cho phương pháp phục hồi feature và hướng chọn lọc token. Tuy nhiên, S0 chưa kiểm soát hiệu quả của việc thay một tập token ngẫu nhiên cùng kích thước.
+\Needspace{6\baselineskip}
+\subsubsection{Thực nghiệm bổ sung T03: text mask và random mask}
+T03 mở rộng lên 2.181 ảnh, 3.452 câu val\_inner có TextOCR phù hợp. Mask văn bản chọn ô có giao tối thiểu 5\% diện tích; trung bình theo câu thay 15,74\% token. Với mỗi ảnh, ba random masks thay đúng số token như text mask, lấy từ toàn lưới (có thể trúng chữ). Random được lấy trung bình theo từng câu trước bootstrap, không coi ba lượt như các mẫu độc lập.
+
+\begin{table}[H]\centering\small\caption{Oracle vùng chữ và ngẫu nhiên trên T03}
+\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+
+Feature & Soft Accuracy (\%) & Gap recovery (\%)\\\midrule
+
+LR4 & 65,487 & 0\\
+
+Random (3 lượt) & 70,709 & 28,41\\
+
+Text mask & 81,466 & 86,92\\
+
+CLEAN & 83,870 & 100\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\begin{table}[H]\centering\small\caption{Paired contrast của Oracle T03}
+\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+
+Phép so & Delta (pp) & CI95\% (pp)\\\midrule
+
+Text mask - LR4 & +15,979 & [14,557; 17,416]\\
+
+Text mask - Random & +10,757 & [9,563; 11,937]\\
+
+Text mask - CLEAN & -2,404 & [-3,210; -1,612]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\fig[.86]{oracle_result.pdf}{Soft Accuracy của Oracle T03; các cấu hình dùng cùng lưới và số token đầu vào.}
+Việc cung cấp CLEAN feature tại vùng chữ hữu ích hơn rõ rệt so với thay ngẫu nhiên cùng ngân sách. Tuy nhiên, token ViT chứa ngữ cảnh và Oracle sử dụng thông tin CLEAN đặc quyền, nên không chứng minh có thể phục hồi toàn bộ thông tin đã mất. Kết quả mới thuộc cohort khác S0: 15,74\% token và 86,92\% gap, không thay thế số của S0.
+\Needspace{6\baselineskip}
+\subsection{Kết quả nhánh Gaussian Blur (RQ2)}
+\Needspace{6\baselineskip}
+\subsubsection{Đánh giá VQA và OCR}
+
+\begin{table}[H]\centering\small\caption{NB14: VQA trên 1.000 câu, adaptive resize, no-PSU step 300}
+\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+
+Cấu hình & Soft accuracy & So raw\\\midrule
+
+Global blur + ROI blur (raw) & 68,02\% & Mốc\\
+
+Global blur + ROI blur + NB06 enhancer & 69,20\% & +1,18 pp\\
+
+Global blur + ROI CLEAN (oracle) & 72,96\% & +4,94 pp\\
+
+Global CLEAN + ROI blur (oracle) & 79,59\% & +11,57 pp\\
+
+Global CLEAN + ROI CLEAN (oracle) & 78,79\% & +10,77 pp\\
+
+\bottomrule\end{tabularx}\end{table}
+
+ROI Enhancer cải thiện 1,18 pp, CI95\% [0,04; 2,35] pp, Holm $p=0,0484$. Oracle ROI CLEAN tăng lên 72,96\%, cho thấy tiềm năng còn lại; oracle global CLEAN + ROI Blur đạt 79,59\%, trong khi CLEAN cả hai view đạt 78,79\%. Oracle không phải upper bound toán học. Global sạch có thể giúp mô hình khai thác ngữ cảnh, nhưng không suy ra mọi global enhancement đều có lợi. Gain Enhancer thu hẹp khoảng 23,9\% khoảng cách raw tới oracle ROI sạch.
+
+\begin{table}[H]\centering\small\caption{NB03: OCR trên 200 crop (capped macro CER)}
+\begin{tabularx}{\linewidth}{@{}Yl@{}}\toprule
+
+Cấu hình & Capped macro CER ↓\\\midrule
+
+Raw blur & 0,6713\\
+
+Enhanced & 0,6144\\
+
+CLEAN reference & 0,4105\\
+
+\bottomrule\end{tabularx}\end{table}
+
+CER giảm 0,0569, CI95\% [-0,0867; -0,0293]. Đây là bằng chứng về cải thiện OCR ở checkpoint NB03, không phải chính checkpoint VQA NB14. NB03/NB04 chưa xác nhận gain VQA vì CI chứa 0. Cải thiện đọc chữ không đồng nghĩa với cải thiện trả lời câu hỏi.
+\Needspace{6\baselineskip}
+\subsubsection{Khảo sát biến thể ROI Enhancer}
+
+\begin{table}[H]\centering\small\caption{So sánh các biến thể trong từng notebook nhánh Blur}
+\begin{tabularx}{\linewidth}{@{}p{3.0cm}p{3.7cm}Y@{}}\toprule
+
+Thí nghiệm & Đối chứng → biến thể, \% & Diễn giải\\\midrule
+
+PSU, NB06 & 69,27 → 68,86 & Chưa thêm lợi ích rõ\\
+
+OCR + VQA, NB07 & 68,72 → 68,68 & Chưa tăng rõ\\
+
+Rút gọn kiến trúc, NB08 & 69,08 → 69,06 / 69,07 & Chưa thấy ưu thế full\\
+
+Multi-blur, NB10 & 69,09 → 68,66 & r=2 chưa cải thiện\\
+
+KD/CAM, NB11--12 & 68,99 → 68,69 / 68,93 & OCR tốt hơn chưa chắc VQA tốt hơn\\
+
+FiLM, NB13b & 68,42 → 68,44 & Query conditioning chưa có lợi rõ\\
+
+LoRA + Enhance, NB16 & 69,08 → 68,56 & Chưa có hiệp lực\\
+
+\bottomrule\end{tabularx}\end{table}
+
+Các biến thể PSU, thêm VQA loss, multi-blur, KD/CAM, FiLM và LoRA không mang lại lợi ích rõ trong các thử nghiệm tương ứng. Vì vậy nhóm giữ cấu hình no-PSU OCR CE làm phương pháp chính. Không xếp hạng các notebook khác protocol; kết quả âm tính không phủ định mọi cách triển khai các phương pháp này.
+\Needspace{6\baselineskip}
+\subsubsection{Vai trò toàn cảnh và ROI}
+
+\begin{table}[H]\centering\small\caption{NB15: so sánh global/ROI/fusion trên 1.000 câu}
+\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+
+Đầu vào & Visual token & Accuracy\\\midrule
+
+Global only & 288 & 61,95\%\\
+
+ROI only & 288 & 43,85\%\\
+
+Global only & 576 & 63,42\%\\
+
+ROI only & 576 & 42,36\%\\
+
+Global + ROI & 288+288 & 63,78\%\\
+
+Global + ROI Enhanced & 288+288 & 65,18\%\\
+
+\bottomrule\end{tabularx}\end{table}
+
+ROI-only thấp hơn đáng kể so với global ở cùng ngân sách. Fusion 288+288 đạt 63,78\%; khi có Enhancer, accuracy tăng lên 65,18\%. Nới padding 20\% thành 50\% giúp ROI-only từ 43,85\% lên 48,14\%, nhưng chưa cải thiện rõ fusion. NB15 dùng letterbox và prompt khác NB14, nên không lấy 65,18\% trừ 68,02\%. Kết quả nhấn mạnh vai trò đồng thời của chữ và ngữ cảnh.
+\Needspace{6\baselineskip}
+\subsection{Kết quả nhánh LR4 (RQ2)}
+\Needspace{6\baselineskip}
+\subsubsection{Benchmark chính và vị trí can thiệp}
+
+\begin{table}[H]\centering\small\caption{Official validation: 5.000 câu / 3.166 ảnh, job 52963}
+\begin{tabularx}{\linewidth}{@{}Yllp{3.7cm}@{}}\toprule
+
+Phương pháp & CLEAN (\%) & LR4 (\%) & Gain LR4 so A0 (pp) / CI95\%\\\midrule
+
+A0 --- Qwen gốc & 78,992 & 63,692 & Mốc\\
+
+S1b --- Post-Merger & 80,026 & 64,958 & +1,266 [0,474; 2,064]\\
+
+Pre-Merger & 80,136 & 64,234 & +0,542 [-0,244; 1,301]\\
+
+A2 --- LoRA LLM & 80,814 & 65,274 & +1,582 [0,758; 2,414]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+S1b đạt +1,266 pp trên LR4 so A0, CI dương. So với Pre-Merger, S1b hơn 0,724 pp [0,134; 1,301], trong recipe gần khớp tham số nhưng không khớp FLOPs/thời gian train. Chênh lệch S1b--A2 là -0,316 pp [-0,993; 0,354]; chưa đủ bằng chứng phân giải hai phương pháp. S1b cũng cải thiện CLEAN +1,034 pp, interaction LR4--CLEAN là +0,232 pp [-0,679; 1,154], chưa chứng minh hiệu quả đặc hiệu suy giảm. Checkpoint chính dùng một seed và checkpoint cuối.
+\Needspace{6\baselineskip}
+\subsubsection{Đối chứng adaptation và các biến thể}
+
+\begin{table}[H]\centering\small\caption{Các stage VR và SR trên LR4 (baseline riêng từng stage)}
+\begin{tabularx}{\linewidth}{@{}Yllp{4.0cm}@{}}\toprule
+
+Stage / phương pháp & CLEAN (\%) & LR4 (\%) & Đối chứng / hiệu\\\midrule
+
+VR stage: A0 & 79,020 & 63,870 & Mốc VR stage\\
+
+VR stage: A2 & 80,884 & 65,126 & Mốc adaptation\\
+
+VR stage: VR (LoRA Vision + Merger) & 78,552 & 64,692 & +0,822 pp vs A0 [-0,055; 1,700]\\
+
+VR stage: VR + A2 & 80,714 & 66,114 & +0,988 pp vs A2 [0,158; 1,836]\\
+
+SR stage: bicubic + A0 & --- & 63,89 & Mốc SR stage\\
+
+SR stage: SwinIR + A0 & --- & 67,45 & +3,56 pp; chênh trung bình\\
+
+SR stage: bicubic + A2 & --- & 65,14 & Mốc SR + A2\\
+
+SR stage: SwinIR + A2 & --- & 70,05 & +4,91 pp [3,95; 5,88]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\begin{table}[H]\centering\small\caption{Các hướng khảo sát khác và kết quả âm tính}
+\begin{tabularx}{\linewidth}{@{}p{4.1cm}Y@{}}\toprule
+
+Hướng & Kết quả / diễn giải\\\midrule
+
+Pre-Merger, 52963 & 64,234\% vs S1b 64,958\%; S1b-Pre +0,724 pp [0,134; 1,301].\\
+
+Continued / KD / KD + patch, 180855 & S1b cũ 64,832\%; continued 64,638\%; KD 64,798\%; KD+patch 64,658\%. Chưa cải thiện LR4 rõ so checkpoint cũ.\\
+
+Scale-aware, relational và 4 biến thể, 18970 & Screening 4.000 ảnh, 1 epoch, 1 seed: không vượt matched S1b; matched S1b nhỏ cũng dưới A0. Không đủ bác bỏ các paper.\\
+
+S1b ghép A2, 68268 & Native full bật S1b qua A2: -0,988 pp [-1,518; -0,455]. Không cộng hai lợi ích học riêng.\\
+
+\bottomrule\end{tabularx}\end{table}
+
+VR+A2 hơn A2 trong stage riêng, nhưng không thay workflow chính. SwinIR là đối chứng mạnh về accuracy. Kết hợp S1b với A2 không tự động cộng hai lợi ích học riêng. Screening relational/scale-aware với ngân sách nhỏ chưa vượt S1b matched và không đủ để bác bỏ các hướng nghiên cứu đó. Benchmark trực tiếp với SwinIR được trình bày tại Mục~\ref{subsec:efficiency}.
+\Needspace{6\baselineskip}
+\subsection{Thực nghiệm bổ sung: ablation loss (RQ2)}\label{subsec:loss}
+T04 huấn luyện lại bốn biến thể cùng kiến trúc, lịch mẫu, seed, số bước, tỷ lệ CLEAN/LR4; chỉ bỏ từng thành phần loss. Tập đánh giá val\_inner 2.195 ảnh/3.473 câu. S1b đầy đủ của T04 là lần train mới, không phải checkpoint 11305 ở T01.
+
+\begin{table}[H]\centering\small\caption{T04: Soft Accuracy (\%) trên CLEAN, LR4 và Blur}
+\begin{tabularx}{\linewidth}{@{}YYlll@{}}\toprule
+
+Cấu hình & Loss & CLEAN & LR4 & Blur\\\midrule
+
+Qwen gốc & Không train & 83,930 & 65,609 & 69,951\\
+
+S1b đầy đủ & CE + MSE + Reg & 85,468 & 66,758 & 72,537\\
+
+Bỏ MSE & CE + Reg & 86,594 & 68,005 & 72,871\\
+
+Bỏ Reg & CE + MSE & 85,799 & 67,080 & 72,462\\
+
+Bỏ CE & MSE + Reg & 83,547 & 64,535 & 69,522\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\begin{table}[H]\centering\small\caption{T04: chênh lệch so với S1b đầy đủ, pp [CI95\%]}
+\begin{tabularx}{\linewidth}{@{}p{1.8cm}YYY@{}}\toprule
+
+Biến thể & CLEAN & LR4 & Blur\\\midrule
+
+Bỏ MSE & +1,126 [0,523; 1,755] & +1,247 [0,598; 1,899] & +0,334 [-0,336; 1,008]\\
+
+Bỏ Reg & +0,331 [-0,232; 0,902] & +0,322 [-0,265; 0,915] & -0,075 [-0,686; 0,549]\\
+
+Bỏ CE & -1,921 [-2,802; -1,064] & -2,223 [-3,142; -1,329] & -3,015 [-3,943; -2,093]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\fig{loss_result.pdf}{Thay đổi accuracy so với S1b đầy đủ trong ablation T04, cùng khoảng tin cậy 95\%.}
+Bỏ VQA CE làm giảm đáng kể trên cả ba điều kiện, với $p_{\mathrm{Holm}}=0,0012$; chỉ MSE và Reg không đủ cải thiện VQA trong recipe hiện tại. Bỏ MSE toàn ảnh hệ số 1 cải thiện CLEAN/LR4, $p_{\mathrm{Holm}}=0,0024$. Trên LR4, no-MSE tăng 2,396 pp so A0 [1,456; 3,320]. So với S1b đầy đủ, có 70 câu từ điểm 0 lên 1 và 35 câu từ 1 xuống 0. Bỏ Reg không tạo chênh lệch rõ trong phép so này. Không kết luận MSE luôn có hại hoặc Reg vô ích; cần nghiên cứu trọng số thấp hơn, mục tiêu feature có chọn lọc và lặp seed.
+
+Interaction của hiệu no-MSE trừ đầy đủ trên LR4 so với CLEAN là +0,121 pp [-0,746; 0,985], chưa chứng minh cải thiện chỉ đến từ việc phục hồi ảnh suy giảm. T04 cung cấp bằng chứng rằng tối ưu feature alignment và VQA có thể không đồng nhất. Phương pháp S1b gốc vẫn được giữ làm phương pháp chính; no-MSE là biến thể có triển vọng, chưa có test độc lập xác nhận.
+\Needspace{6\baselineskip}
+\subsection{Kết hợp toàn ảnh và ROI (RQ3)}
+\Needspace{6\baselineskip}
+\subsubsection{Hiệu quả theo ngân sách visual token}
+
+\begin{table}[H]\centering\small\caption{Crop Fusion trên official validation, job 68268; accuracy (\%)}
+\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+
+Cấu hình & Fair 576 token (\%) & Native (\%)\\\midrule
+
+Full, không phục hồi & 62,686 & 63,660\\
+
+Full + S1b & 63,972 & 64,944\\
+
+Full + crop, không phục hồi & 63,878 & 65,926\\
+
+Full + S1b + crop không phục hồi & 65,246 & 66,964\\
+
+Crop, không phục hồi & 61,072 & 62,264\\
+
+Crop + S1b & 62,426 & 63,718\\
+
+Full + crop + S1b chỉ trên crop & 64,934 & 66,836\\
+
+Full + crop + S1b trên cả hai & 65,174 & 67,006\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\begin{table}[H]\centering\small\caption{Paired contrast của các cấu hình Crop Fusion, pp [CI95\%]}
+\begin{tabularx}{\linewidth}{@{}Yp{4.0cm}p{4.0cm}@{}}\toprule
+
+Contrast & Fair: Δ / CI95\% & Native: Δ / CI95\%\\\midrule
+
+Full + S1b - Full & +1,286 [0,517; 2,066] & +1,284 [0,481; 2,082]\\
+
+Full + crop - Full & +1,192 [0,252; 2,136] & +2,266 [1,628; 2,902]\\
+
+Full + S1b + crop - Full + crop & +1,368 [0,682; 2,044] & +1,038 [0,323; 1,740]\\
+
+Full + S1b + crop - Full + S1b & +1,274 [0,337; 2,192] & +2,020 [1,413; 2,635]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+Tất cả bốn contrast có CI dương. Lợi ích crop xuất hiện cả Fair 576 và Native, hỗ trợ nhận định phân bổ visual token theo vùng quan tâm hữu ích, không chỉ tăng số token. Native full trung bình 929,42 token, crop 393,40, fusion 1.320,99; Fair chỉ kiểm soát token reader. S1b được train trên full; thử áp dụng lên crop là đánh giá ngoài phạm vi train chính. Chênh lệch giữa các cách phục hồi fusion nhỏ và chưa có CI khẳng định ưu thế riêng; nhóm chọn full được hiệu chỉnh + crop giữ nguyên làm pipeline mở rộng.
+\Needspace{6\baselineskip}
+\subsubsection{Chi phí Crop Fusion}
+Audit job 68268 lưu selector mean 155,21 ms, p50 153,23 ms, p95 165,21 ms/query. Replay p50 full S1b và fusion lần lượt 164,74 và 319,53 ms (Fair), 243,22 và 476,93 ms (Native). Đây là số tổng hợp từ timing đã lưu, không phải đo trực tiếp cùng request. Registered reader FLOPs chưa tính selector.
+
+\begin{table}[H]\centering\small\caption{Chi phí tổng hợp từ timing đã lưu (Blur Fair 576, cross-degradation)}
+\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+
+Cấu hình & p50 / p95 (ms) & Registered TFLOPs\\\midrule
+
+Full + S1b & 256,9 / 258,7 & 6,705\\
+
+Full + S1b + crop & 411,0 / 422,4 & 11,163\\
+
+Chênh lệch & +154,1 / +163,7 & +4,458\\
+
+\bottomrule\end{tabularx}\end{table}
+
+T02 đo trực tiếp được thiết kế để bao gồm selector Vision-RL$^2$ 7B, crop, truyền ảnh giữa tiến trình, encode hai view, S1b và generation cố định 8 token. Lượt trước lỗi do injection nhận một tensor ghép thay vì hai tensor theo image grid; đã sửa và smoke test, job 522539 đang chờ tại thời điểm báo cáo kết quả ngày 28/12. Chưa có phép đo hoàn chỉnh, FLOPs selector cũng chưa được bổ sung. Không cộng median hoặc peak VRAM riêng thành số toàn pipeline.
+
+\begin{table}[H]\centering\small\caption{T02: trạng thái đo chi phí trực tiếp}
+\begin{tabularx}{\linewidth}{@{}Ylll@{}}\toprule
+
+Cấu hình & p50/p95 (ms) & Registered FLOPs & Peak VRAM\\\midrule
+
+Fair 576 & Chưa có & Chưa có & Chưa có\\
+
+Native & Chưa có & Chưa có & Chưa có\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\Needspace{6\baselineskip}
+\subsection{Khả năng chuyển loại và mức độ suy giảm (RQ5)}
+\Needspace{6\baselineskip}
+\subsubsection{Cross-degradation: ROI Enhancer}
+
+\begin{table}[H]\centering\small\caption{Danh: 1.000 QA/1.000 ảnh, baseline global + ROI không Enhancer}
+\begin{tabularx}{\linewidth}{@{}p{2.3cm}p{1.75cm}llY@{}}\toprule
+
+Checkpoint / train & Ảnh đánh giá & Raw (\%) & Enhanced (\%) & Δ (pp) [CI95\%]\\\midrule
+
+NB06 / Blur & Blur & 68,02 & 69,20 & +1,18 [0,05; 2,35]\\
+
+NB06 / Blur & LR4 (cross) & 63,71 & 65,10 & +1,39 [0,28; 2,54]\\
+
+B2 / LR4 & LR4 & 63,71 & 65,28 & +1,57 [0,45; 2,73]\\
+
+B2 / LR4 & Blur (cross) & 68,02 & 68,68 & +0,66 [-0,59; 1,91]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+NB06 học Blur tăng +1,39 pp trên LR4 với CI dương; B2 học LR4 tăng +0,66 pp trên Blur nhưng CI chứa 0. Hai checkpoint đều cải thiện trong miền train. Không kết luận chiều nào tốt hơn khi chưa có paired contrast trực tiếp và recipe matched.
+\Needspace{6\baselineskip}
+\subsubsection{Cross-degradation: S1b}
+
+\begin{table}[H]\centering\small\caption{Tuấn: 5.000 QA/3.166 ảnh official validation, Native}
+\begin{tabularx}{\linewidth}{@{}Yp{1.8cm}llp{3.5cm}@{}}\toprule
+
+Train / ngân sách & Ảnh chấm & A0 (\%) & S1b (\%) & Δ (pp) [CI95\%]\\\midrule
+
+LR4 cũ / 19.758 ảnh × 2 epoch & LR4 & 63,750 & 64,790 & +1,040 [0,248; 1,823]\\
+
+LR4 cũ / 19.758 ảnh × 2 epoch & Blur (cross) & 67,906 & 69,406 & +1,500 [0,761; 2,244]\\
+
+LR4 / 6.400 ảnh & LR4 & 63,750 & 63,548 & -0,202 [-1,003; 0,584]\\
+
+LR4 / 6.400 ảnh & Blur (cross) & 67,906 & 68,566 & +0,660 [-0,107; 1,419]\\
+
+Blur / 6.400 ảnh & LR4 (cross) & 63,750 & 63,994 & +0,244 [-0,552; 1,019]\\
+
+Blur / 6.400 ảnh & Blur & 67,906 & 68,660 & +0,754 [0,014; 1,513]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+Checkpoint cũ 19.758 ảnh, hai epoch, học LR4 cải thiện Blur +1,500 pp, CI95\% [0,761; 2,244]. Hai bản 6.400 ảnh dùng cùng ngân sách 800 updates, 2.560 CLEAN + 3.840 degraded, mỗi ảnh một câu. Hai hướng transfer của bản nhỏ đều có CI chứa 0. Không suy ra dữ liệu nhiều hơn là nguyên nhân trực tiếp vì recipe bản cũ khác. Kết quả xác nhận transfer có điều kiện, không phải mọi checkpoint đều tổng quát hóa.
+\Needspace{6\baselineskip}
+\subsubsection{Cross-degradation với crop mở rộng}
+
+\begin{table}[H]\centering\small\caption{Full S1b cũ và crop không phục hồi trong cùng protocol cross-degradation}
+\begin{tabularx}{\linewidth}{@{}Yllp{4cm}@{}}\toprule
+
+Điều kiện / budget & Full S1b (\%) & Full S1b + crop (\%) & Δ (pp) [CI95\%]\\\midrule
+
+LR4 / Fair 576 & 63,934 & 65,280 & +1,346 [0,421; 2,258]\\
+
+Blur / Fair 576 & 67,112 & 68,132 & +1,020 [0,088; 1,954]\\
+
+LR4 / Native & 64,790 & 67,090 & +2,300 [1,681; 2,939]\\
+
+Blur / Native & 69,406 & 71,116 & +1,710 [1,113; 2,306]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+Bốn contrast đều có CI dương. Full + crop cải thiện trên cả hai suy giảm và ngân sách reader. Không gọi đây là một checkpoint chung hai nhánh, cũng không cộng mức gain cross-degradation với gain từ job 68268.
+\Needspace{6\baselineskip}
+\subsubsection{Thực nghiệm bổ sung T05: mức độ suy giảm}
+T05 dùng checkpoint 11305, không train lại, trên 3.473 câu val\_inner.
+
+\begin{table}[H]\centering\small\caption{T05: kiểm tra mức suy giảm ngoài LR4}
+\begin{tabularx}{\linewidth}{@{}Yllp{4cm}@{}}\toprule
+
+Điều kiện & A0 (\%) & S1b (\%) & Delta (pp) [CI95\%]\\\midrule
+
+LR2 & 81,155 & 83,766 & +2,612 [1,742; 3,493]\\
+
+LR8 & 38,989 & 40,489 & +1,500 [0,635; 2,371]\\
+
+Blur r=4 & 45,140 & 47,282 & +2,142 [1,278; 3,013]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\fig[.88]{severity_result.pdf}{Accuracy theo các mức suy giảm mới trong T05.}
+Cả ba contrast có ý nghĩa sau hiệu chỉnh Holm (lần lượt khoảng 0,00030, 0,00140 và 0,00030). Accuracy LR8 và Blur4 vẫn thấp, cho thấy giới hạn khi mất thông tin nặng. Không mở rộng kết luận sang motion blur thực hoặc suy giảm phối hợp chưa đánh giá.
+\Needspace{6\baselineskip}
+\subsection{Thực nghiệm bổ sung T06: OCR khi biết vị trí (RQ2)}
+T06 chọn một từ TextOCR trên mỗi ảnh (2.180 ảnh) bằng hash định trước. Input là toàn ảnh cùng prompt yêu cầu đọc từ tại box chuẩn hóa 0--1000; không crop và không cung cấp từ đích. Phép thử này đánh giá khả năng đọc từ có điều kiện tọa độ, gồm cả định vị và tuân thủ yêu cầu sinh đáp án.
+
+\begin{table}[H]\centering\small\caption{T06: Exact Match và macro CER không chặn}
+\begin{tabularx}{\linewidth}{@{}Yllll@{}}\toprule
+
+Điều kiện & EM A0 (\%) & EM S1b (\%) & CER A0 & CER S1b\\\midrule
+
+CLEAN & 21,514 & 20,826 & 1,114 & 1,405\\
+
+LR4 & 16,651 & 15,963 & 0,987 & 1,215\\
+
+Blur2 & 16,972 & 16,560 & 1,029 & 1,253\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\begin{table}[H]\centering\small\caption{T06: chênh lệch S1b - Qwen gốc}
+\begin{tabularx}{\linewidth}{@{}Yp{4.5cm}p{4.5cm}@{}}\toprule
+
+Điều kiện & Delta EM (pp) [CI95\%] & Delta CER [CI95\%]\\\midrule
+
+CLEAN & -0,688 [-1,927; 0,550] & +0,291 [0,217; 0,363]\\
+
+LR4 & -0,688 [-1,789; 0,459] & +0,228 [0,172; 0,285]\\
+
+Blur2 & -0,413 [-1,606; 0,734] & +0,225 [0,171; 0,281]\\
+
+\bottomrule\end{tabularx}\end{table}
+
+Exact Match chưa cải thiện rõ, CER tăng ở cả ba miền. Trên LR4, tỷ lệ dự đoán dài hơn từ tham chiếu tăng từ 21,24\% lên 31,51\%, +10,28 pp [8,49; 12,16]. Dự đoán dài có thể chép thêm chữ xung quanh, không tự đồng nghĩa bịa chữ. Không khẳng định S1b làm giảm nhận dạng ký tự thuần túy vì protocol yêu cầu hiểu tọa độ và tuân thủ prompt. Đồng thời không dùng VQA gain để khẳng định phục hồi đúng nét chữ. CER này không so trực tiếp với capped macro CER trên crop của Danh.
+\Needspace{6\baselineskip}
+\subsection{So sánh Pixel Restoration và Latent Restoration (RQ6)}\label{subsec:efficiency}
+\Needspace{6\baselineskip}
+\subsubsection{Chi phí tham số và dữ liệu}
+S1b có 1.029.152 tham số, ROI Enhancer 12.900.353, SwinIR-M classical SR $\times4$ có 11.900.199 (checkpoint trong T01). S1b giảm khoảng 91,35\% tham số module so với SwinIR; ROI Enhancer không nhỏ hơn SwinIR. Không gán lợi thế này cho mọi latent restorer. SwinIR được pretrained trên DF2K và giữ frozen trong đối chứng TextVQA, nên số tham số cập nhật tại TextVQA bằng 0; khác với số tham số cần nạp. DF2K gồm 3.450 ảnh nguồn; S1b train 19.758 ảnh TextVQA, hai epoch, không thể kết luận dùng ít ảnh nguồn hơn SwinIR. Không so training FLOPs hoặc GPU-hours nếu chưa có cùng protocol.
+\Needspace{6\baselineskip}
+\subsubsection{Benchmark chính trên official validation}
+
+\begin{table}[H]\centering\small\caption{Job 52963: registered FLOPs và latency của các cấu hình}
+\begin{tabularx}{\linewidth}{@{}Ylll@{}}\toprule
+
+Cấu hình & Token TB & Request p50/p95 (ms) & Registered TFLOPs\\\midrule
+
+A0 & 933,825 & 276,51 / 370,16 & 10,90951\\
+
+S1b & 933,825 & 275,68 / 324,50 & 10,91142\\
+
+Pre & 933,825 & 277,14 / 321,03 & 10,91716\\
+
+A2 & 933,825 & 291,74 / 364,27 & 10,91133\\
+
+\bottomrule\end{tabularx}\end{table}
+
+S1b tăng khoảng 1,913 GFLOPs (0,018\%) so A0, không tăng token. P50/p95 thấp hơn trong mẫu đo nhưng chưa đủ bằng chứng tăng tốc Qwen. Bảng này không có SwinIR, vì vậy dùng T01 làm benchmark trực tiếp pixel--latent.
+\Needspace{6\baselineskip}
+\subsubsection{Thực nghiệm bổ sung T01: benchmark chung trên val\_inner}
+Ba pipeline nhận cùng nguồn LR4: Bicubic+A0, Bicubic+S1b, SwinIR-M+A0. SwinIR nhận ảnh LR trước phóng bicubic và đưa ảnh SR về đúng canvas nếu cần. Accuracy trên 3.473 câu/2.195 ảnh; latency trên 40 ảnh, ba lượt mỗi ảnh, warmup ba lượt, CUDA sync, batch 1; FLOPs trên 10 ảnh, sinh cố định 8 token. GPU H200 MIG 2g.35gb, Qwen BF16. Số token ảnh trung bình 929,52 trên accuracy, 937,55 trên timing, 945,20 trên FLOPs. Mỗi arm đo trong tiến trình riêng theo thứ tự; phạm vi gồm tải/chuẩn bị ảnh, processor, encoder, module và decoder, không gồm tải trọng số ban đầu.
+
+\begin{table}[H]\centering\small\caption{T01: chất lượng và chi phí toàn pipeline}\label{tab:t01}
+\begin{tabularx}{\linewidth}{@{}Ylll@{}}\toprule
+
+Metric & Qwen A0 & Qwen + S1b & SwinIR + Qwen\\\midrule
+
+TextVQA LR4 (\%) & 65,482 & 67,285 & 70,849\\
+
+Gain (pp) & 0 & +1,802 & +5,367\\
+
+CI95\% gain (pp) & -- & [0,853; 2,731] & [4,177; 6,563]\\
+
+Tham số thêm & 0 & 1.029.152 & 11.900.199\\
+
+Latency p50 (ms) & 386,87 & 384,29 & 704,06\\
+
+Latency p95 (ms) & 687,13 & 627,37 & 1.100,27\\
+
+Registered TFLOPs & 11,0177 & 11,0197 & 12,3709\\
+
+Peak VRAM (GiB) & 7,333 & 7,337 & 7,886\\
+
+\bottomrule\end{tabularx}\end{table}
+
+\fig[.86]{tradeoff.pdf}{Đánh đổi Soft Accuracy--latency p50 trong T01. Accuracy và chi phí đo trên các tập con theo protocol đã nêu.}
+SwinIR cao hơn S1b 3,565 pp [2,242; 4,847]. Đổi lại, S1b giảm 319,77 ms latency p50 (45,42\%), khoảng 10,92\% registered FLOPs toàn pipeline và 91,35\% tham số module so với SwinIR. Tỷ lệ latency SwinIR/S1b xấp xỉ 1,83. S1b chỉ thêm khoảng 0,00193 TFLOPs so Qwen gốc, SwinIR thêm khoảng 1,35314 TFLOPs (số chưa làm tròn). Không khẳng định S1b nhanh hơn Qwen gốc: hiệu hai P50 S1b--A0 là -2,57 ms, bootstrap CI [-5,60; 1,39] ms chứa 0. Các FLOPs là phép toán profiler hỗ trợ, không phải toàn bộ phép tính lý thuyết. Thứ tự chạy khác nhau có thể gây sai số phần cứng.
+
+SwinIR phù hợp hơn khi ưu tiên accuracy trong thiết lập này; S1b là lựa chọn chi phí thấp hơn khi chấp nhận đánh đổi accuracy. Không tuyên bố latent luôn nhanh hơn pixel hoặc thắng SwinIR về accuracy.
+\Needspace{6\baselineskip}
+\subsubsection{Giới hạn chi phí nhánh Gaussian Blur}
+ROI Enhancer cần grounding, encode hai view và module 12,9M tham số. Chưa có số đo end-to-end latency và registered FLOPs được xác nhận trong gói tài liệu hiện có; không thay bằng số S1b hay số tham chiếu của pixel model. Benchmark chi phí ROI cần đo cả live grounding, preprocessing, encoding và generation; đối chứng pixel deblurring phải dùng checkpoint phù hợp Gaussian Blur. Kết luận định lượng T01 chỉ áp dụng cho S1b full-only và SwinIR SR trên LR4.
+\Needspace{6\baselineskip}
+\subsection{Phân tích định tính và kiểm thử hệ thống}
+\begin{figure}[H]\centering
+\begin{minipage}[t]{.31\linewidth}\centering\asset{\linewidth}{37mm}{example_blur}\\ (a) Blur\end{minipage}\hfill
+\begin{minipage}[t]{.31\linewidth}\centering\asset{\linewidth}{37mm}{q34803_bbox}\\ (b) Bounding box\end{minipage}\hfill
+\begin{minipage}[t]{.31\linewidth}\centering\asset{\linewidth}{37mm}{q34803_crop}\\ (c) ROI crop\end{minipage}
+\caption{Ví dụ Q34803: ảnh Blur, vùng dự đoán và crop do nhóm cung cấp.}\end{figure}
+Q34803 là ca replay NB14: câu hỏi về dòng chữ dưới ký tự tiếng Nhật, đáp án tham chiếu JR HIGHWAY BUS. Qwen raw trả HIGHERWAY BUS (điểm 0), Enhanced trả JR HIGHWAY BUS (điểm 1). Q35363 là ca thất bại, Raw R (1) thành I (0,3). Không suy ra tỷ lệ lỗi từ hai ca chọn có chủ đích.
+\originalfig{q35363_case}{Minh họa ca Q35363 trong nhánh Blur.}
+
+Trong nhánh LR4, Q37570 ghi nhận A0 trả THE JAMMINT, S1b trả the ornament. Q37183 là ca so sánh Pre-Merger và S1b: Pre trả dawn, S1b trả pawn; không gán đây là contrast A0--S1b. Review 36 ca có chủ đích không đại diện tần suất toàn tập. Job 63914 kiểm thử CLI trên ba ảnh với tám cấu hình A0/S1b/Pre/A2 $\times$ CLEAN/LR4, thành công về mặt chức năng; không phải benchmark độc lập. Trạng thái Gradio live hợp nhất của hai nhánh chưa được xác nhận, nên báo cáo không tuyên bố đã triển khai giao diện đầy đủ.
+
+\originalfig{q37570_case}{Minh họa ca Q37570 trong nhánh LR4.}
+\originalfig{q37183_case}{Minh họa ca Q37183: đối chiếu Pre-Merger và S1b.}
+\originalfig{q37609_full_crop}{Minh họa full image và crop ở Q37609.}
+\originalfig{demo_screenshot}{Giao diện chương trình demo (hình thực tế cần đối chiếu với cấu hình chạy).}
+Các ví dụ cho thấy latent enhancement có thể cứu một số câu nhưng cũng làm hỏng câu vốn đúng. Cần phân tích định vị, nhận dạng, liên kết câu hỏi--ảnh và độ dài đáp án; không đồng nhất thay đổi feature norm với phục hồi thông tin. Hướng trực quan hóa heatmap/PCA chỉ có ý nghĩa khi dùng thang đo chung, cùng grid và dữ liệu xác thực.
+

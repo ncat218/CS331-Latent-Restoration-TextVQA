@@ -1,0 +1,21 @@
+{
+  "accumulate": 4,
+  "bootstrap_resamples": 10000,
+  "checkpoint_every": 250,
+  "clean_controls": true,
+  "clean_fraction": 0.4,
+  "clean_residual_weight": 0.1,
+  "epochs": 2,
+  "feature_weight": 1.0,
+  "hidden": 224,
+  "learning_rate": 0.0002,
+  "lora_alpha": 8,
+  "lora_rank": 4,
+  "max_answer_tokens": 32,
+  "max_grad_norm": 1.0,
+  "residual_weight": 0.01,
+  "seed": 42,
+  "spatial_blocks": 2,
+  "train_images": "all",
+  "weight_decay": 0.01
+}

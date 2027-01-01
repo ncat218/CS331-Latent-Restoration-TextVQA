@@ -1,0 +1,13 @@
+{
+  "train_dev_image_overlap": 0,
+  "train_eval_image_overlap": 0,
+  "dev_eval_image_overlap": 0,
+  "same_train_source_images": true,
+  "same_exposure_order": true,
+  "same_seed_annotation_ids": true,
+  "same_seed_transcripts_by_source_and_geometry": true,
+  "train_seed_annotations_verified": 6400,
+  "dev_seed_annotations_verified": 150,
+  "roi_invalid_bboxes": 0,
+  "roi_full_image_fallback": 20
+}

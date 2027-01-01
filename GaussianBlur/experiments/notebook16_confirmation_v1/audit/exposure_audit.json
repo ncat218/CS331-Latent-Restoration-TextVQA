@@ -1,0 +1,709 @@
+{
+  "val_questions": 5000,
+  "val_images": 3166,
+  "inference_like_files_scanned": 584,
+  "val_images_referenced_in_inference_like_artifacts": 2523,
+  "remaining_val_images_with_files": 643,
+  "cohort_size": 643,
+  "target_1000_feasible": false,
+  "cohort_manifest_sha256": "fb0e8230ca3623b1979a3b1204b42aeb0e07139d3b5480006e6e0cf29324020e",
+  "sources": [
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B1.jsonl",
+      "n_val_images": 1000,
+      "bytes": 547429
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B10.jsonl",
+      "n_val_images": 1000,
+      "bytes": 553221
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B11.jsonl",
+      "n_val_images": 1000,
+      "bytes": 547983
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B12.jsonl",
+      "n_val_images": 1000,
+      "bytes": 547543
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B13.jsonl",
+      "n_val_images": 1000,
+      "bytes": 548039
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B14.jsonl",
+      "n_val_images": 1000,
+      "bytes": 546680
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B2.jsonl",
+      "n_val_images": 1000,
+      "bytes": 547068
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B3.jsonl",
+      "n_val_images": 1000,
+      "bytes": 546309
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B4.jsonl",
+      "n_val_images": 1000,
+      "bytes": 545811
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B5.jsonl",
+      "n_val_images": 1000,
+      "bytes": 546560
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B6.jsonl",
+      "n_val_images": 1000,
+      "bytes": 552064
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B7.jsonl",
+      "n_val_images": 1000,
+      "bytes": 551647
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B8.jsonl",
+      "n_val_images": 1000,
+      "bytes": 551953
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/B9.jsonl",
+      "n_val_images": 1000,
+      "bytes": 552092
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/C35_FUSION.jsonl",
+      "n_val_images": 1000,
+      "bytes": 560049
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/C35_ROI.jsonl",
+      "n_val_images": 1000,
+      "bytes": 551308
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/C50_FUSION.jsonl",
+      "n_val_images": 1000,
+      "bytes": 560113
+    },
+    {
+      "path": "notebook15_roi_global_diagnosis/predictions/C50_ROI.jsonl",
+      "n_val_images": 1000,
+      "bytes": 551674
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 622540
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 622336
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/C.jsonl",
+      "n_val_images": 1000,
+      "bytes": 684406
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/D.jsonl",
+      "n_val_images": 1000,
+      "bytes": 684394
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/E.jsonl",
+      "n_val_images": 1000,
+      "bytes": 684474
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/F.jsonl",
+      "n_val_images": 1000,
+      "bytes": 684354
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/best_C.jsonl",
+      "n_val_images": 1000,
+      "bytes": 532151
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/best_D.jsonl",
+      "n_val_images": 1000,
+      "bytes": 532154
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/best_E.jsonl",
+      "n_val_images": 1000,
+      "bytes": 533225
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/best_F.jsonl",
+      "n_val_images": 1000,
+      "bytes": 533199
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/clean/A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 341267
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/clean/B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 341092
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/clean/C.jsonl",
+      "n_val_images": 1000,
+      "bytes": 403035
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/clean/D.jsonl",
+      "n_val_images": 1000,
+      "bytes": 403116
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/clean/E.jsonl",
+      "n_val_images": 1000,
+      "bytes": 403149
+    },
+    {
+      "path": "notebook16_enhancer_lora_ablation/predictions/clean/F.jsonl",
+      "n_val_images": 1000,
+      "bytes": 403098
+    },
+    {
+      "path": "plugnet_notebook07_h200/runs/run_20261128_h200_v1/work/nb07_no_psu_roi_v2/results/textvqa_predictions.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1647217
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/best/results/textvqa_predictions.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1646567
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/fixed/results/textvqa_predictions.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1646510
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/feature_diagnostics.csv",
+      "n_val_images": 30,
+      "bytes": 15133
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_best_full.json",
+      "n_val_images": 200,
+      "bytes": 23084
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_best_no_spatial.json",
+      "n_val_images": 200,
+      "bytes": 23215
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_best_raw.json",
+      "n_val_images": 200,
+      "bytes": 25289
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_best_single_level.json",
+      "n_val_images": 200,
+      "bytes": 23344
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_fixed_full.json",
+      "n_val_images": 200,
+      "bytes": 23434
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_fixed_no_spatial.json",
+      "n_val_images": 200,
+      "bytes": 23212
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_fixed_raw.json",
+      "n_val_images": 200,
+      "bytes": 25289
+    },
+    {
+      "path": "plugnet_notebook08_h200/runs/run_20261128_h200_v1/work/results/recognition_fixed_single_level.json",
+      "n_val_images": 200,
+      "bytes": 23344
+    },
+    {
+      "path": "plugnet_notebook13_h200/results/question_shuffle.jsonl",
+      "n_val_images": 50,
+      "bytes": 13907
+    },
+    {
+      "path": "plugnet_notebook13_h200/results/recognition_predictions.jsonl",
+      "n_val_images": 200,
+      "bytes": 192509
+    },
+    {
+      "path": "plugnet_notebook13_h200/results/textvqa_predictions.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1158421
+    },
+    {
+      "path": "plugnet_notebook13b_h200/results/question_shuffle.jsonl",
+      "n_val_images": 100,
+      "bytes": 27341
+    },
+    {
+      "path": "plugnet_notebook13b_h200/results/recognition_predictions.jsonl",
+      "n_val_images": 200,
+      "bytes": 192074
+    },
+    {
+      "path": "plugnet_notebook13b_h200/results/textvqa_predictions.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1158390
+    },
+    {
+      "path": "plugnet_notebook14_h200/results/failure_taxonomy_candidates.json",
+      "n_val_images": 1000,
+      "bytes": 714850
+    },
+    {
+      "path": "plugnet_notebook14_h200/results/feature_diagnostics.jsonl",
+      "n_val_images": 200,
+      "bytes": 176521
+    },
+    {
+      "path": "plugnet_notebook14_h200/results/general_ocr_predictions.jsonl",
+      "n_val_images": 200,
+      "bytes": 141836
+    },
+    {
+      "path": "plugnet_notebook14_h200/results/per_question_transitions.csv",
+      "n_val_images": 1000,
+      "bytes": 84224
+    },
+    {
+      "path": "plugnet_notebook14_h200/results/predictions.jsonl",
+      "n_val_images": 1000,
+      "bytes": 3195484
+    },
+    {
+      "path": "plugnet_notebook14_h200/results/roi_coverage.csv",
+      "n_val_images": 1000,
+      "bytes": 107464
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale/box_manifest.jsonl",
+      "n_val_images": 1000,
+      "bytes": 420548
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 267057
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale/predictions.jsonl",
+      "n_val_images": 1000,
+      "bytes": 5666295
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale/predictions_jobraw.jsonl",
+      "n_val_images": 1000,
+      "bytes": 5682141
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale/sample_manifest.jsonl",
+      "n_val_images": 1000,
+      "bytes": 878446
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/f_crop_geometry.json",
+      "n_val_images": 5,
+      "bytes": 3466
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/final_single_job/f_crop_geometry.json",
+      "n_val_images": 5,
+      "bytes": 3466
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/final_single_job/followup_manifest.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1112806
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/final_single_job/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 420923
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/final_single_job/predictions_followup.jsonl",
+      "n_val_images": 1000,
+      "bytes": 10762546
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/final_single_job/results.json",
+      "n_val_images": 5,
+      "bytes": 11879
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/followup_manifest.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1112806
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 420618
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/predictions_followup.jsonl",
+      "n_val_images": 1000,
+      "bytes": 10762431
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/crop_scale_followup/results.json",
+      "n_val_images": 5,
+      "bytes": 11910
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/exp_frozen/paired_scores.csv",
+      "n_val_images": 50,
+      "bytes": 8478
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/exp_frozen/predictions_E_replay.jsonl",
+      "n_val_images": 50,
+      "bytes": 70474
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/exp_frozen/predictions_frozen.jsonl",
+      "n_val_images": 50,
+      "bytes": 70497
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/exp_noswinir/paired_scores.csv",
+      "n_val_images": 50,
+      "bytes": 3457
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/exp_noswinir/predictions_noswinir.jsonl",
+      "n_val_images": 50,
+      "bytes": 70399
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/exp_noswinir/replay_E.jsonl",
+      "n_val_images": 50,
+      "bytes": 70475
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_ceiling/examples_manifest.json",
+      "n_val_images": 5,
+      "bytes": 932
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_ceiling/job_65957/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 316150
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_ceiling/job_65957/predictions_oracle.jsonl",
+      "n_val_images": 1000,
+      "bytes": 6105885
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73714/predictions_fair576.jsonl",
+      "n_val_images": 1000,
+      "bytes": 4170815
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73736/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 113512
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73736/predictions_fair576.jsonl",
+      "n_val_images": 1000,
+      "bytes": 4170882
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73736/results/e_b0_baseline_blur_1000.jsonl",
+      "n_val_images": 1000,
+      "bytes": 793774
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73736/results/e_o1_crop_clean_1000.jsonl",
+      "n_val_images": 1000,
+      "bytes": 792822
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73736/results/e_o2_global_clean_1000.jsonl",
+      "n_val_images": 1000,
+      "bytes": 792390
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73736/results/e_o3_oracle_clean_1000.jsonl",
+      "n_val_images": 1000,
+      "bytes": 790568
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/job_73736/results/failure_cases_20.csv",
+      "n_val_images": 20,
+      "bytes": 6725
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_controlled_1000/sample_manifest.jsonl",
+      "n_val_images": 1000,
+      "bytes": 878446
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_fair576/gate50_manifest.jsonl",
+      "n_val_images": 50,
+      "bytes": 44609
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/oracle_fair576/sample_manifest.jsonl",
+      "n_val_images": 1000,
+      "bytes": 878446
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_contextual_roi_ab/job_81961/inputs_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1530248
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_contextual_roi_ab/job_81961/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 54490
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_contextual_roi_ab/job_81961/predictions_A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1701287
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_contextual_roi_ab/job_81961/predictions_B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1731216
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_contextual_roi_ab/job_81961/swinir_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1198883
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_finetune_once/eval/inputs_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1512237
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_finetune_once/eval/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 54662
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_finetune_once/eval/predictions_A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1701474
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_finetune_once/eval/predictions_B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1731869
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/swinir_finetune_once/eval/swinir_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1191462
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/terediff_finetuned_swinir_stage3/job_102742/inputs_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1251070
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/terediff_finetuned_swinir_stage3/job_102923/inputs_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1251070
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/terediff_finetuned_swinir_stage3/job_103540/inputs_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1251070
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/terediff_finetuned_swinir_stage3/job_103540/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 54698
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/terediff_finetuned_swinir_stage3/job_103540/predictions_A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 975356
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/terediff_finetuned_swinir_stage3/job_103540/predictions_B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 987905
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/terediff_finetuned_swinir_stage3/job_103540/restore_index.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1573059
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation/run_111834/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 54408
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation/run_111834/predictions_A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 619730
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation/run_111834/predictions_B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 637424
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation/run_111834/predictions_paired.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1326154
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation_no_psu/run_116188/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 54413
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation_no_psu/run_116188/predictions_A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 619651
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation_no_psu/run_116188/predictions_B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 637431
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/plugnet_faithful_adaptation_no_psu/run_116188/predictions_paired.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1326082
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/run_20261122_online/paired_scores.csv",
+      "n_val_images": 1000,
+      "bytes": 54585
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/run_20261122_online/predictions_A.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1050598
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/diagnosis/text_aware_feature_restoration/run_20261122_online/predictions_B.jsonl",
+      "n_val_images": 1000,
+      "bytes": 1068862
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/full/radius2_C_to_G_0_1.jsonl",
+      "n_val_images": 1600,
+      "bytes": 17703612
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/paired50/per_question.csv",
+      "n_val_images": 50,
+      "bytes": 39574
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/paired50/predictions.jsonl",
+      "n_val_images": 50,
+      "bytes": 200582
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/paired50/tasks.jsonl",
+      "n_val_images": 50,
+      "bytes": 51501
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/pilot/global_r1.jsonl",
+      "n_val_images": 50,
+      "bytes": 93616
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/pilot/global_r4.jsonl",
+      "n_val_images": 50,
+      "bytes": 93286
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/pilot/terediff_other_arms.jsonl",
+      "n_val_images": 50,
+      "bytes": 636893
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/pilot/wiener_0.001.jsonl",
+      "n_val_images": 50,
+      "bytes": 109112
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/pilot/wiener_0.1.jsonl",
+      "n_val_images": 50,
+      "bytes": 108960
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/smoke/preds.jsonl",
+      "n_val_images": 12,
+      "bytes": 186131
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/C.jsonl",
+      "n_val_images": 50,
+      "bytes": 69654
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/C1.jsonl",
+      "n_val_images": 50,
+      "bytes": 69631
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/C1_tasks.jsonl",
+      "n_val_images": 50,
+      "bytes": 48151
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/C2.jsonl",
+      "n_val_images": 50,
+      "bytes": 69672
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/C2_tasks.jsonl",
+      "n_val_images": 50,
+      "bytes": 48151
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/C3.jsonl",
+      "n_val_images": 50,
+      "bytes": 69649
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/C3_tasks.jsonl",
+      "n_val_images": 50,
+      "bytes": 48151
+    },
+    {
+      "path": "terediff_roi_blur_textvqa/results/trace50/predictions_ladder.jsonl",
+      "n_val_images": 50,
+      "bytes": 354492
+    }
+  ],
+  "certified_globally_unseen": false,
+  "reason": "Prior Kaggle/manual exposure is unobservable; some images were enumerated in earlier metadata files."
+}

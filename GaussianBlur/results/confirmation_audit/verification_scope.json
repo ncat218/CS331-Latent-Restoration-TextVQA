@@ -1,0 +1,12 @@
+{
+  "mode": "read-only HPC audit, no training or inference",
+  "remote_root": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1",
+  "checkpoint_cpu_reads": ["NB06 no_psu step300", "B1 best300 and step800", "B2 best300 and step800"],
+  "enhancer_parameter_count": 12900353,
+  "paired_training_verified": {"updates":800,"history_rows_per_arm":800,"same_initial_hash":true,"same_sample_keys_every_update":true,"same_config_hash":true,"skipped_updates":[0,0]},
+  "demo_source": "textvqa_demo_h200/server.py",
+  "demo_framework": "ThreadingHTTPServer with HTML and JavaScript",
+  "demo_log": {"path":"textvqa_demo_h200/demo3d-321858.out","markers":["DEMO_SMOKE_OK","DEMO_READY 7860"],"slurm_state":"CANCELLED","elapsed":"1-05:00:07"},
+  "cost_run": {"job":"522775","state":"FAILED","exit_code":"1:0","elapsed":"00:01:20","error":"Live grounding changed between arms at question 36801"},
+  "not_verified":["live UI now online","GUI screenshots","historical NB06 full runtime fingerprint","historical NB06 unique train image count","complete D01/D02 cost table","public GitHub repository for Danh"]
+}

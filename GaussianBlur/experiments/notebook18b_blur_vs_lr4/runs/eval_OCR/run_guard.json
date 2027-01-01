@@ -1,0 +1,9 @@
+{
+  "selection_sha256": "b60b55b66811df9dd69670b0b9739d76b6a5b182f6a28a97c74f10991788c37e",
+  "checkpoint_sha256": {
+    "NB06": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+    "B1": "ab6a903b7bff72115e96baa8e3ad8fd4d351c081991bef9ad38ab95cb157e2b8",
+    "B2": "a7c9a0fd61ff840da9b56fabbfbfb009f06bfeaf9b2cf5d58ecf514597edadb1"
+  },
+  "tuan_lr4_source_sha256": "7948f7c5ea344f893b3f762fd033966f6b6d306bb8a77857159f1adba511e4d8"
+}

@@ -1,0 +1,125 @@
+{
+  "n": 200,
+  "sampling": "40 improved, 40 worsened, 40 score-tied answer changed, 80 unchanged, selected from historical F-B predictions",
+  "control_interpretation": "gray/swapped GT match is diagnostic, not accuracy on valid QA pairs",
+  "summary": [
+    {
+      "variant": "gray",
+      "arm": "A",
+      "n": 200,
+      "original_answer_stability": 0.045,
+      "original_gt_match_under_control": 0.085
+    },
+    {
+      "variant": "gray",
+      "arm": "B",
+      "n": 200,
+      "original_answer_stability": 0.04,
+      "original_gt_match_under_control": 0.0715
+    },
+    {
+      "variant": "gray",
+      "arm": "C",
+      "n": 200,
+      "original_answer_stability": 0.075,
+      "original_gt_match_under_control": 0.09300000000000001
+    },
+    {
+      "variant": "gray",
+      "arm": "D",
+      "n": 200,
+      "original_answer_stability": 0.07,
+      "original_gt_match_under_control": 0.08800000000000001
+    },
+    {
+      "variant": "gray",
+      "arm": "E",
+      "n": 200,
+      "original_answer_stability": 0.065,
+      "original_gt_match_under_control": 0.0895
+    },
+    {
+      "variant": "gray",
+      "arm": "F",
+      "n": 200,
+      "original_answer_stability": 0.07,
+      "original_gt_match_under_control": 0.0895
+    },
+    {
+      "variant": "other_image",
+      "arm": "A",
+      "n": 200,
+      "original_answer_stability": 0.035,
+      "original_gt_match_under_control": 0.033499999999999995
+    },
+    {
+      "variant": "other_image",
+      "arm": "B",
+      "n": 200,
+      "original_answer_stability": 0.04,
+      "original_gt_match_under_control": 0.0325
+    },
+    {
+      "variant": "other_image",
+      "arm": "C",
+      "n": 200,
+      "original_answer_stability": 0.04,
+      "original_gt_match_under_control": 0.057999999999999996
+    },
+    {
+      "variant": "other_image",
+      "arm": "D",
+      "n": 200,
+      "original_answer_stability": 0.055,
+      "original_gt_match_under_control": 0.055
+    },
+    {
+      "variant": "other_image",
+      "arm": "E",
+      "n": 200,
+      "original_answer_stability": 0.03,
+      "original_gt_match_under_control": 0.055999999999999994
+    },
+    {
+      "variant": "other_image",
+      "arm": "F",
+      "n": 200,
+      "original_answer_stability": 0.04,
+      "original_gt_match_under_control": 0.048499999999999995
+    }
+  ],
+  "paired": [
+    {
+      "variant": "gray",
+      "measure": "stability",
+      "comparison": "F-B",
+      "delta": 0.03,
+      "ci95_low": -0.005,
+      "ci95_high": 0.065
+    },
+    {
+      "variant": "gray",
+      "measure": "original_gt_match",
+      "comparison": "F-B",
+      "delta": 0.018000000000000002,
+      "ci95_low": -0.01451249999999999,
+      "ci95_high": 0.0525
+    },
+    {
+      "variant": "other_image",
+      "measure": "stability",
+      "comparison": "F-B",
+      "delta": 0.0,
+      "ci95_low": -0.035,
+      "ci95_high": 0.035
+    },
+    {
+      "variant": "other_image",
+      "measure": "original_gt_match",
+      "comparison": "F-B",
+      "delta": 0.015999999999999997,
+      "ci95_low": -0.010500000000000002,
+      "ci95_high": 0.0435
+    }
+  ]
+}

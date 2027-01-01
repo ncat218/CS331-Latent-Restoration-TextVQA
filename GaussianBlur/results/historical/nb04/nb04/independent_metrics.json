@@ -1,0 +1,28 @@
+{
+  "n_questions": 1000,
+  "n_images": 1000,
+  "accuracy_C": 0.6827000000000001,
+  "accuracy_D": 0.6885,
+  "D_minus_C": 0.0058,
+  "question_bootstrap_ci95": [
+    -0.006502499999999998,
+    0.017802499999999968
+  ],
+  "image_cluster_bootstrap_ci95": [
+    -0.006502499999999998,
+    0.017802499999999968
+  ],
+  "improved": 32,
+  "worsened": 26,
+  "unchanged": 942,
+  "n_changed_predictions": 285,
+  "n_changed_scores": 58,
+  "mean_latency_C_s": 3.3964928855895997,
+  "mean_latency_D_s": 3.3982624583244325,
+  "manifest_hash": "a0706a38269922c84e0b47cf0b41098a92401f4a81421f52dc511d98276b314c",
+  "peak_gpu_gb_this_session": 9.497887232,
+  "checkpoint_path": "/kaggle/input/notebooks/cdanht2/02b-plugnet-llm-reader-training-v2/ckpt_llm/best.pt",
+  "checkpoint_step": 300,
+  "config_hash": "8f6e2cb52947fb61",
+  "cohort_lock_sha256": "62325db8fb53cdb595830e0a4178d77a232795d04b6c49745eb00f34645fb879"
+}

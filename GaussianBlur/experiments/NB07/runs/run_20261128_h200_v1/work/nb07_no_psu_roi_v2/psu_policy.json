@@ -1,0 +1,11 @@
+{
+  "rule": "Notebook 06 complete: keep iff TextVQA PSU-minus-noPSU > 0 and recognition CER PSU-minus-noPSU <= 0; otherwise 02b_v2 step-300 fallback with PSU",
+  "psu_policy": "drop",
+  "notebook06_vqa_delta": -0.0040999999999999995,
+  "notebook06_cer_delta": -0.0071988163554434735,
+  "reference_source": "completed_notebook06",
+  "reference_arm": "no_psu",
+  "reference_step": 300,
+  "reference_path": "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook07_h200/runs/run_20261128_h200_v1/input/notebooks/nb06/checkpoints/no_psu/best.pt",
+  "reference_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54"
+}

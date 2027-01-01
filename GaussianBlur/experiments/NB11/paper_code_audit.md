@@ -1,0 +1,20 @@
+# Paper and code audit — Notebook 11
+
+Official KD-LTR source: [csguoh/KD-LTR](https://github.com/csguoh/KD-LTR), commit `2c2ddbb951a625e640dcc422a509347e02d955a7`. Read `loss/DistillLoss.py`, `loss/ProjectionFunc.py`, `loss/beam_search.py`, `loss/losses.py`, `interfaces/Trainer.py`, `interfaces/base.py`, `config/super_resolution.yaml`, both ABINet files, `model/parseq/parseq_LR.py`, and the supplementary PDF. Paper: [Guo et al., ACM MM 2023](https://arxiv.org/pdf/2308.02770), Sections 3.3–3.4 and 4.2–4.4. [PlugNet](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123600154.pdf) is a separate feature enhancement inspiration.
+
+| Origin | Used in this project | Difference in Notebook 11 |
+|---|---|---|
+| PlugNet | Multi-level feature fusion and spatial processing in the existing Full Enhancer | PlugNet's recognition backbone and PSU are absent; Qwen remains frozen. No RGB restoration. |
+| KD-LTR output KD | Frozen clean teacher and blurred student with KL on recognition distributions | Qwen autoregressive teacher-forced target rows replace character positions. Full-vocabulary FP32 KL, teacher→student, T=4, with T². No beam/sequence modification. |
+| KD-LTR visual focus | Spatial channel normalization, soft mask applied to both feature maps, cosine over spatial positions | C uses attention from Qwen OCR prediction queries to clean ROI keys; D uses TextOCR polygon area. Both masks project to Qwen's post-merger row-major token grid. Teacher is clean post-merger ROI; student is actual enhanced post-merger ROI. |
+| Qwen adaptation | Shared frozen Qwen instance, identical prompt and target IDs, causal position checks, same enhancer and inference hook | Only Enhancer trains. Clean teacher, polygons and both auxiliary losses are training-only. |
+
+## Paper and official source differences
+
+- Paper Section 4.2 names CE/visual/semantic/logits weights `4/2/0.025/20`. `loss/DistillLoss.py` assigns `visual=4, sematic=2, ce=0.025, kl=20`. The repository does not establish which setting produced released weights. Notebook 11 copies neither; loss weights are calibrated at common initialization without evaluation labels.
+- Paper Section 4.2 says batch size 128 across four TITAN X GPUs and Adam at 5e-5. Repository `config/super_resolution.yaml` has `batch_size: 64`; `interfaces/base.py` uses Adam with `Recognizer_lr`, β₁=0.5, and separate 1e-4 groups for patch embedding and loss projector. Notebook 11 retains the Notebook 06 AdamW, schedule and effective batch eight.
+- Repository `Visual_Attention_Loss` takes a max over valid character attention maps, standardizes spatial channels and uses channelwise spatial cosine. PARSeq implementation uses normalized spatial cosine without that mask. Qwen OCR-to-visual causal attention is not ABINet character attention, and our polygon mask is an annotation-guided substitute. Neither is an exact reproduction.
+- Repository `SoftLogits_Loss` uses T=4, character sequence modeling, beam-search paths, clamps student log probabilities at -10, and does not explicitly multiply by T². Notebook 11 uses Qwen token rows, no beam search/clamp and conventional T² scaling. This changes the objective deliberately.
+- Supplementary Section A places ABINet/MATRN logits supervision after their language correction module; Section E derives sequence-path supervision. Both depend on recognition architectures and decoding paths unlike frozen Qwen, so are excluded.
+- Repository `README.md` describes pretrained ABINet-LTR/MATRN-LTR/PARSeq-LTR weights and TextZoom evaluation. `model/ABINet/attention.py` produces character-position attention over a spatial feature grid; Qwen's causal decoder self-attention is a different mechanism and must be validated independently. `interfaces/Trainer.py` freezes the HR teacher and trains an LR recognizer, while Notebook 11 freezes both Qwen branches and updates only the attached Enhancer.
+- Semantic contrastive loss, bidirectional LSTM projector, low-resolution ABINet/PARSeq architecture changes, TextZoom training and varied manual degradations are excluded. This is a nested two-auxiliary-loss ablation, not KD-LTR reproduction.

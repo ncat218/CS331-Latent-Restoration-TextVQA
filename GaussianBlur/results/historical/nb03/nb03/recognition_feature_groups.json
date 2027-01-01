@@ -1,0 +1,20 @@
+{
+  "improved": {
+    "n": 58,
+    "mean_token_cap_fraction": 0.885397792376321,
+    "mean_residual_ratio": 0.4860132161913247,
+    "mean_clamp_fraction": 0.0
+  },
+  "worsened": {
+    "n": 29,
+    "mean_token_cap_fraction": 0.9150560785984171,
+    "mean_residual_ratio": 0.49078911645659085,
+    "mean_clamp_fraction": 0.0
+  },
+  "unchanged": {
+    "n": 113,
+    "mean_token_cap_fraction": 0.930641348383068,
+    "mean_residual_ratio": 0.49227956438486553,
+    "mean_clamp_fraction": 0.0
+  }
+}

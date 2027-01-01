@@ -1,0 +1,19 @@
+{
+  "seed": 1337,
+  "optimizer": "AdamW",
+  "enhancer_lr": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_updates": 50,
+  "total_updates": 800,
+  "effective_batch": 8,
+  "grad_clip": 1.0,
+  "ocr_ce_weight": 1.0,
+  "psu_weight": 0.0,
+  "vqa_training_weight": 0.0,
+  "blur_radius": 2.0,
+  "residual_scale": 1.0,
+  "residual_cap": 0.5,
+  "vision_dtype": "fp32",
+  "llm_dtype": "fp16",
+  "selection": "primary fixed step 800; secondary best holdout capped CER"
+}

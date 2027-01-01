@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+#SBATCH --job-name=nb12-cam-recover
+#SBATCH --account=uit
+#SBATCH --partition=normal
+#SBATCH --qos=mig2-35
+#SBATCH --gres=gpu:2g.35gb:1
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=64G
+#SBATCH --time=16:00:00
+#SBATCH --output=/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook12_h200/logs/%x-%j.out
+#SBATCH --error=/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook12_h200/logs/%x-%j.err
+set -euo pipefail
+PROJECT=/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/plugnet_notebook12_h200
+PY=/datastore/dungmt/textvqa/Danh/envs/plugnet_llm_reader_tf5/bin/python
+export PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=8 MPLBACKEND=Agg
+export HF_HOME=/datastore/dungmt/textvqa/data/huggingface HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True TMPDIR=$PROJECT/work/tmp
+mkdir -p "$TMPDIR"
+case "$(readlink -f "$PROJECT")" in /datastore/dungmt/textvqa/Danh/*) ;; *) exit 2;; esac
+"$PY" "$PROJECT/train12_recovery.py"

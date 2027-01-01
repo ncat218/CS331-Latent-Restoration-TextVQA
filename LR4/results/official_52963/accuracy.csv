@@ -1,0 +1,9 @@
+condition,arm,label,questions,images,accuracy_pct
+CLEAN,A0,Qwen gốc,5000,3166,78.99200000000036
+CLEAN,S1b,"phục hồi latent sau Merger, checkpoint job 11305",5000,3166,80.02600000000044
+CLEAN,Pre,"phục hồi latent trước Merger, cấu hình job 11305",5000,3166,80.13600000000042
+CLEAN,A2,"LoRA trên attention LLM, checkpoint job 11305",5000,3166,80.81400000000042
+LR4,A0,Qwen gốc,5000,3166,63.692000000000256
+LR4,S1b,"phục hồi latent sau Merger, checkpoint job 11305",5000,3166,64.95800000000021
+LR4,Pre,"phục hồi latent trước Merger, cấu hình job 11305",5000,3166,64.2340000000002
+LR4,A2,"LoRA trên attention LLM, checkpoint job 11305",5000,3166,65.27400000000023

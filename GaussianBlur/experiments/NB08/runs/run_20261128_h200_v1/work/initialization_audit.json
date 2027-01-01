@@ -1,0 +1,9 @@
+{
+  "historical_initial_hash": "5b3da189a9dae37c104c519fc2b19de31b909ccd9f843899a56f20fc0a0c3c84",
+  "fresh_h200_full_initial_hash": "5b3da189a9dae37c104c519fc2b19de31b909ccd9f843899a56f20fc0a0c3c84",
+  "historical_torch": "2.11.0+cu130",
+  "current_torch": "2.14.1+cu130",
+  "post_qwen_default_dtype": "torch.float32",
+  "post_qwen_enhancer_dtype": "torch.float32",
+  "decision": "train all A/B/C fresh for same-runtime comparison; historical checkpoints for context only"
+}

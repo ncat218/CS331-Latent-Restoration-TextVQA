@@ -1,0 +1,8 @@
+{
+  "run_hash": "d32c2473b84d31063e8b2d32b7171af2d85a25899b7d6ed3621b6f7c2f8bf083",
+  "n_arms": 18,
+  "n_questions": 1000,
+  "paired_complete": true,
+  "gallery_complete": true,
+  "historical_cohort": true
+}

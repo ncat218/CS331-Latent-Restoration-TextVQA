@@ -1,0 +1,24 @@
+\Needspace{8\baselineskip}
+\section{Thông tin tái lập và nguồn số liệu nội bộ}
+\Needspace{6\baselineskip}
+\subsection{Dấu vết kỹ thuật}
+\begin{table}[H]\centering\small\caption{Định danh cấu hình và artifact thực nghiệm}\begin{tabularx}{\linewidth}{@{}p{3.0cm}Y@{}}\toprule
+Thành phần & Định danh / nguồn\\\midrule
+S1b chính & Checkpoint job 11305; benchmark 52963; Pre train 48633; crop 68268; SR stage 166502.\\
+Qwen revision & \texttt{66285546d2b821cf421d4f5eb2576359d3770cd3}\\
+Oracle S0 & Job 10756, 500 ảnh, 792 câu.\\
+Danh & NB01 (suy giảm), NB03 (OCR), NB06 (no-PSU), NB14 (VQA), NB15 (fair token), NB18b/B2 (cross).\\
+T01--T06 & Job 502934; T01, T03, T04, T05, T06 hoàn thành; T02 recovery 522539.\\
+SwinIR checkpoint & \path{001_classicalSR_DF2K_s64w8_SwinIR-M_x4.pth}; SHA trong protocol nguồn T01.\\
+Prompt gốc Tuấn & \textit{Answer the question using the image. Return only the short answer, with no explanation. Question:} \texttt{\{question\}}.\\
+\bottomrule\end{tabularx}\end{table}
+\Needspace{6\baselineskip}
+\subsection{Nguồn nội bộ}
+Số liệu và sơ đồ được tổng hợp từ tài liệu nhóm, gồm bản nội dung ngày 16/12/2026, slide CS331 41 trang, bảng chuyển suy giảm ngày 11/12 và tổng hợp T01--T06 ngày 28/12. Các bảng T01--T06 truy nguồn qua gói kết quả đính kèm project (thư mục \texttt{evidence/}). Kết quả chi tiết có trong \path{CS331_T01_T06_sources/}, \path{loss_T04_recovery/} và \path{mechanism_guided/results/}. Các số liệu này là số đo của dự án, không lấy benchmark của bài báo SwinIR làm số đo của nhóm. Mã HPC và raw predictions đầy đủ chưa được cung cấp trong lần tổng hợp này.
+
+\Needspace{6\baselineskip}
+\subsection{Source code và quy trình tái lập}
+\noindent Nhánh Tuấn (repository hiện có, chưa đầy đủ):\\
+\url{https://github.com/ncat218/Q-LRG-Robust-Scene-Text-VQA/tree/crop-branch}.\\
+Nhánh Danh: \pending{link GitHub chính thức}.\\
+Source code chính thức của cả hai nhánh sẽ được cập nhật sau khi tổng hợp từ HPC. Khi tái lập, cần sử dụng đúng split theo image ID, checkpoint hash, phiên bản thư viện, toán tử suy giảm, preprocessing, prompt, scorer và decoding của từng bảng. Không chạy benchmark mới với cấu hình khác rồi thay số vào bảng cũ.

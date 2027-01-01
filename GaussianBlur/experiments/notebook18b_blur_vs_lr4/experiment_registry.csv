@@ -1,0 +1,7 @@
+id,stage,train_degradation,eval_degradation,status,checkpoint
+A0,zero_shot,none,Blur,queued,none
+A1,zero_shot,none,LR4,queued,none
+A2,zero_shot,Blur,Blur,queued,NB06 no_psu best step300
+A3,zero_shot,Blur,LR4,queued,NB06 no_psu best step300
+B1,matched_train,Blur,n/a,submitted_341641,fresh seed1337
+B2,matched_train,LR4,n/a,submitted_341642,fresh seed1337

@@ -1,0 +1,802 @@
+[
+  {
+    "radius": 0.0,
+    "crop_key": "041012646c9270ac|5|0",
+    "residual_ratio": 0.38749197125434875,
+    "cap_saturation_fraction": 0.3281853199005127,
+    "raw_enhanced_cosine": 0.929250955581665,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "136e3b1d432576fc|5|0",
+    "residual_ratio": 0.45473623275756836,
+    "cap_saturation_fraction": 0.6666666269302368,
+    "raw_enhanced_cosine": 0.9099596738815308,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "29ccc9eadaac2dea|0|0",
+    "residual_ratio": 0.449621319770813,
+    "cap_saturation_fraction": 0.6401515603065491,
+    "raw_enhanced_cosine": 0.9118664264678955,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "78e96c75bf041b80|0|0",
+    "residual_ratio": 0.4306725859642029,
+    "cap_saturation_fraction": 0.4886363744735718,
+    "raw_enhanced_cosine": 0.91659015417099,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "7e307008ba350ccf|63|0",
+    "residual_ratio": 0.4958169758319855,
+    "cap_saturation_fraction": 0.9512194991111755,
+    "raw_enhanced_cosine": 0.8939449191093445,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "09522325600eae87|0|0",
+    "residual_ratio": 0.462862104177475,
+    "cap_saturation_fraction": 0.7163636684417725,
+    "raw_enhanced_cosine": 0.9061605930328369,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "14815716c92009db|4|0",
+    "residual_ratio": 0.4842285215854645,
+    "cap_saturation_fraction": 0.8629629611968994,
+    "raw_enhanced_cosine": 0.8998985290527344,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "9b5832fb6e4b513e|4|0",
+    "residual_ratio": 0.4642435312271118,
+    "cap_saturation_fraction": 0.699999988079071,
+    "raw_enhanced_cosine": 0.9046704769134521,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "df73de65502977b8|18|0",
+    "residual_ratio": 0.4819203019142151,
+    "cap_saturation_fraction": 0.819444477558136,
+    "raw_enhanced_cosine": 0.8996948599815369,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "bc6be81f736cb81a|5|0",
+    "residual_ratio": 0.49032410979270935,
+    "cap_saturation_fraction": 0.885185182094574,
+    "raw_enhanced_cosine": 0.8965404629707336,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "753b097c94a2fb4d|13|0",
+    "residual_ratio": 0.4525180160999298,
+    "cap_saturation_fraction": 0.6487455368041992,
+    "raw_enhanced_cosine": 0.9099258780479431,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "748c5210af12fd1c|7|0",
+    "residual_ratio": 0.46870216727256775,
+    "cap_saturation_fraction": 0.7740740776062012,
+    "raw_enhanced_cosine": 0.903864324092865,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "4f567afa3ea9f026|9|0",
+    "residual_ratio": 0.46338415145874023,
+    "cap_saturation_fraction": 0.7263157963752747,
+    "raw_enhanced_cosine": 0.9054083824157715,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "a77ac2fe65cc9c55|9|0",
+    "residual_ratio": 0.4992385804653168,
+    "cap_saturation_fraction": 0.9846153855323792,
+    "raw_enhanced_cosine": 0.891444742679596,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "76958c2b7ab327c3|3|0",
+    "residual_ratio": 0.4835754930973053,
+    "cap_saturation_fraction": 0.814393937587738,
+    "raw_enhanced_cosine": 0.8978743553161621,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "a1a422edbbd2b0be|3|0",
+    "residual_ratio": 0.493241548538208,
+    "cap_saturation_fraction": 0.9222972989082336,
+    "raw_enhanced_cosine": 0.8933092355728149,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "20df057bfe0f01be|0|0",
+    "residual_ratio": 0.45517319440841675,
+    "cap_saturation_fraction": 0.6392857432365417,
+    "raw_enhanced_cosine": 0.9079403281211853,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "74585eacd68ab5c1|2|0",
+    "residual_ratio": 0.483013778924942,
+    "cap_saturation_fraction": 0.8241758346557617,
+    "raw_enhanced_cosine": 0.8981798887252808,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "b70414b5b19f5f46|8|0",
+    "residual_ratio": 0.4825840890407562,
+    "cap_saturation_fraction": 0.8333333730697632,
+    "raw_enhanced_cosine": 0.8977473378181458,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 0.0,
+    "crop_key": "9812a5e9858805d7|0|0",
+    "residual_ratio": 0.45288968086242676,
+    "cap_saturation_fraction": 0.6610644459724426,
+    "raw_enhanced_cosine": 0.9080701470375061,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "041012646c9270ac|5|0",
+    "residual_ratio": 0.43180206418037415,
+    "cap_saturation_fraction": 0.5328184962272644,
+    "raw_enhanced_cosine": 0.9157296419143677,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "136e3b1d432576fc|5|0",
+    "residual_ratio": 0.45714232325553894,
+    "cap_saturation_fraction": 0.67037034034729,
+    "raw_enhanced_cosine": 0.9094433784484863,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "29ccc9eadaac2dea|0|0",
+    "residual_ratio": 0.4785003364086151,
+    "cap_saturation_fraction": 0.810606062412262,
+    "raw_enhanced_cosine": 0.902963399887085,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "78e96c75bf041b80|0|0",
+    "residual_ratio": 0.48550671339035034,
+    "cap_saturation_fraction": 0.825757622718811,
+    "raw_enhanced_cosine": 0.8981869220733643,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "7e307008ba350ccf|63|0",
+    "residual_ratio": 0.49757078289985657,
+    "cap_saturation_fraction": 0.9721254706382751,
+    "raw_enhanced_cosine": 0.8934285044670105,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "09522325600eae87|0|0",
+    "residual_ratio": 0.4784708023071289,
+    "cap_saturation_fraction": 0.7890909314155579,
+    "raw_enhanced_cosine": 0.9006944298744202,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "14815716c92009db|4|0",
+    "residual_ratio": 0.48912227153778076,
+    "cap_saturation_fraction": 0.8925925493240356,
+    "raw_enhanced_cosine": 0.8977940678596497,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "9b5832fb6e4b513e|4|0",
+    "residual_ratio": 0.4905741512775421,
+    "cap_saturation_fraction": 0.8928571343421936,
+    "raw_enhanced_cosine": 0.8963436484336853,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "df73de65502977b8|18|0",
+    "residual_ratio": 0.49489110708236694,
+    "cap_saturation_fraction": 0.9513888955116272,
+    "raw_enhanced_cosine": 0.8952579498291016,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "bc6be81f736cb81a|5|0",
+    "residual_ratio": 0.49953997135162354,
+    "cap_saturation_fraction": 0.9888888597488403,
+    "raw_enhanced_cosine": 0.8918195962905884,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "753b097c94a2fb4d|13|0",
+    "residual_ratio": 0.45063960552215576,
+    "cap_saturation_fraction": 0.6487455368041992,
+    "raw_enhanced_cosine": 0.91199791431427,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "748c5210af12fd1c|7|0",
+    "residual_ratio": 0.49392178654670715,
+    "cap_saturation_fraction": 0.9370369911193848,
+    "raw_enhanced_cosine": 0.8956353664398193,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "4f567afa3ea9f026|9|0",
+    "residual_ratio": 0.481909841299057,
+    "cap_saturation_fraction": 0.8210526704788208,
+    "raw_enhanced_cosine": 0.8990402817726135,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "a77ac2fe65cc9c55|9|0",
+    "residual_ratio": 0.49935808777809143,
+    "cap_saturation_fraction": 0.9807692170143127,
+    "raw_enhanced_cosine": 0.8908381462097168,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "76958c2b7ab327c3|3|0",
+    "residual_ratio": 0.48168233036994934,
+    "cap_saturation_fraction": 0.8371212482452393,
+    "raw_enhanced_cosine": 0.8984805345535278,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "a1a422edbbd2b0be|3|0",
+    "residual_ratio": 0.4971243441104889,
+    "cap_saturation_fraction": 0.9527027010917664,
+    "raw_enhanced_cosine": 0.8917993307113647,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "20df057bfe0f01be|0|0",
+    "residual_ratio": 0.4729703664779663,
+    "cap_saturation_fraction": 0.7535714507102966,
+    "raw_enhanced_cosine": 0.901826798915863,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "74585eacd68ab5c1|2|0",
+    "residual_ratio": 0.490080326795578,
+    "cap_saturation_fraction": 0.8901098966598511,
+    "raw_enhanced_cosine": 0.8973683714866638,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "b70414b5b19f5f46|8|0",
+    "residual_ratio": 0.4923560619354248,
+    "cap_saturation_fraction": 0.9202898740768433,
+    "raw_enhanced_cosine": 0.8942504525184631,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 1.0,
+    "crop_key": "9812a5e9858805d7|0|0",
+    "residual_ratio": 0.47183698415756226,
+    "cap_saturation_fraction": 0.761904776096344,
+    "raw_enhanced_cosine": 0.9018949866294861,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "041012646c9270ac|5|0",
+    "residual_ratio": 0.4740995466709137,
+    "cap_saturation_fraction": 0.760617733001709,
+    "raw_enhanced_cosine": 0.9015787839889526,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "136e3b1d432576fc|5|0",
+    "residual_ratio": 0.44740962982177734,
+    "cap_saturation_fraction": 0.6185185313224792,
+    "raw_enhanced_cosine": 0.9117475748062134,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "29ccc9eadaac2dea|0|0",
+    "residual_ratio": 0.4951072633266449,
+    "cap_saturation_fraction": 0.9431818723678589,
+    "raw_enhanced_cosine": 0.8966186046600342,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "78e96c75bf041b80|0|0",
+    "residual_ratio": 0.4930015504360199,
+    "cap_saturation_fraction": 0.9128788113594055,
+    "raw_enhanced_cosine": 0.894866943359375,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "7e307008ba350ccf|63|0",
+    "residual_ratio": 0.4967772662639618,
+    "cap_saturation_fraction": 0.9790940880775452,
+    "raw_enhanced_cosine": 0.8927231431007385,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "09522325600eae87|0|0",
+    "residual_ratio": 0.4885983467102051,
+    "cap_saturation_fraction": 0.9054545760154724,
+    "raw_enhanced_cosine": 0.8974599838256836,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "14815716c92009db|4|0",
+    "residual_ratio": 0.4917592406272888,
+    "cap_saturation_fraction": 0.9037036895751953,
+    "raw_enhanced_cosine": 0.8966599702835083,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "9b5832fb6e4b513e|4|0",
+    "residual_ratio": 0.4974323809146881,
+    "cap_saturation_fraction": 0.9607142806053162,
+    "raw_enhanced_cosine": 0.8936724066734314,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "df73de65502977b8|18|0",
+    "residual_ratio": 0.4988282024860382,
+    "cap_saturation_fraction": 0.9895833134651184,
+    "raw_enhanced_cosine": 0.8933241367340088,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "bc6be81f736cb81a|5|0",
+    "residual_ratio": 0.499636709690094,
+    "cap_saturation_fraction": 0.9962962865829468,
+    "raw_enhanced_cosine": 0.8918633460998535,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "753b097c94a2fb4d|13|0",
+    "residual_ratio": 0.47710567712783813,
+    "cap_saturation_fraction": 0.7921146750450134,
+    "raw_enhanced_cosine": 0.9022528529167175,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "748c5210af12fd1c|7|0",
+    "residual_ratio": 0.4995701014995575,
+    "cap_saturation_fraction": 0.9925925731658936,
+    "raw_enhanced_cosine": 0.8919260501861572,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "4f567afa3ea9f026|9|0",
+    "residual_ratio": 0.47689157724380493,
+    "cap_saturation_fraction": 0.8245614171028137,
+    "raw_enhanced_cosine": 0.900625467300415,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "a77ac2fe65cc9c55|9|0",
+    "residual_ratio": 0.4973354637622833,
+    "cap_saturation_fraction": 0.9730769395828247,
+    "raw_enhanced_cosine": 0.8902180790901184,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "76958c2b7ab327c3|3|0",
+    "residual_ratio": 0.4851473867893219,
+    "cap_saturation_fraction": 0.875,
+    "raw_enhanced_cosine": 0.8970785737037659,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "a1a422edbbd2b0be|3|0",
+    "residual_ratio": 0.49864378571510315,
+    "cap_saturation_fraction": 0.9695945978164673,
+    "raw_enhanced_cosine": 0.8916347622871399,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "20df057bfe0f01be|0|0",
+    "residual_ratio": 0.4907616674900055,
+    "cap_saturation_fraction": 0.8892857432365417,
+    "raw_enhanced_cosine": 0.8955714106559753,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "74585eacd68ab5c1|2|0",
+    "residual_ratio": 0.48846185207366943,
+    "cap_saturation_fraction": 0.8937729001045227,
+    "raw_enhanced_cosine": 0.8977349400520325,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "b70414b5b19f5f46|8|0",
+    "residual_ratio": 0.4948631525039673,
+    "cap_saturation_fraction": 0.9528985619544983,
+    "raw_enhanced_cosine": 0.8934633731842041,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 2.0,
+    "crop_key": "9812a5e9858805d7|0|0",
+    "residual_ratio": 0.48290568590164185,
+    "cap_saturation_fraction": 0.8347339034080505,
+    "raw_enhanced_cosine": 0.8982276320457458,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "041012646c9270ac|5|0",
+    "residual_ratio": 0.4805876314640045,
+    "cap_saturation_fraction": 0.830115795135498,
+    "raw_enhanced_cosine": 0.8990312218666077,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "136e3b1d432576fc|5|0",
+    "residual_ratio": 0.47507327795028687,
+    "cap_saturation_fraction": 0.7814814448356628,
+    "raw_enhanced_cosine": 0.9023590087890625,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "29ccc9eadaac2dea|0|0",
+    "residual_ratio": 0.4977776110172272,
+    "cap_saturation_fraction": 0.9696969985961914,
+    "raw_enhanced_cosine": 0.8947449326515198,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "78e96c75bf041b80|0|0",
+    "residual_ratio": 0.49296537041664124,
+    "cap_saturation_fraction": 0.9090909361839294,
+    "raw_enhanced_cosine": 0.8938311338424683,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "7e307008ba350ccf|63|0",
+    "residual_ratio": 0.5,
+    "cap_saturation_fraction": 1.0,
+    "raw_enhanced_cosine": 0.8905571699142456,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "09522325600eae87|0|0",
+    "residual_ratio": 0.49201706051826477,
+    "cap_saturation_fraction": 0.9090909361839294,
+    "raw_enhanced_cosine": 0.8959155082702637,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "14815716c92009db|4|0",
+    "residual_ratio": 0.49056169390678406,
+    "cap_saturation_fraction": 0.9037036895751953,
+    "raw_enhanced_cosine": 0.8965750932693481,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "9b5832fb6e4b513e|4|0",
+    "residual_ratio": 0.49623969197273254,
+    "cap_saturation_fraction": 0.9678571224212646,
+    "raw_enhanced_cosine": 0.8933364748954773,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "df73de65502977b8|18|0",
+    "residual_ratio": 0.499855637550354,
+    "cap_saturation_fraction": 0.9930555820465088,
+    "raw_enhanced_cosine": 0.891525149345398,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "bc6be81f736cb81a|5|0",
+    "residual_ratio": 0.499826043844223,
+    "cap_saturation_fraction": 0.9962962865829468,
+    "raw_enhanced_cosine": 0.8914579749107361,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "753b097c94a2fb4d|13|0",
+    "residual_ratio": 0.4942914545536041,
+    "cap_saturation_fraction": 0.9283154010772705,
+    "raw_enhanced_cosine": 0.8949440717697144,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "748c5210af12fd1c|7|0",
+    "residual_ratio": 0.5,
+    "cap_saturation_fraction": 1.0,
+    "raw_enhanced_cosine": 0.8907609581947327,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "4f567afa3ea9f026|9|0",
+    "residual_ratio": 0.4898132383823395,
+    "cap_saturation_fraction": 0.9157894849777222,
+    "raw_enhanced_cosine": 0.8936824202537537,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "a77ac2fe65cc9c55|9|0",
+    "residual_ratio": 0.4999982416629791,
+    "cap_saturation_fraction": 0.9961538314819336,
+    "raw_enhanced_cosine": 0.8883459568023682,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "76958c2b7ab327c3|3|0",
+    "residual_ratio": 0.4916366934776306,
+    "cap_saturation_fraction": 0.9204545617103577,
+    "raw_enhanced_cosine": 0.8934099674224854,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "a1a422edbbd2b0be|3|0",
+    "residual_ratio": 0.49848440289497375,
+    "cap_saturation_fraction": 0.9763513803482056,
+    "raw_enhanced_cosine": 0.8919669985771179,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "20df057bfe0f01be|0|0",
+    "residual_ratio": 0.49449360370635986,
+    "cap_saturation_fraction": 0.9285714626312256,
+    "raw_enhanced_cosine": 0.8932893872261047,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "74585eacd68ab5c1|2|0",
+    "residual_ratio": 0.4979887008666992,
+    "cap_saturation_fraction": 0.9670329689979553,
+    "raw_enhanced_cosine": 0.8931441307067871,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "b70414b5b19f5f46|8|0",
+    "residual_ratio": 0.49742719531059265,
+    "cap_saturation_fraction": 0.9637681245803833,
+    "raw_enhanced_cosine": 0.8925694227218628,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 3.0,
+    "crop_key": "9812a5e9858805d7|0|0",
+    "residual_ratio": 0.4881521761417389,
+    "cap_saturation_fraction": 0.8991596698760986,
+    "raw_enhanced_cosine": 0.896021842956543,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "041012646c9270ac|5|0",
+    "residual_ratio": 0.48577311635017395,
+    "cap_saturation_fraction": 0.8571428656578064,
+    "raw_enhanced_cosine": 0.8971766233444214,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "136e3b1d432576fc|5|0",
+    "residual_ratio": 0.4959455728530884,
+    "cap_saturation_fraction": 0.9370369911193848,
+    "raw_enhanced_cosine": 0.8952284455299377,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "29ccc9eadaac2dea|0|0",
+    "residual_ratio": 0.4986805319786072,
+    "cap_saturation_fraction": 0.9772727489471436,
+    "raw_enhanced_cosine": 0.8937987685203552,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "78e96c75bf041b80|0|0",
+    "residual_ratio": 0.49736371636390686,
+    "cap_saturation_fraction": 0.9659091234207153,
+    "raw_enhanced_cosine": 0.8925086855888367,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "7e307008ba350ccf|63|0",
+    "residual_ratio": 0.49852925539016724,
+    "cap_saturation_fraction": 0.99303138256073,
+    "raw_enhanced_cosine": 0.8901774287223816,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "09522325600eae87|0|0",
+    "residual_ratio": 0.49565523862838745,
+    "cap_saturation_fraction": 0.9454545378684998,
+    "raw_enhanced_cosine": 0.8946264982223511,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "14815716c92009db|4|0",
+    "residual_ratio": 0.49771782755851746,
+    "cap_saturation_fraction": 0.9666666388511658,
+    "raw_enhanced_cosine": 0.8934404253959656,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "9b5832fb6e4b513e|4|0",
+    "residual_ratio": 0.49851080775260925,
+    "cap_saturation_fraction": 0.9714285731315613,
+    "raw_enhanced_cosine": 0.8910200595855713,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "df73de65502977b8|18|0",
+    "residual_ratio": 0.49978357553482056,
+    "cap_saturation_fraction": 0.9965277910232544,
+    "raw_enhanced_cosine": 0.890956699848175,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "bc6be81f736cb81a|5|0",
+    "residual_ratio": 0.5,
+    "cap_saturation_fraction": 1.0,
+    "raw_enhanced_cosine": 0.8913121223449707,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "753b097c94a2fb4d|13|0",
+    "residual_ratio": 0.49570417404174805,
+    "cap_saturation_fraction": 0.9462365508079529,
+    "raw_enhanced_cosine": 0.8939705491065979,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "748c5210af12fd1c|7|0",
+    "residual_ratio": 0.5,
+    "cap_saturation_fraction": 1.0,
+    "raw_enhanced_cosine": 0.8911824226379395,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "4f567afa3ea9f026|9|0",
+    "residual_ratio": 0.4931603670120239,
+    "cap_saturation_fraction": 0.936842143535614,
+    "raw_enhanced_cosine": 0.8918774724006653,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "a77ac2fe65cc9c55|9|0",
+    "residual_ratio": 0.5,
+    "cap_saturation_fraction": 1.0,
+    "raw_enhanced_cosine": 0.8882860541343689,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "76958c2b7ab327c3|3|0",
+    "residual_ratio": 0.49355190992355347,
+    "cap_saturation_fraction": 0.9431818723678589,
+    "raw_enhanced_cosine": 0.8924968838691711,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "a1a422edbbd2b0be|3|0",
+    "residual_ratio": 0.49941372871398926,
+    "cap_saturation_fraction": 0.9864864945411682,
+    "raw_enhanced_cosine": 0.8911677598953247,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "20df057bfe0f01be|0|0",
+    "residual_ratio": 0.49780774116516113,
+    "cap_saturation_fraction": 0.9642857313156128,
+    "raw_enhanced_cosine": 0.8910720944404602,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "74585eacd68ab5c1|2|0",
+    "residual_ratio": 0.49918943643569946,
+    "cap_saturation_fraction": 0.9816849827766418,
+    "raw_enhanced_cosine": 0.8909563422203064,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "b70414b5b19f5f46|8|0",
+    "residual_ratio": 0.49967625737190247,
+    "cap_saturation_fraction": 0.9927536249160767,
+    "raw_enhanced_cosine": 0.8908928036689758,
+    "pre_lm_clamp_fraction": 0.0
+  },
+  {
+    "radius": 4.0,
+    "crop_key": "9812a5e9858805d7|0|0",
+    "residual_ratio": 0.49024805426597595,
+    "cap_saturation_fraction": 0.9075630307197571,
+    "raw_enhanced_cosine": 0.8954463601112366,
+    "pre_lm_clamp_fraction": 0.0
+  }
+]

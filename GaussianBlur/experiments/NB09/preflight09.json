@@ -1,0 +1,9 @@
+{
+  "checkpoint_step": 300,
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "manifest_content_hash": "a0706a38269922c84e0b47cf0b41098a92401f4a81421f52dc511d98276b314c",
+  "textvqa_questions": 1000,
+  "recognition_crops": 200,
+  "full_image_fallbacks": 20,
+  "geometry_valid": true
+}

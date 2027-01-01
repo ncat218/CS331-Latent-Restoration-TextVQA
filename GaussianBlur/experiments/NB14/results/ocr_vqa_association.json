@@ -1,0 +1,4 @@
+{
+  "status": "not_feasible",
+  "reason": "The 200 general OCR crops and 1000 VQA questions are different cohorts; no verified answer-region text matches for same QA."
+}

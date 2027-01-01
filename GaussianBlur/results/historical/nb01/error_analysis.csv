@@ -1,0 +1,237 @@
+group,question_id,full_image,question,gt_top,pred_A,pred_B,pred_C,acc_A,acc_B,acc_C
+A_right_B_wrong,34609,False,what brand of watch is that?,unanswerable,ap,rolex,Audemars Piguet,0.9,0.0,0.0
+A_right_B_wrong,34613,False,what candy bar is down there on the bottom?,hershey's,hershey's,honey maid,honey maid,1.0,0.0,0.0
+A_right_B_wrong,34664,False,what is the date on the text?,1855,1855,1865,1865,1.0,0.0,0.0
+A_right_B_wrong,34674,False,what is the first name on this list?,wanita,WANITA,Warta,WARTA,1.0,0.0,0.0
+A_right_B_wrong,34697,False,what is the brand of the bass drum?,yamaha,yamaha,tama,tama,1.0,0.0,0.0
+A_right_B_wrong,34751,False,what is the top word circled below the graph?,cycle,cycle,PWM,PWM,1.0,0.0,0.0
+A_right_B_wrong,34812,False,what brand of notebook?,lenovo,lenovo,dell,Dell,1.0,0.0,0.0
+A_right_B_wrong,34883,False,what brand is this laptop?,motorola,motorola,dell,dell,1.0,0.0,0.0
+A_right_B_wrong,34928,False,what type of olive oil soap is this?,extra virgin,extra virgin,Katari 90,KATARI 90,1.0,0.0,0.0
+A_right_B_wrong,35087,False,which gaming system does the box have written on it?,playstation 2,PlayStation 2,nintendo wii,Playstation,1.0,0.0,0.0
+A_right_B_wrong,35107,False,what does it say on the large poster in the middle of the march?,our day of celebration,Our day of celebration,DURBURY,DURBAN,1.0,0.0,0.0
+A_right_B_wrong,35125,False,what is in the can?,clear cooler,beer,churro,churro,0.6,0.0,0.0
+A_right_B_wrong,35152,True,what's the name of the coffee machine in the back?,arno,arno,anno,no,1.0,0.3,0.0
+A_right_B_wrong,35209,False,what word is in quotes?,rack,Rack,Back,Rack,1.0,0.0,1.0
+A_right_B_wrong,35268,False,what city is written on the meter?,iowa city,iowa city,CITY,CITY,1.0,0.0,0.0
+A_right_B_wrong,35298,False,what is the number on the back of the yellow jersey?,00,00,10,10,1.0,0.0,0.0
+A_right_B_wrong,35310,False,what brand of shorts are the guy in the red helmet wearing?,everlast,everlast,spalding,adidas,1.0,0.0,0.0
+A_right_B_wrong,35311,False,what does the yellow sign say?,big norm,big norm,big,big boys,1.0,0.0,0.0
+A_right_B_wrong,35312,False,what brand are these drinks from?,akbar,akbar,akasai,AKIWARA,1.0,0.0,0.0
+A_right_B_wrong,35387,False,when was this bottled?,08/24/13,08/24/13,2013,2015,1.0,0.3,0.0
+A_right_B_wrong,35395,False,what is the alcohol content of this beer?,9.5%,9.5%,8%,4%,1.0,0.0,0.0
+A_right_B_wrong,35412,False,what is the date on the poster on the right?,unanswerable,11sep90,12.44.00,12.44.00,0.9,0.0,0.0
+A_right_B_wrong,35414,False,what brand is the bottle behind the contact solution?,unanswerable,eucerin,Clear Care,Clear Care,0.9,0.0,0.0
+A_right_B_wrong,35416,False,early vs ?,today,today,no,late,1.0,0.0,0.3
+A_right_B_wrong,35425,False,what three big black letters are seen on the billboard?,spm,spm,CRLV,SPM,1.0,0.0,1.0
+A_right_B_wrong,35431,False,what year is on the coin on the right?,2011,2011,1385,1385,1.0,0.0,0.0
+A_right_B_wrong,35460,False,who is winning?,michigan,michigan,wisconsin,Wisconsin,1.0,0.3,0.3
+A_right_B_wrong,35471,False,what time do the doors open?,8:00 pm,8:00 p.m.,8:00,8:00 PM,1.0,0.0,1.0
+A_right_B_wrong,35547,False,what drinks are these?,ambrusco,ambrusco,limoncello,ambrusco dell'emilia,1.0,0.0,0.0
+A_right_B_wrong,35598,False,what is the brand of this toaster?,black & decker,black & decker,black+decker,Black & Decker,1.0,0.0,1.0
+A_right_B_wrong,35663,False,how many hours per day is this business open?,24,24,24 hours,24,1.0,0.0,1.0
+A_right_B_wrong,35680,False,what is the train number?,6,6,10,10,1.0,0.0,0.0
+A_right_B_wrong,35681,False,what is the route number shown on the front?,6,6,1,1,1.0,0.0,0.0
+A_right_B_wrong,35763,False,what team do the players in blue jerseys play for?,texas,texas rangers,rangers,Rangers,0.6,0.0,0.0
+A_right_B_wrong,35765,False,what does the shirt say?,monday,monday,unanswerable,TFC,1.0,0.0,0.0
+A_right_B_wrong,35803,False,what air plane?,austrian arrows,austrian arrows,airbus,Austrian Airlines,1.0,0.0,0.0
+A_right_B_wrong,35821,False,how big is this bottle?,500ml,500ml,1 liter,small,1.0,0.0,0.0
+A_right_B_wrong,35828,False,what does the far left bottle say?,black bottle,black bottle,black tots,Black tots,1.0,0.0,0.0
+A_right_B_wrong,35842,False,what team do they play for?,whitecaps,whitecaps,mariners,mariners,1.0,0.0,0.0
+A_right_B_wrong,35862,False,what airline is referred to here?,eastern,Eastern Airlines,Eastern Air Lines,Eastern Air Lines,0.9,0.0,0.0
+A_right_B_wrong,35894,False,what is the bus route number?,38,138,10,10,0.6,0.0,0.0
+A_right_B_wrong,36003,False,what is the quote highlighted in bold black letters?,think ahead,think ahead,Think ahead- Get Smith-Corona. the only portable with a jeweled main bearing today!,Think ahead-,1.0,0.0,1.0
+A_right_B_wrong,36017,False,what is printed on the cup?,microsoft,microsoft,nothing,Microsoft,1.0,0.0,1.0
+A_right_B_wrong,36026,False,what brand is that?,psion,psion,point opposites,point olympian,1.0,0.0,0.0
+A_right_B_wrong,36038,False,/?what needs to be taken away?,cat,cat,nothing,This whole comic book page,1.0,0.0,0.0
+A_right_B_wrong,36058,False,what is the name of the corp on the botton of the book?,real digimedia,Real Digimedia Corp.,real bigmedia corp,Real Bigmedia Corp,1.0,0.0,0.0
+A_right_B_wrong,36063,False,what kind of laptop is on the podium?,apple,apple,macbook,macbook,1.0,0.0,0.0
+A_right_B_wrong,36084,False,what type of fridays are advertised below the spinwheel?,alfresco,alfresco,al fresco,AURISCO FRIDAYS,1.0,0.3,0.0
+A_right_B_wrong,36085,False,what is written down the side of the white banner?,welcome usbc bowlers,welcome usbc bowlers,Atrisco Holidays,Afrisco!,1.0,0.0,0.0
+A_right_B_wrong,36093,False,who makes the tv?,jvc,JVC,acer,Acer,1.0,0.0,0.0
+A_right_B_wrong,36198,False,what two letters are in the orange box?,jz,jz,Z,Z,1.0,0.0,0.0
+A_right_B_wrong,36249,False,what time is displayed on the phone on the left?,15:28,15:28,15:26,15:28,1.0,0.0,1.0
+A_right_B_wrong,36262,False,what number is on the microphone?,11,11,12,12,1.0,0.0,0.0
+A_right_B_wrong,36269,False,what is the name of the company on the card?,blink,blink,Integrative Nutrition,Integrative Nutrition,1.0,0.0,0.0
+A_right_B_wrong,36272,False,what is the brand of toy to the side of the woman?,nerf,nerf,LEGO,LEGO,1.0,0.0,0.0
+A_right_B_wrong,36281,False,where are they cooking?,cafe,cafe,kitchen,kitchen,1.0,0.0,0.0
+A_right_B_wrong,36297,False,who is the wwe superstar in the movie?,dylan hornswoggle postl,dylan hornswoggle postl,"Dylan ""Hornswoggle"" Postel",Dylan Hornswoggle Postl,1.0,0.0,1.0
+A_right_B_wrong,36360,False,what flavor is the bottle on right?,chocolate cookie,chocolate cookie,chocolate,chocolate,1.0,0.0,0.0
+A_right_B_wrong,36384,False,what train is that?,pt,pt,tram,PT,1.0,0.0,1.0
+A_right_B_wrong,36433,False,what type of drink is listed on the glass?,english ale,ale,Bass,Bass,0.6,0.0,0.0
+A_right_B_wrong,36474,True,what price is visible on the sign?,7.99,7.99,0,$19.99,1.0,0.0,0.0
+A_right_B_wrong,36478,False,who is talking?,staff,staff,man,man,1.0,0.0,0.0
+A_right_B_wrong,36479,False,what kind of beverage is this?,brown ale,ale,lemonade,Fanta,0.9,0.0,0.0
+A_right_B_wrong,36481,False,what type of aids are being sold? (blue sign on right)?,digestive,digestive,eye,eye,1.0,0.0,0.0
+A_right_B_wrong,36507,False,what is the number of the player in the black jersey towards the bottom of the picture?,6,6,5,5,1.0,0.0,0.0
+A_right_B_wrong,36510,False,what is name on the floor?,yao,yao,YAB,YAO,1.0,0.0,1.0
+A_right_B_wrong,36612,False,what color is this beer?,black,black,brown,brown,1.0,0.0,0.0
+A_right_B_wrong,36629,False,what time is it?,19:12,19:12,3:14,16:11,1.0,0.0,0.0
+A_right_B_wrong,36639,False,how much is the coin worth?,one penny,1 penny,1 cent,1 cent,1.0,0.3,0.3
+A_right_B_wrong,36644,False,how many ounces does the cup measure?,32,32,8,16,1.0,0.3,0.0
+A_right_B_wrong,36649,False,what brand is the bottle with the black and green label?,minute maid,minute maid,7up,7up,1.0,0.0,0.0
+A_right_B_wrong,36693,False,what is the name of this business?,ryuu,ryuu,kung fu,Ryu,1.0,0.0,0.0
+A_right_B_wrong,36719,False,what brand is shown on these bottles?,ron barcelo,ron barcelo,Bacardi,Bacardi,1.0,0.0,0.0
+A_right_B_wrong,36748,False,brand name of this phone?,sony ericsson ,sony ericsson,lg,LG,1.0,0.0,0.0
+A_right_B_wrong,36763,False,what is the name of the business?,stem,airport business centre,Airport Business Centre Plymouth,Airport Business Centre Plymouth,1.0,0.0,0.0
+A_right_B_wrong,36826,False,what team are we rooting for?,storm chasers,storm chasers,chicago,Chasers,1.0,0.0,0.6
+A_right_B_wrong,36861,False,what kind of bucket is this guy holding?,puke bucket,puke,water,red,0.9,0.0,0.0
+A_right_B_wrong,36932,False,what does clean energy equal according to the yellow banner?,"no coal, no nuclear","no coal, no nuclear",No nuclear,No Nuclear,1.0,0.0,0.0
+A_right_B_wrong,36934,False,what numbers are on the front of green car?,929,929,925,925,1.0,0.0,0.0
+A_right_B_wrong,36963,False,what does the pink shirt say?,gomub,gomub,comui,COMUI,1.0,0.0,0.0
+A_right_B_wrong,36990,True,what is the number on the megatron?,3,3,1,1,1.0,0.0,0.0
+A_right_B_wrong,37016,False,how many km?,4.01,4.01,0,26:09,1.0,0.0,0.0
+A_right_B_wrong,37057,False,what does the boys shirt say?,luck boy club,luckboy club 58,LUCKY BOY CLUB 58,LUCKBOY CLUB 58,0.6,0.0,0.6
+A_right_B_wrong,37086,False,what letter is on the pitcher hat?,p,p,a,a,1.0,0.0,0.0
+A_right_B_wrong,37094,False,what is on the player's hat?,tc,tc,c,C,1.0,0.3,0.3
+A_right_B_wrong,37129,False,what is the white text on the blue field?,nezz,nezz,nezzz,nezzz,1.0,0.0,0.0
+A_right_B_wrong,37221,False,that percent is the indoor humidity of the room>?,67,67%,Yes,Yes,0.6,0.0,0.0
+A_right_B_wrong,37238,False,what word is in bold red letters?,identita,identita,IDENTITÀ,IDENTITÀ,1.0,0.0,0.0
+A_right_B_wrong,37249,False,what is the name of this drink?,maker's mark,maker's mark,bourbon whisky,bourbon whisky,1.0,0.3,0.3
+A_right_B_wrong,37286,False,who wrote this book?,laurence m. janifer,laurence m janifer,Laurence M. Janier,Laurence M. Janiler,1.0,0.0,0.0
+A_right_B_wrong,37299,False,is there a bridgestone sign up there?,yes,yes,no,Yes,1.0,0.0,1.0
+A_right_B_wrong,37326,False,what is the percent alcohol by volume?,6.5%,6.5%,5.4%,5.2%,1.0,0.0,0.0
+A_right_B_wrong,37413,False,what number is the bus?,80,80,10,10,1.0,0.0,0.0
+A_right_B_wrong,37420,False,what is the name of the game?,dynasty warriors gundam reborn,Dynasty Warriors Gundam Reborn,Dynasty Warriors: Gundam Reborn,Dynasty Warriors: Gundam Reborn,1.0,0.0,0.0
+A_right_B_wrong,37436,False,who illustrated les trois mousquetaires?,adolf born,adolf born,Abou Bous,Abou Bous,1.0,0.0,0.0
+A_right_B_wrong,37449,False,what is the name of the book with a cellphone on the cover?,the backchannel,the backchannel,"The name of the book with a cellphone on the cover is ""The Cellphone"".",Backchannel,1.0,0.0,1.0
+A_right_B_wrong,37450,False,what is the yellow book called?,growing up global,growing up global,The Yellow Book,The Yellow Book,1.0,0.0,0.0
+A_right_B_wrong,37479,False,"what fine could you face if you don't declare fruit, plants or biosecurity risk goods?",$400,$400,$400 fine,$400,1.0,0.0,1.0
+A_right_B_wrong,37569,False,what day is it?,66,66,46,Day 46,1.0,0.0,0.0
+A_right_B_wrong,37619,False,what year is this wine?,2002,2002,2003,2003,1.0,0.0,0.0
+A_right_B_wrong,37654,False,what letter is next to b here?,n,v,c,c,0.6,0.0,0.0
+A_right_B_wrong,37751,False,how much does it cost to wash your car here?,$3.99,3.99,$3,$3,1.0,0.0,0.0
+A_right_B_wrong,37773,False,what war did he serve in?,vietnam,vietnam,Vietnam War,Vietnam,1.0,0.0,1.0
+A_right_B_wrong,37845,False,who is his gf according to the quote on the machine?,pizza,pizza,pizzaguy,Gigi,1.0,0.0,0.0
+A_right_B_wrong,37971,False,what is written on the ghost?,ghost,ghost,Srf,SRF,1.0,0.0,0.0
+A_right_B_wrong,37972,False,what is the name of the website written on this image?,catedraleseiglesias.com,catedraleseiglesias.com,Catedralesiglesias.com,Catedralesiglesias.com,1.0,0.0,0.0
+A_right_B_wrong,38011,True,when was this photo taken?,2004,2004,2014,2014,1.0,0.0,0.0
+A_right_B_wrong,38033,False,which letters comprise the logo on this man's hat?,as,sa,d l,D,0.6,0.0,0.0
+A_right_B_wrong,38036,False,what version is it?,unanswerable,oak aged,bat out of hell,out of hell,0.9,0.0,0.0
+A_right_B_wrong,38051,False,when does this air?,sundays at 10,sundays at 10,10,sundays at 10,1.0,0.0,1.0
+A_right_B_wrong,38059,False,what type of trashcan is it?,brute,brute,yellow,yellow,1.0,0.0,0.0
+A_right_B_wrong,38062,False,how many days does the watch say?,8,8,6,6,1.0,0.0,0.0
+A_right_B_wrong,38081,False,what website is being visited on the screen on the left?,slashdot,hashdot,windows live,reddit,0.9,0.0,0.0
+A_right_B_wrong,38102,False,what number do you vote no on?,32,32,12,12,1.0,0.0,0.0
+A_right_B_wrong,38123,False,what does the sign say after command model?,service module,service module,module,module,1.0,0.3,0.3
+A_right_B_wrong,38133,False,who are the people supporting?,roberto santiago,roberto santiago,dosilva,Roberto Santiago,1.0,0.0,1.0
+A_right_B_wrong,38137,False,what should you press to unlock?,ctrl alt delete,ctrl + alt + delete,f12,F12,1.0,0.0,0.0
+A_right_B_wrong,38148,False,what school do these cheerleaders cheer for?,ohs,dhs,BHS,BHS,0.6,0.0,0.0
+A_right_B_wrong,38152,False,what brand of soap is shown in the soap box?,katari,katari,Kataro,Katar,1.0,0.0,1.0
+A_right_B_wrong,38203,False,how many channel number selections does this remote have?,12,12,10,10,1.0,0.0,0.0
+A_right_B_wrong,38293,False,what is on the orange sign on top of the monitor?,now playing h.264,now playing h.264,New Playing H.264,VIA AMOS-3001,1.0,0.0,0.0
+A_right_B_wrong,38296,False,what is the first name of the author?,karen,Karen,kane,Ralph,1.0,0.0,0.0
+A_right_B_wrong,38319,False,what way am i supposed to go?,detour,detour,left,left,0.9,0.0,0.0
+A_right_B_wrong,38348,False,what type of phone is shown on the right?,android,android,Samsung,Android,1.0,0.0,1.0
+A_right_B_wrong,38359,False,what is the highest volume written on the blender?,800,800,16 oz,16 oz,1.0,0.0,0.0
+A_right_B_wrong,38361,False,where is the body shop?,unanswerable,becker,recker auto body,BECKER AUTO BODY,0.6,0.0,0.0
+A_right_B_wrong,38371,False,what is the last word of the name of the tall building in the background on the left?,inn,inn,Austria,Austria,1.0,0.0,0.0
+A_right_B_wrong,38373,False,what brand of phone is this/?,microsoft,microsoft,nokia,nokia,1.0,0.0,0.0
+A_right_B_wrong,38461,True,what time is it on the phone in the middle?,14:44,14:44,10:35,10:35,0.9,0.0,0.0
+A_right_B_wrong,38484,False,what is the brand?,atomic,atomic,atomic pale ale,Atomic Pale Ale,1.0,0.0,0.0
+A_right_B_wrong,38527,False,what company made this backpack?,reebok,reebok,95,Reebok,1.0,0.0,1.0
+A_right_B_wrong,38553,False,what is written on this wall?,names,names,letters,megagame,1.0,0.0,0.0
+A_right_B_wrong,38601,False,what is the word on bottom right?,real,real,Body,Body,1.0,0.0,0.0
+A_right_B_wrong,38693,False,which ale has a red colored label on the tap?,big buff ale,big buff ale,Bitter Ale,Bitter Ale,1.0,0.0,0.0
+A_right_B_wrong,38724,True,what page number is on the left?,70,70,1,1,1.0,0.0,0.0
+A_right_B_wrong,38732,True,what is the name of the pub with the green banner?,paddy reillys,paddy reillys,The Green Man,Dadabao,1.0,0.0,0.0
+A_right_B_wrong,38748,False,what time is this clock displaying?,10:10,10:10,10:30,10:30,1.0,0.0,0.0
+A_right_B_wrong,38751,False,does it say swiss made under the number 6?,yes,yes,no,No,1.0,0.0,0.0
+A_right_B_wrong,38752,False,who is the maker of the watch?,samsung,samsung,Tissot,Tome Time,1.0,0.0,0.0
+A_right_B_wrong,38811,False,what is the last name on the front side?,dover,dover,Norfolkline.com,Norfolkline.com,1.0,0.0,0.0
+A_right_B_wrong,38818,False,what time does the phone display?,8:48 am,8:48 am,2:42 am,2:42 AM,1.0,0.0,0.0
+A_right_B_wrong,38868,False,what is the advert on the fence?,giant eagle,giant eagle,Pepsi,Pepsi,1.0,0.0,0.0
+A_right_B_wrong,38928,False,what does the tag say?,tabique pampango,tabique pampango,tabique pabayo,tabique pai pas 10,1.0,0.0,0.0
+A_right_B_wrong,38975,True,what is the license plate number on the bus?,m53 hod,m53 hod,43,W5340D,1.0,0.3,0.0
+A_right_B_wrong,39165,False,wwhat does the english word on the screen say?,struggle,Struggle,Fight,HuiLing TV,1.0,0.0,0.0
+A_right_B_wrong,39231,False,what book did the child receive for christmas?,unanswerable,my first,the book is not visible,mrs claus,1.0,0.0,0.0
+A_right_B_wrong,39268,False,who is on the billboard?,bronislaw komorowski,bronislaw komorowski,Bronisław Komorowski,Bronisław Komorowski,1.0,0.0,0.0
+A_right_B_wrong,39277,False,what does it say on the shirt of the man holding the bike?,c4,c4,I love SLO,I love SLO,1.0,0.0,0.0
+A_right_B_wrong,39302,False,what city is shown on the red ribbon behind the men?,lexington,lexington,washington dc,Washington,1.0,0.0,0.0
+A_right_B_wrong,39411,False,what letter is on his hat?,h,h,n,N,1.0,0.0,0.0
+A_right_B_wrong,39429,False,what are the first three letters of the left boxer's name?,moa,MOA,MOH,MOH,1.0,0.0,0.0
+A_right_B_wrong,39433,False,what number is the player on the left?,8,8,14,14,1.0,0.0,0.0
+A_right_B_wrong,39459,False,what is the name of the pager printed on it?,airtouch,airtouch,azteca,Aristocar,1.0,0.0,0.0
+A_right_B_wrong,39596,False,how many watts for this powersupply?,400,400,400W,400W,1.0,0.0,0.0
+B_wrong_C_right,35090,False,what letter is on the red hat?,t,p,texas,t,0.3,0.0,1.0
+B_wrong_C_right,35126,False,what store can you buy this from displayed on the top of the can?,seven & i,7 eleven,7 eleven,7-11,0.3,0.3,0.9
+B_wrong_C_right,35209,False,what word is in quotes?,rack,Rack,Back,Rack,1.0,0.0,1.0
+B_wrong_C_right,35425,False,what three big black letters are seen on the billboard?,spm,spm,CRLV,SPM,1.0,0.0,1.0
+B_wrong_C_right,35448,False,what in the future?,mac,back to,back,Mac,0.0,0.0,1.0
+B_wrong_C_right,35462,False,what is being advertised?,estrella galicia,beer,beer,Estrella Galicia,0.3,0.3,1.0
+B_wrong_C_right,35471,False,what time do the doors open?,8:00 pm,8:00 p.m.,8:00,8:00 PM,1.0,0.0,1.0
+B_wrong_C_right,35598,False,what is the brand of this toaster?,black & decker,black & decker,black+decker,Black & Decker,1.0,0.0,1.0
+B_wrong_C_right,35663,False,how many hours per day is this business open?,24,24,24 hours,24,1.0,0.0,1.0
+B_wrong_C_right,35665,False,what is the name associated with the film?,derek jarman,terry eagleton script,the tenny eagleion script,Wittgenstein,0.0,0.0,1.0
+B_wrong_C_right,36003,False,what is the quote highlighted in bold black letters?,think ahead,think ahead,Think ahead- Get Smith-Corona. the only portable with a jeweled main bearing today!,Think ahead-,1.0,0.0,1.0
+B_wrong_C_right,36017,False,what is printed on the cup?,microsoft,microsoft,nothing,Microsoft,1.0,0.0,1.0
+B_wrong_C_right,36223,False,what candy bar is in the door of the fridge?,kit kat,vital,m&m's,Kitkat,0.0,0.0,1.0
+B_wrong_C_right,36249,False,what time is displayed on the phone on the left?,15:28,15:28,15:26,15:28,1.0,0.0,1.0
+B_wrong_C_right,36297,False,who is the wwe superstar in the movie?,dylan hornswoggle postl,dylan hornswoggle postl,"Dylan ""Hornswoggle"" Postel",Dylan Hornswoggle Postl,1.0,0.0,1.0
+B_wrong_C_right,36384,False,what train is that?,pt,pt,tram,PT,1.0,0.0,1.0
+B_wrong_C_right,36510,False,what is name on the floor?,yao,yao,YAB,YAO,1.0,0.0,1.0
+B_wrong_C_right,36552,False,what kind of drink is this?,xibeca,beer,beer,Xibeca,0.0,0.0,1.0
+B_wrong_C_right,36787,False,i think 10:10?,yes,"Yes, it is 10:10.","Yes, it is 10:10.",Yes,0.0,0.0,1.0
+B_wrong_C_right,36826,False,what team are we rooting for?,storm chasers,storm chasers,chicago,Chasers,1.0,0.0,0.6
+B_wrong_C_right,37057,False,what does the boys shirt say?,luck boy club,luckboy club 58,LUCKY BOY CLUB 58,LUCKBOY CLUB 58,0.6,0.0,0.6
+B_wrong_C_right,37105,False,what are numbers on this remote?,1234567890,yes,0123456789,1234567890,0.0,0.3,0.6
+B_wrong_C_right,37299,False,is there a bridgestone sign up there?,yes,yes,no,Yes,1.0,0.0,1.0
+B_wrong_C_right,37449,False,what is the name of the book with a cellphone on the cover?,the backchannel,the backchannel,"The name of the book with a cellphone on the cover is ""The Cellphone"".",Backchannel,1.0,0.0,1.0
+B_wrong_C_right,37479,False,"what fine could you face if you don't declare fruit, plants or biosecurity risk goods?",$400,$400,$400 fine,$400,1.0,0.0,1.0
+B_wrong_C_right,37773,False,what war did he serve in?,vietnam,vietnam,Vietnam War,Vietnam,1.0,0.0,1.0
+B_wrong_C_right,37805,False,will you really drink that?,answering does not require reading text in the image,no,no,Yes,0.3,0.3,0.9
+B_wrong_C_right,38051,False,when does this air?,sundays at 10,sundays at 10,10,sundays at 10,1.0,0.0,1.0
+B_wrong_C_right,38133,False,who are the people supporting?,roberto santiago,roberto santiago,dosilva,Roberto Santiago,1.0,0.0,1.0
+B_wrong_C_right,38152,False,what brand of soap is shown in the soap box?,katari,katari,Kataro,Katar,1.0,0.0,1.0
+B_wrong_C_right,38348,False,what type of phone is shown on the right?,android,android,Samsung,Android,1.0,0.0,1.0
+B_wrong_C_right,38527,False,what company made this backpack?,reebok,reebok,95,Reebok,1.0,0.0,1.0
+B_wrong_C_right,38566,False,what kind of hat is the man wearing?,baseball cap,golf,golf,baseball cap,0.0,0.0,0.9
+C_worse_than_B,34695,False,what is the advertisement in the white board?,southern homes,southern homes,southern homes,648-home,1.0,1.0,0.0
+C_worse_than_B,34724,False,what word is on the left middle button?,off,off,OFF,MC,1.0,1.0,0.0
+C_worse_than_B,34794,False,what is written on the name tag of the woman to the left?,weganta,weganta,Weganta,Wegahta,1.0,1.0,0.9
+C_worse_than_B,34855,False,what brand is this whisky?,suntory,suntory,Suntory,Suntory Whisky,1.0,1.0,0.9
+C_worse_than_B,35045,False,what brand is depicted above the beatles logo??,ludwig,ludwig,ludwig,Liberty,1.0,1.0,0.0
+C_worse_than_B,35066,False,what time is displayed?,12:34 am,12:34 am,12:34 am,12:34,1.0,1.0,0.6
+C_worse_than_B,35112,False,when was this pic taken?,2012/02/19,2012/02/19 18:05,2012/02/19,2012/02/19 18:05,0.0,1.0,0.0
+C_worse_than_B,35116,False,what is the right word on the kids shirt?,formula,formula,Formula,Racing,1.0,1.0,0.0
+C_worse_than_B,35152,True,what's the name of the coffee machine in the back?,arno,arno,anno,no,1.0,0.3,0.0
+C_worse_than_B,35313,False,what flavor are these drinks?,tea,tea,unanswerable,fruit juice,0.9,0.6,0.0
+C_worse_than_B,35387,False,when was this bottled?,08/24/13,08/24/13,2013,2015,1.0,0.3,0.0
+C_worse_than_B,35517,False,what books are sold here?,"non fiction, african american, teen/young",books,"non-fiction, african american, teen/young",non-fiction,0.0,0.9,0.3
+C_worse_than_B,35627,False,what is the name of this beach?,los locos,Los Locos Beach,los locos,Los Locos Beach,0.9,1.0,0.9
+C_worse_than_B,35715,False,which way is it to the museum?,right,left,right,left,0.0,1.0,0.0
+C_worse_than_B,35750,False,what is the day of the week on the phone?,tuesday,tuesday,tuesday,tue,1.0,1.0,0.6
+C_worse_than_B,35874,False,what number is the player on the far right?,11,2,11,1,0.3,1.0,0.0
+C_worse_than_B,36056,False,which train is going to cercedilla?,via 2,via 2,via 2,2,1.0,1.0,0.6
+C_worse_than_B,36082,False,how many minutes are on the time clock?,20,20,20,20:00,1.0,1.0,0.6
+C_worse_than_B,36084,False,what type of fridays are advertised below the spinwheel?,alfresco,alfresco,al fresco,AURISCO FRIDAYS,1.0,0.3,0.0
+C_worse_than_B,36124,False,what is the first letter of the word below hwt?,p,p,p,H,1.0,1.0,0.0
+C_worse_than_B,36158,False,what is the name of this book?,problems of knowledge and freedom,problems of knowledge and freedom,problems of knowledge and freedom,On Changing the World,1.0,1.0,0.9
+C_worse_than_B,36246,True,whats the name of this book?,world-class recordings,lazar berman,world class recordings,Lazar Berman Chopin Liszt Kazhlaev,0.6,1.0,0.0
+C_worse_than_B,36256,False,how much does the mask cost?,34.99,34.99,34.99,3499,1.0,1.0,0.3
+C_worse_than_B,36644,False,how many ounces does the cup measure?,32,32,8,16,1.0,0.3,0.0
+C_worse_than_B,36883,False,what is the title of the book?,symphony no. 1,p.tchaikovsky symphony no 1,p. tchaikovsky symphony no 1,P.TCHAIKOVSKY,0.3,0.3,0.0
+C_worse_than_B,36889,False,what is the leftmost person mentioned at the bottom of the poster?,clifford evans,clifford evans,clifford evans,Clifford,1.0,1.0,0.0
+C_worse_than_B,36967,False,what kind of soul is mention on the bike?,rubber,rubber,rubber,rubber soul,1.0,1.0,0.0
+C_worse_than_B,36982,False,what season can be seen to the very left?,third,third,third,THIRD SEASON,1.0,1.0,0.0
+C_worse_than_B,37047,False,what kind of drink is in the image?,scotch whisky,whisky,Scotch Whisky,whisky,0.6,0.9,0.6
+C_worse_than_B,37096,False,what same 3 letters are on the right side of photo?,www,www,www,wwp,1.0,1.0,0.0
+C_worse_than_B,37117,False,what kind of alcohol is this drink?,whiskey,whiskey,whiskey,rye,1.0,1.0,0.0
+C_worse_than_B,37201,False,what is labeled on the track?,eisenbahnbrucke,eisenbahnbrucke,EISENBAHNBRUCKE,EISENBAHNBRÜCKE,1.0,1.0,0.0
+C_worse_than_B,37358,False,what is what large letter on the cover of the book?,m,work,work,W,0.3,0.3,0.0
+C_worse_than_B,37435,False,whose name is shown?,bahama breeze,feliz navidad,bahama breeze,Bahama,0.3,1.0,0.0
+C_worse_than_B,37473,False,what state is the player in the red shirt from?,arkansas,kansas,Arkansas,kansas,0.9,1.0,0.9
+C_worse_than_B,37818,False,what is one of the letters on the woman's jersey?,e,a,E,S,0.0,1.0,0.6
+C_worse_than_B,37909,False,whats the advert about?,heinz 57 sauce,Heinz 57 Sauce,Heinz 57 Sauce,saucy tricks,1.0,1.0,0.0
+C_worse_than_B,38225,False,what brand of tea is this?,nerada,nerada,nerada,Nerada Organics,1.0,1.0,0.0
+C_worse_than_B,38226,False,what is on one of the banners?,boliden,bolide,Boliden,BOLIDE,0.0,1.0,0.0
+C_worse_than_B,38238,False,how is this music labeled?,good stuff,good stuff,good stuff,good,1.0,1.0,0.0
+C_worse_than_B,38446,False,what is the name of this product?,kaiju for grown ups,kaiju for grown ups,kaiju for grown ups,タンキザー,1.0,1.0,0.0
+C_worse_than_B,38455,False,what is picture?,answering does not require reading text in the image,elvis monroe thomas nicholas band,sign,The Voice Room,0.0,0.9,0.0
+C_worse_than_B,38755,False,what is the price of the phone?,"1,499","1,499","1,499","MYR 1,499",1.0,1.0,0.3
+C_worse_than_B,38779,False,what does it say on the top left of the sign?,operation campus,operation campus,Operation Campus,OPÉRATION,1.0,1.0,0.0
+C_worse_than_B,38975,True,what is the license plate number on the bus?,m53 hod,m53 hod,43,W5340D,1.0,0.3,0.0
+C_worse_than_B,38982,False,what is is written on the dad's shirt?,le moyne,le moynne college,le moyne,Le Moyne College 1946,0.0,0.9,0.0
+C_worse_than_B,39085,False,how many engines does the plane have?,4,4,4,2,1.0,1.0,0.0
+C_worse_than_B,39168,False,what is the name on the drink?,jet star imperial,jet star imperial,jet star imperial,Jet Star Imperial IPA,1.0,1.0,0.0
+C_worse_than_B,39192,False,what is written in red on the top of the pic?,now leaving,now leaving,NOW LEAVING,LEAVING,1.0,1.0,0.0

@@ -1,0 +1,9 @@
+{
+  "historical_initial_hash": "5b3da189a9dae37c104c519fc2b19de31b909ccd9f843899a56f20fc0a0c3c84",
+  "multi_initial_hash": "5b3da189a9dae37c104c519fc2b19de31b909ccd9f843899a56f20fc0a0c3c84",
+  "same_initialization": true,
+  "torch": "2.14.1+cu130",
+  "optimizer": "fresh AdamW",
+  "zero_output_initialization": true,
+  "psu_used": false
+}

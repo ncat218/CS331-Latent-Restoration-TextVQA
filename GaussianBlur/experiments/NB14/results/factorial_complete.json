@@ -1,0 +1,6 @@
+{
+  "run_hash": "53b84f0fe92836e53433203f92fbbc95fa36cb542112a0e4001a080415829e10",
+  "n_questions": 1000,
+  "n_predictions": 5000,
+  "token_parity": true
+}

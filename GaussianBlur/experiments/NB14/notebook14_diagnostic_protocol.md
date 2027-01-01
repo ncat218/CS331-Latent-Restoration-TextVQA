@@ -1,0 +1,11 @@
+# Notebook 14 diagnostic protocol (locked before GPU results)
+
+Historical 1,000-question radius-2 cohort; same fixed Qwen-grounded ROI, question, Qwen2.5-VL-3B, prompt and greedy decoding. Clean and blurred variants are generated from the same image and ROI box. Gaussian blur is applied to the full image before cropping. Clean variants are ORACLE diagnostics and not deployable inputs.
+
+Primary arms: O00 blurred global/blurred ROI; R1 blurred global/NB06-enhanced blurred ROI; O01 blurred global/clean ROI; O10 clean global/blurred ROI; O11 clean global/clean ROI. Four oracle arms have no Enhancer. R1 uses NB06 no-PSU step-300 checkpoint. All five arms use two image slots and identical ROI geometry; image-token counts must match per question. Clean and blur are processed by the actual frozen vision tower; no feature tensor is transplanted between different position maps.
+
+Primary contrasts: R1-O00, O01-O00, O10-O00, O11-O00, O01-R1, O01-O10, and interaction O11-O10-O01+O00. Use paired image-cluster bootstrap, 10,000 draws, seed 1414; report 95% CI. Practical relevance reference is 1 percentage point, chosen for this project. Accuracy uses TextVQA soft scoring. These comparisons are retrospective diagnostics, not independent confirmation. No checkpoint tuning on the cohort.
+
+Secondary, fixed before outcomes: 200 randomly selected QA from the locked cohort for clean/blur/enhanced ROI feature norms, cosine, relative L2, residual alignment and cap fraction; seed 1414. Per-question transition groups and raw-to-enhanced regression candidates use all 1,000 QA. The 200 historical OCR crops are a separate diagnostic cohort; OCR scores cannot be correlated per-question with TextVQA. TextOCR val coverage is audited by image ID. No candidate answer location is treated as verified without human review.
+
+Exclusion: a QA lacking its image or valid ROI geometry stops the core. A processor-grid or image-token mismatch stops the core. A missing or invalid checkpoint stops the core. Optional answer-region interventions, oracle ROI, transcript oracle and answer-relevant OCR require verified answer-region labels; skip otherwise. Do not infer equivalence from a CI crossing zero. Report all H1-H9 as supported, partially supported, unsupported by current evidence, inconclusive or not tested due to feasibility.

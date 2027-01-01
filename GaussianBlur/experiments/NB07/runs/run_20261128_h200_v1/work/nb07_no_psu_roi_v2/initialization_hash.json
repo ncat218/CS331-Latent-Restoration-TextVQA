@@ -1,0 +1,6 @@
+{
+  "reference_checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "enhancer_state_sha256_both_branches": "4f3f60efe5e4426cd04cac12a05cbf1cfb8543b1f54cdbecbbf2e340c4a18952",
+  "matched": true,
+  "optimizer_policy": "reset independently for both branches"
+}

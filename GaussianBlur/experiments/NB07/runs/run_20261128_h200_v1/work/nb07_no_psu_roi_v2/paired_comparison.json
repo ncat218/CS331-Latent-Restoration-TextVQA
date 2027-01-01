@@ -1,0 +1,77 @@
+{
+  "reference_minus_baseline": {
+    "n_questions": 1000,
+    "n_images": 1000,
+    "accuracy_a": 0.6802999999999999,
+    "accuracy_b": 0.6927000000000001,
+    "delta_b_minus_a": 0.0124,
+    "ci95": [
+      0.0008000000000000007,
+      0.0245
+    ],
+    "improved": 35,
+    "worsened": 21,
+    "unchanged": 944,
+    "changed_answers": 286
+  },
+  "ocr_only_minus_reference": {
+    "n_questions": 1000,
+    "n_images": 1000,
+    "accuracy_a": 0.6927000000000001,
+    "accuracy_b": 0.6872,
+    "delta_b_minus_a": -0.0055,
+    "ci95": [
+      -0.012799999999999999,
+      0.0012000000000000001
+    ],
+    "improved": 5,
+    "worsened": 13,
+    "unchanged": 982,
+    "changed_answers": 73
+  },
+  "joint_minus_ocr_only": {
+    "n_questions": 1000,
+    "n_images": 1000,
+    "accuracy_a": 0.6872,
+    "accuracy_b": 0.6868000000000001,
+    "delta_b_minus_a": -0.0003999999999999995,
+    "ci95": [
+      -0.013802499999999999,
+      0.013099999999999997
+    ],
+    "improved": 41,
+    "worsened": 33,
+    "unchanged": 926,
+    "changed_answers": 368
+  },
+  "joint_minus_reference": {
+    "n_questions": 1000,
+    "n_images": 1000,
+    "accuracy_a": 0.6927000000000001,
+    "accuracy_b": 0.6868000000000001,
+    "delta_b_minus_a": -0.005900000000000001,
+    "ci95": [
+      -0.02,
+      0.00850250000000001
+    ],
+    "improved": 41,
+    "worsened": 41,
+    "unchanged": 918,
+    "changed_answers": 413
+  },
+  "joint_minus_baseline": {
+    "n_questions": 1000,
+    "n_images": 1000,
+    "accuracy_a": 0.6802999999999999,
+    "accuracy_b": 0.6868000000000001,
+    "delta_b_minus_a": 0.0065,
+    "ci95": [
+      -0.009202499999999999,
+      0.0227
+    ],
+    "improved": 61,
+    "worsened": 47,
+    "unchanged": 892,
+    "changed_answers": 603
+  }
+}

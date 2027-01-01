@@ -1,0 +1,16 @@
+{
+  "run_hash": "50a8a8f1a18081c1eb565eae3aea41f2778de03256be44db8cb231758ad4b565",
+  "checkpoint_shas": {
+    "baseline": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+    "film": "ce6323af803cd0ad9b7980799dd017d69bd2b36758dcdc050e8915b49f1e7ea9",
+    "control": "491d01b75b519b7b489b748b36c538a334e3d2fbbcfb6caeda64deda1670adc2"
+  },
+  "evaluation_manifest_sha256": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+  "recognition_selection_sha256": "b60b55b66811df9dd69670b0b9739d76b6a5b182f6a28a97c74f10991788c37e",
+  "radius": 2.0,
+  "arms": [
+    "baseline",
+    "film",
+    "control"
+  ]
+}

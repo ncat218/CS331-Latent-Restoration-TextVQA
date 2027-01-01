@@ -1,0 +1,8 @@
+{
+  "checkpoint_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "eval_manifest_sha256": "962b80e3d15109ad44ed862f5ab48ab1064fb564762c6b24b5c3fd221ae8be23",
+  "source_qwen_sha256": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+  "source_metrics_sha256": "b2a8870ddd1f0114cc257e41d8b6dd8d55b764674389910b62d703bdc4c5e517",
+  "tuan_lr4_source_sha256": "7948f7c5ea344f893b3f762fd033966f6b6d306bb8a77857159f1adba511e4d8",
+  "generation": "greedy NB06 config; global plus ROI for all four arms"
+}

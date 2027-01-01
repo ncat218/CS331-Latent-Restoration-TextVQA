@@ -1,0 +1,1 @@
+{"epochs": 2, "eval_images": 2195, "eval_questions": 3473, "persistent_feature_cache": false, "split_disjoint": true, "storage_estimate": "JSON predictions + small checkpoints, approximately <2 GB; not user quota measurement", "train_images": 19758, "train_questions": 31129, "updates_per_train_arm": 15565, "visits_per_train_arm": 62258}

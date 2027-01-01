@@ -1,0 +1,428 @@
+{
+  "seed": 20261228,
+  "manifest_sha256": "04e2e6500a7dae826377bcb1a4797cd08981a1fe13a6a50dc4322ae0dce1bfb0",
+  "warmup": [
+    {
+      "question_id": 39509,
+      "image_id": "df1c84eb74c79d38"
+    },
+    {
+      "question_id": 36616,
+      "image_id": "01ac4614e02a4967"
+    },
+    {
+      "question_id": 35624,
+      "image_id": "d3637f148c5612e4"
+    },
+    {
+      "question_id": 39071,
+      "image_id": "c38407369b19347a"
+    },
+    {
+      "question_id": 36831,
+      "image_id": "88f4ce44737175a4"
+    }
+  ],
+  "measured": [
+    {
+      "question_id": 35523,
+      "image_id": "f34b8601eb875a8d"
+    },
+    {
+      "question_id": 38859,
+      "image_id": "ecb64a19c7398c8e"
+    },
+    {
+      "question_id": 38398,
+      "image_id": "79f1aaf31c7521d9"
+    },
+    {
+      "question_id": 34954,
+      "image_id": "0d510e343e205774"
+    },
+    {
+      "question_id": 36106,
+      "image_id": "34f3a01640f75937"
+    },
+    {
+      "question_id": 38902,
+      "image_id": "228740bb400b0b85"
+    },
+    {
+      "question_id": 38841,
+      "image_id": "87a130cc71375751"
+    },
+    {
+      "question_id": 36995,
+      "image_id": "7a4e8a539464ccfd"
+    },
+    {
+      "question_id": 36327,
+      "image_id": "1585cc71c6867751"
+    },
+    {
+      "question_id": 39226,
+      "image_id": "5c151f5755ae6181"
+    },
+    {
+      "question_id": 37893,
+      "image_id": "5f986e4c8c8bd485"
+    },
+    {
+      "question_id": 36801,
+      "image_id": "10165e8bac12b804"
+    },
+    {
+      "question_id": 36142,
+      "image_id": "9bc104f99bf3d018"
+    },
+    {
+      "question_id": 37284,
+      "image_id": "981633c755384f58"
+    },
+    {
+      "question_id": 35646,
+      "image_id": "e1ad82ad7b00d0dc"
+    },
+    {
+      "question_id": 39004,
+      "image_id": "798f2e25703a6816"
+    },
+    {
+      "question_id": 35650,
+      "image_id": "3cef7233584d4608"
+    },
+    {
+      "question_id": 38372,
+      "image_id": "f1b4532de184af7e"
+    },
+    {
+      "question_id": 35946,
+      "image_id": "72c8a486a220571c"
+    },
+    {
+      "question_id": 38020,
+      "image_id": "dd4c98590502ed2a"
+    },
+    {
+      "question_id": 37166,
+      "image_id": "acc2a6c28a356b86"
+    },
+    {
+      "question_id": 35282,
+      "image_id": "0396372a872294c2"
+    },
+    {
+      "question_id": 38781,
+      "image_id": "5219e8fbb20ebd73"
+    },
+    {
+      "question_id": 37496,
+      "image_id": "2f39a8f0171a2e82"
+    },
+    {
+      "question_id": 37535,
+      "image_id": "f8e2e89dc859eb82"
+    },
+    {
+      "question_id": 34764,
+      "image_id": "50be703594e44150"
+    },
+    {
+      "question_id": 38014,
+      "image_id": "b11e8b1bde9bca77"
+    },
+    {
+      "question_id": 36043,
+      "image_id": "0112d7f151517f35"
+    },
+    {
+      "question_id": 39190,
+      "image_id": "0031bff54b02c9c1"
+    },
+    {
+      "question_id": 36814,
+      "image_id": "758dbc8a0749404b"
+    },
+    {
+      "question_id": 39543,
+      "image_id": "50097e65657c7429"
+    },
+    {
+      "question_id": 35476,
+      "image_id": "fb8def9936391f5c"
+    },
+    {
+      "question_id": 36325,
+      "image_id": "6638a8c113349664"
+    },
+    {
+      "question_id": 36400,
+      "image_id": "c2d8f29a82ec36a3"
+    },
+    {
+      "question_id": 37709,
+      "image_id": "13518248e1e47d2f"
+    },
+    {
+      "question_id": 39099,
+      "image_id": "cd75fd55f7a10830"
+    },
+    {
+      "question_id": 36785,
+      "image_id": "27cd3c07c0c5ff46"
+    },
+    {
+      "question_id": 35641,
+      "image_id": "857cae473e0914e7"
+    },
+    {
+      "question_id": 36368,
+      "image_id": "23aa67fffa5930eb"
+    },
+    {
+      "question_id": 36097,
+      "image_id": "f335846dbb1da743"
+    },
+    {
+      "question_id": 37834,
+      "image_id": "6c15613d6e9ace28"
+    },
+    {
+      "question_id": 34924,
+      "image_id": "d5ccd36c19120929"
+    },
+    {
+      "question_id": 34838,
+      "image_id": "0058241de1f2e430"
+    },
+    {
+      "question_id": 39011,
+      "image_id": "4758c2f7b824af09"
+    },
+    {
+      "question_id": 37244,
+      "image_id": "86856a39764d24ee"
+    },
+    {
+      "question_id": 36167,
+      "image_id": "4bd90299af40d46d"
+    },
+    {
+      "question_id": 39174,
+      "image_id": "dd22182e290287b2"
+    },
+    {
+      "question_id": 38005,
+      "image_id": "5a5f20395afd189b"
+    },
+    {
+      "question_id": 39569,
+      "image_id": "1ace6efb1e3dd50f"
+    },
+    {
+      "question_id": 36140,
+      "image_id": "a6d7668cf8a57563"
+    },
+    {
+      "question_id": 34904,
+      "image_id": "c3e59f3c4c59ed09"
+    },
+    {
+      "question_id": 36193,
+      "image_id": "053776773c24ca6a"
+    },
+    {
+      "question_id": 35992,
+      "image_id": "020a30ada37ca2d4"
+    },
+    {
+      "question_id": 37242,
+      "image_id": "6ca0ac1f6ecf957d"
+    },
+    {
+      "question_id": 38853,
+      "image_id": "4a7efa965795668e"
+    },
+    {
+      "question_id": 35733,
+      "image_id": "c188032115a0ba1e"
+    },
+    {
+      "question_id": 38954,
+      "image_id": "00915dbaa395904c"
+    },
+    {
+      "question_id": 38154,
+      "image_id": "3e76010859982118"
+    },
+    {
+      "question_id": 35191,
+      "image_id": "099edb8b52a7adbd"
+    },
+    {
+      "question_id": 36560,
+      "image_id": "62388cf504d0a9f7"
+    },
+    {
+      "question_id": 37375,
+      "image_id": "47db25b2e161f784"
+    },
+    {
+      "question_id": 38273,
+      "image_id": "1c8548a47060eaf7"
+    },
+    {
+      "question_id": 37953,
+      "image_id": "956871ce5512396b"
+    },
+    {
+      "question_id": 35359,
+      "image_id": "3b9b02bcd3f99c1a"
+    },
+    {
+      "question_id": 39132,
+      "image_id": "42060484e0970279"
+    },
+    {
+      "question_id": 37252,
+      "image_id": "a19398891ccbd859"
+    },
+    {
+      "question_id": 36496,
+      "image_id": "4e777bab829117de"
+    },
+    {
+      "question_id": 35743,
+      "image_id": "f985b7d836206302"
+    },
+    {
+      "question_id": 38032,
+      "image_id": "9655a546f63dd653"
+    },
+    {
+      "question_id": 34879,
+      "image_id": "11afa3b96187cd36"
+    },
+    {
+      "question_id": 37667,
+      "image_id": "8cf28803cc5df381"
+    },
+    {
+      "question_id": 36914,
+      "image_id": "bbbf087a3b1e2951"
+    },
+    {
+      "question_id": 35535,
+      "image_id": "239ad3ea05915adc"
+    },
+    {
+      "question_id": 36346,
+      "image_id": "abc2cd9469f6795b"
+    },
+    {
+      "question_id": 39091,
+      "image_id": "0cf6d2c75944bfe7"
+    },
+    {
+      "question_id": 39017,
+      "image_id": "3bd571796c589e2b"
+    },
+    {
+      "question_id": 36034,
+      "image_id": "77c09a3f0f652889"
+    },
+    {
+      "question_id": 36774,
+      "image_id": "6e18b90ea71b6c3f"
+    },
+    {
+      "question_id": 38355,
+      "image_id": "1c61d149b0916c55"
+    },
+    {
+      "question_id": 37782,
+      "image_id": "3b653f4246fa874f"
+    },
+    {
+      "question_id": 37905,
+      "image_id": "01c4f4a2bb5bae43"
+    },
+    {
+      "question_id": 37152,
+      "image_id": "a20e42f07882a622"
+    },
+    {
+      "question_id": 39592,
+      "image_id": "cead6e8729c7f9bc"
+    },
+    {
+      "question_id": 37072,
+      "image_id": "f548c875258111b7"
+    },
+    {
+      "question_id": 37387,
+      "image_id": "e49f2bbeb3661824"
+    },
+    {
+      "question_id": 37503,
+      "image_id": "f69af751d50337e9"
+    },
+    {
+      "question_id": 34714,
+      "image_id": "981e06b58e3babde"
+    },
+    {
+      "question_id": 37807,
+      "image_id": "c9cf598ae4453a95"
+    },
+    {
+      "question_id": 35795,
+      "image_id": "da0b3724106ec078"
+    },
+    {
+      "question_id": 36279,
+      "image_id": "aab582e28551b4ae"
+    },
+    {
+      "question_id": 36911,
+      "image_id": "dfe0949a435a65e6"
+    },
+    {
+      "question_id": 38574,
+      "image_id": "eb695bea8f3d1b30"
+    },
+    {
+      "question_id": 37513,
+      "image_id": "6652d4ccc348f012"
+    },
+    {
+      "question_id": 38304,
+      "image_id": "01600cb466dbff4d"
+    },
+    {
+      "question_id": 34702,
+      "image_id": "9dbf0225475ea1ae"
+    },
+    {
+      "question_id": 36881,
+      "image_id": "8cf5bb178a625922"
+    },
+    {
+      "question_id": 37768,
+      "image_id": "5a1a0977378650c4"
+    },
+    {
+      "question_id": 36538,
+      "image_id": "281b45bb46be691b"
+    },
+    {
+      "question_id": 38262,
+      "image_id": "2a6eca7d84ebdbdc"
+    },
+    {
+      "question_id": 35205,
+      "image_id": "082f5ae635a90152"
+    }
+  ]
+}

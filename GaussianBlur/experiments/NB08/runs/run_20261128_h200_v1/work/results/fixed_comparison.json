@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "full": {
+      "step": 800,
+      "checkpoint_sha256": "6db74c0039d1d4e77098a3afefaa1938926a3118d1cae02b39c19967549ab508"
+    },
+    "single_level": {
+      "step": 800,
+      "checkpoint_sha256": "3493a3e33d4eb26415e672a92cd28d45d1ac6ddcac2bee8c65b6ced4a1d03bae"
+    },
+    "no_spatial": {
+      "step": 800,
+      "checkpoint_sha256": "fbe795ec513c4a3e4a1653775d32e6d11aa2f04098ea4ff7057b9a5c17646bd7"
+    }
+  },
+  "comparisons": {
+    "full_minus_raw": {
+      "textvqa": {
+        "n_questions": 1000,
+        "n_images": 1000,
+        "accuracy_a": 0.6802,
+        "accuracy_b": 0.6908,
+        "delta_b_minus_a": 0.0106,
+        "ci95": [
+          -0.002702499999999999,
+          0.023899999999999998
+        ],
+        "improved": 41,
+        "worsened": 29,
+        "unchanged": 930,
+        "changed_answers": 315
+      },
+      "recognition_capped_cer": {
+        "diff": -0.04711964880629642,
+        "lo": -0.080404495613941,
+        "hi": -0.015907550674553617,
+        "n_crops": 200,
+        "n_boot": 4000
+      }
+    },
+    "single_level_minus_raw": {
+      "textvqa": {
+        "n_questions": 1000,
+        "n_images": 1000,
+        "accuracy_a": 0.6802,
+        "accuracy_b": 0.6906,
+        "delta_b_minus_a": 0.010399999999999998,
+        "ci95": [
+          -0.0010999999999999998,
+          0.0224
+        ],
+        "improved": 35,
+        "worsened": 23,
+        "unchanged": 942,
+        "changed_answers": 267
+      },
+      "recognition_capped_cer": {
+        "diff": -0.040786817548198455,
+        "lo": -0.07064298637529669,
+        "hi": -0.011987465519669898,
+        "n_crops": 200,
+        "n_boot": 4000
+      }
+    },
+    "no_spatial_minus_raw": {
+      "textvqa": {
+        "n_questions": 1000,
+        "n_images": 1000,
+        "accuracy_a": 0.6802,
+        "accuracy_b": 0.6907000000000001,
+        "delta_b_minus_a": 0.0105,
+        "ci95": [
+          -0.0019024999999999995,
+          0.023100000000000002
+        ],
+        "improved": 37,
+        "worsened": 25,
+        "unchanged": 938,
+        "changed_answers": 293
+      },
+      "recognition_capped_cer": {
+        "diff": -0.04720684746828386,
+        "lo": -0.07971868473957767,
+        "hi": -0.015981116221798337,
+        "n_crops": 200,
+        "n_boot": 4000
+      }
+    },
+    "full_minus_single_level": {
+      "textvqa": {
+        "n_questions": 1000,
+        "n_images": 1000,
+        "accuracy_a": 0.6906,
+        "accuracy_b": 0.6908,
+        "delta_b_minus_a": 0.00019999999999999974,
+        "ci95": [
+          -0.007702499999999999,
+          0.008199999999999999
+        ],
+        "improved": 11,
+        "worsened": 11,
+        "unchanged": 978,
+        "changed_answers": 86
+      },
+      "recognition_capped_cer": {
+        "diff": -0.006332831258097959,
+        "lo": -0.023092481573663767,
+        "hi": 0.00963034579429362,
+        "n_crops": 200,
+        "n_boot": 4000
+      }
+    },
+    "full_minus_no_spatial": {
+      "textvqa": {
+        "n_questions": 1000,
+        "n_images": 1000,
+        "accuracy_a": 0.6907000000000001,
+        "accuracy_b": 0.6908,
+        "delta_b_minus_a": 0.0001000000000000002,
+        "ci95": [
+          -0.0064,
+          0.0065
+        ],
+        "improved": 9,
+        "worsened": 9,
+        "unchanged": 982,
+        "changed_answers": 58
+      },
+      "recognition_capped_cer": {
+        "diff": 8.71986619874443e-05,
+        "lo": -0.006958774648145866,
+        "hi": 0.006807135466936228,
+        "n_crops": 200,
+        "n_boot": 4000
+      }
+    },
+    "single_level_minus_no_spatial": {
+      "textvqa": {
+        "n_questions": 1000,
+        "n_images": 1000,
+        "accuracy_a": 0.6907000000000001,
+        "accuracy_b": 0.6906,
+        "delta_b_minus_a": -9.999999999999964e-05,
+        "ci95": [
+          -0.0067,
+          0.0064
+        ],
+        "improved": 10,
+        "worsened": 10,
+        "unchanged": 980,
+        "changed_answers": 72
+      },
+      "recognition_capped_cer": {
+        "diff": 0.0064200299200854035,
+        "lo": -0.007691589707802342,
+        "hi": 0.02227333880362625,
+        "n_crops": 200,
+        "n_boot": 4000
+      }
+    }
+  }
+}

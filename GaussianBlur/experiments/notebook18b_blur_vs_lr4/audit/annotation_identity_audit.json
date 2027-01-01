@@ -1,0 +1,12 @@
+{
+  "matched_train_manifest.jsonl": {
+    "rows": 6400,
+    "annotation_ids": 6400,
+    "images": 6400
+  },
+  "matched_dev_manifest.jsonl": {
+    "rows": 150,
+    "annotation_ids": 150,
+    "images": 150
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "weights": {
+    "lambda_binary": 0.0017068576307120412,
+    "lambda_glyph": 0.0013811850258539857
+  },
+  "strategy": "median shared-trunk gradient norm, weighted aux ~25% CE after disposable two-step CE warm-up",
+  "rows": {
+    "b": [
+      {
+        "sample_key": "3f3229f311da8e76|0|0",
+        "ce_grad_norm": 0.03144360610001645,
+        "aux_grad_norm": 1.94649982368078,
+        "ce": 0.6633245348930359,
+        "aux": 0.6944134831428528,
+        "target_info": {
+          "matched_polygons": 2,
+          "positive_cells": 53,
+          "weak_negative_cells": 235,
+          "foreground_fraction": 0.12404683977365494,
+          "target_kind": "word_polygon_coverage"
+        }
+      },
+      {
+        "sample_key": "b6848123e2b4b156|6|0",
+        "ce_grad_norm": 0.013901261895147187,
+        "aux_grad_norm": 3.6953820066317906,
+        "ce": 2.422542095184326,
+        "aux": 0.6544925570487976,
+        "target_info": {
+          "matched_polygons": 2,
+          "positive_cells": 137,
+          "weak_negative_cells": 129,
+          "foreground_fraction": 0.4360460042953491,
+          "target_kind": "word_polygon_coverage"
+        }
+      },
+      {
+        "sample_key": "c43b1d230f35fc32|47|0",
+        "ce_grad_norm": 0.02216258251633709,
+        "aux_grad_norm": 0.8369930475874922,
+        "ce": 5.233283042907715,
+        "aux": 0.703381359577179,
+        "target_info": {
+          "matched_polygons": 3,
+          "positive_cells": 95,
+          "weak_negative_cells": 185,
+          "foreground_fraction": 0.20651260018348694,
+          "target_kind": "word_polygon_coverage"
+        }
+      },
+      {
+        "sample_key": "9de3c99bb7aed570|14|0",
+        "ce_grad_norm": 0.018496795322063508,
+        "aux_grad_norm": 2.5334428542743344,
+        "ce": 3.253544330596924,
+        "aux": 0.6293498873710632,
+        "target_info": {
+          "matched_polygons": 2,
+          "positive_cells": 103,
+          "weak_negative_cells": 182,
+          "foreground_fraction": 0.30251115560531616,
+          "target_kind": "word_polygon_coverage"
+        }
+      },
+      {
+        "sample_key": "77bc3ecd9328a3b5|6|0",
+        "ce_grad_norm": 0.048061988084025065,
+        "aux_grad_norm": 4.231168911741419,
+        "ce": 0.9256907105445862,
+        "aux": 0.6429739594459534,
+        "target_info": {
+          "matched_polygons": 1,
+          "positive_cells": 143,
+          "weak_negative_cells": 137,
+          "foreground_fraction": 0.44866943359375,
+          "target_kind": "word_polygon_coverage"
+        }
+      },
+      {
+        "sample_key": "dd9756fc068e6f05|1|0",
+        "ce_grad_norm": 0.02032066130413748,
+        "aux_grad_norm": 1.9326233037129705,
+        "ce": 5.614604949951172,
+        "aux": 0.694779634475708,
+        "target_info": {
+          "matched_polygons": 2,
+          "positive_cells": 69,
+          "weak_negative_cells": 216,
+          "foreground_fraction": 0.15046440064907074,
+          "target_kind": "word_polygon_coverage"
+        }
+      },
+      {
+        "sample_key": "b5f574d5d71b6b71|14|0",
+        "ce_grad_norm": 0.03049532028998589,
+        "aux_grad_norm": 3.6889923178307997,
+        "ce": 0.6032600402832031,
+        "aux": 0.6657304763793945,
+        "target_info": {
+          "matched_polygons": 1,
+          "positive_cells": 184,
+          "weak_negative_cells": 77,
+          "foreground_fraction": 0.5631132125854492,
+          "target_kind": "word_polygon_coverage"
+        }
+      },
+      {
+        "sample_key": "bca85c1b4cd4746b|5|0",
+        "ce_grad_norm": 0.012207190712010577,
+        "aux_grad_norm": 3.7863099601322396,
+        "ce": 0.30441564321517944,
+        "aux": 0.6573695540428162,
+        "target_info": {
+          "matched_polygons": 1,
+          "positive_cells": 147,
+          "weak_negative_cells": 143,
+          "foreground_fraction": 0.4339689016342163,
+          "target_kind": "word_polygon_coverage"
+        }
+      }
+    ],
+    "e": [
+      {
+        "sample_key": "3f3229f311da8e76|0|0",
+        "ce_grad_norm": 0.03144360610001645,
+        "aux_grad_norm": 3.7153931586199893,
+        "ce": 0.6633245348930359,
+        "aux": 4.600583076477051,
+        "target_info": {
+          "supported_words": 2,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            1574,
+            1877
+          ],
+          "collision_cells": 0,
+          "valid_cells": 177,
+          "foreground_mass": 14.19607925415039,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      },
+      {
+        "sample_key": "b6848123e2b4b156|6|0",
+        "ce_grad_norm": 0.013901261895147187,
+        "aux_grad_norm": 3.441248757258304,
+        "ce": 2.422542095184326,
+        "aux": 4.601469039916992,
+        "target_info": {
+          "supported_words": 2,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            4310,
+            13592
+          ],
+          "collision_cells": 0,
+          "valid_cells": 517,
+          "foreground_mass": 85.686279296875,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      },
+      {
+        "sample_key": "c43b1d230f35fc32|47|0",
+        "ce_grad_norm": 0.02216258251633709,
+        "aux_grad_norm": 4.090141326492844,
+        "ce": 5.233283042907715,
+        "aux": 4.638816833496094,
+        "target_info": {
+          "supported_words": 3,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            5188,
+            3144,
+            4145
+          ],
+          "collision_cells": 0,
+          "valid_cells": 301,
+          "foreground_mass": 55.133331298828125,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      },
+      {
+        "sample_key": "9de3c99bb7aed570|14|0",
+        "ce_grad_norm": 0.018496795322063508,
+        "aux_grad_norm": 3.5241802842150047,
+        "ce": 3.253544330596924,
+        "aux": 4.615327835083008,
+        "target_info": {
+          "supported_words": 2,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            9708,
+            209
+          ],
+          "collision_cells": 0,
+          "valid_cells": 382,
+          "foreground_mass": 48.02745056152344,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      },
+      {
+        "sample_key": "77bc3ecd9328a3b5|6|0",
+        "ce_grad_norm": 0.048061988084025065,
+        "aux_grad_norm": 3.755577640189368,
+        "ce": 0.9256907105445862,
+        "aux": 4.607806205749512,
+        "target_info": {
+          "supported_words": 1,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            21202
+          ],
+          "collision_cells": 0,
+          "valid_cells": 527,
+          "foreground_mass": 101.55686950683594,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      },
+      {
+        "sample_key": "dd9756fc068e6f05|1|0",
+        "ce_grad_norm": 0.02032066130413748,
+        "aux_grad_norm": 4.212772445901301,
+        "ce": 5.614604949951172,
+        "aux": 4.596723556518555,
+        "target_info": {
+          "supported_words": 2,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            1191,
+            265
+          ],
+          "collision_cells": 0,
+          "valid_cells": 218,
+          "foreground_mass": 5.960784912109375,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      },
+      {
+        "sample_key": "b5f574d5d71b6b71|14|0",
+        "ce_grad_norm": 0.03049532028998589,
+        "aux_grad_norm": 4.043217822334991,
+        "ce": 0.6032600402832031,
+        "aux": 4.598701000213623,
+        "target_info": {
+          "supported_words": 1,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            21995
+          ],
+          "collision_cells": 0,
+          "valid_cells": 639,
+          "foreground_mass": 103.98431396484375,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      },
+      {
+        "sample_key": "bca85c1b4cd4746b|5|0",
+        "ce_grad_norm": 0.012207190712010577,
+        "aux_grad_norm": 3.934058980763572,
+        "ce": 0.30441564321517944,
+        "aux": 4.601506233215332,
+        "target_info": {
+          "supported_words": 1,
+          "unsupported": {},
+          "visible_pixels_per_word": [
+            19106
+          ],
+          "collision_cells": 0,
+          "valid_cells": 541,
+          "foreground_mass": 89.89411926269531,
+          "target_kind": "synthetic_spatial_canonical_glyph"
+        }
+      }
+    ]
+  }
+}

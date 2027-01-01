@@ -1,0 +1,1057 @@
+{
+  "strategy": "G2 deterministic reading-order canonical sequence, no original ROI spatial alignment",
+  "n_samples": 80,
+  "overflow_rate": 0.2375,
+  "median_rendered_words": 2.0,
+  "median_foreground_pixels": 217.0,
+  "unsupported_characters": {
+    "\u201c": 1,
+    "\u00f3": 1,
+    "\u00d3": 1,
+    "\u0112": 1,
+    "\u00da": 1
+  },
+  "rows": [
+    {
+      "index": 0,
+      "sample_key": "010cdb580b439adb|19|0",
+      "grid": [
+        16,
+        17
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 273,
+      "font_size": 12
+    },
+    {
+      "index": 1,
+      "sample_key": "355845365c6eee85|2|0",
+      "grid": [
+        17,
+        16
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 79,
+      "font_size": 12
+    },
+    {
+      "index": 2,
+      "sample_key": "3f3229f311da8e76|0|0",
+      "grid": [
+        12,
+        24
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 1,
+      "n_overflow_words": 1,
+      "foreground_pixels": 194,
+      "font_size": 12
+    },
+    {
+      "index": 3,
+      "sample_key": "b6848123e2b4b156|6|0",
+      "grid": [
+        19,
+        14
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 218,
+      "font_size": 12
+    },
+    {
+      "index": 4,
+      "sample_key": "c43b1d230f35fc32|47|0",
+      "grid": [
+        10,
+        28
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 201,
+      "font_size": 6
+    },
+    {
+      "index": 5,
+      "sample_key": "9de3c99bb7aed570|14|0",
+      "grid": [
+        15,
+        19
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 247,
+      "font_size": 12
+    },
+    {
+      "index": 6,
+      "sample_key": "77bc3ecd9328a3b5|6|0",
+      "grid": [
+        10,
+        28
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 220,
+      "font_size": 12
+    },
+    {
+      "index": 7,
+      "sample_key": "dd9756fc068e6f05|1|0",
+      "grid": [
+        19,
+        15
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 249,
+      "font_size": 12
+    },
+    {
+      "index": 8,
+      "sample_key": "b5f574d5d71b6b71|14|0",
+      "grid": [
+        9,
+        29
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 236,
+      "font_size": 12
+    },
+    {
+      "index": 9,
+      "sample_key": "bca85c1b4cd4746b|5|0",
+      "grid": [
+        10,
+        29
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 0,
+      "n_overflow_words": 1,
+      "foreground_pixels": 0,
+      "font_size": 12
+    },
+    {
+      "index": 10,
+      "sample_key": "ca849f84e750c013|1|0",
+      "grid": [
+        15,
+        18
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 74,
+      "font_size": 12
+    },
+    {
+      "index": 11,
+      "sample_key": "e46e0580978e4d4c|1|0",
+      "grid": [
+        12,
+        23
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 0,
+      "n_overflow_words": 2,
+      "foreground_pixels": 0,
+      "font_size": 12
+    },
+    {
+      "index": 12,
+      "sample_key": "2a039f044c205dbd|15|0",
+      "grid": [
+        32,
+        9
+      ],
+      "n_supported_words": 6,
+      "n_rendered_words": 4,
+      "n_overflow_words": 2,
+      "foreground_pixels": 334,
+      "font_size": 10
+    },
+    {
+      "index": 13,
+      "sample_key": "ff15c554b17e9bc6|32|0",
+      "grid": [
+        7,
+        38
+      ],
+      "n_supported_words": 5,
+      "n_rendered_words": 5,
+      "n_overflow_words": 0,
+      "foreground_pixels": 102,
+      "font_size": 4
+    },
+    {
+      "index": 14,
+      "sample_key": "e9013d5ef7048fd0|32|0",
+      "grid": [
+        12,
+        23
+      ],
+      "n_supported_words": 5,
+      "n_rendered_words": 5,
+      "n_overflow_words": 0,
+      "foreground_pixels": 146,
+      "font_size": 4
+    },
+    {
+      "index": 15,
+      "sample_key": "bd7bb5caff6ab11c|68|0",
+      "grid": [
+        24,
+        12
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 212,
+      "font_size": 12
+    },
+    {
+      "index": 16,
+      "sample_key": "7448b6c43cf47fbe|31|0",
+      "grid": [
+        13,
+        21
+      ],
+      "n_supported_words": 8,
+      "n_rendered_words": 8,
+      "n_overflow_words": 0,
+      "foreground_pixels": 145,
+      "font_size": 4
+    },
+    {
+      "index": 17,
+      "sample_key": "04ae518ff420f0bc|3|0",
+      "grid": [
+        9,
+        31
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 149,
+      "font_size": 12
+    },
+    {
+      "index": 18,
+      "sample_key": "1af71f47c353cca1|11|0",
+      "grid": [
+        16,
+        17
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 56,
+      "font_size": 12
+    },
+    {
+      "index": 19,
+      "sample_key": "0e66e1e0b80fecc0|15|0",
+      "grid": [
+        9,
+        29
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 295,
+      "font_size": 6
+    },
+    {
+      "index": 20,
+      "sample_key": "f6f5a4430115ed10|4|0",
+      "grid": [
+        12,
+        22
+      ],
+      "n_supported_words": 4,
+      "n_rendered_words": 4,
+      "n_overflow_words": 0,
+      "foreground_pixels": 101,
+      "font_size": 6
+    },
+    {
+      "index": 21,
+      "sample_key": "00459f3bf70283d3|14|0",
+      "grid": [
+        20,
+        14
+      ],
+      "n_supported_words": 9,
+      "n_rendered_words": 9,
+      "n_overflow_words": 0,
+      "foreground_pixels": 355,
+      "font_size": 4
+    },
+    {
+      "index": 22,
+      "sample_key": "79911caf0396438c|27|0",
+      "grid": [
+        21,
+        13
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 2,
+      "n_overflow_words": 1,
+      "foreground_pixels": 223,
+      "font_size": 12
+    },
+    {
+      "index": 23,
+      "sample_key": "07de9c4d1012646f|24|0",
+      "grid": [
+        12,
+        23
+      ],
+      "n_supported_words": 6,
+      "n_rendered_words": 6,
+      "n_overflow_words": 0,
+      "foreground_pixels": 163,
+      "font_size": 4
+    },
+    {
+      "index": 24,
+      "sample_key": "1af77526b9b32837|4|0",
+      "grid": [
+        10,
+        28
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 165,
+      "font_size": 6
+    },
+    {
+      "index": 25,
+      "sample_key": "f1206155919a3b72|23|0",
+      "grid": [
+        7,
+        41
+      ],
+      "n_supported_words": 7,
+      "n_rendered_words": 7,
+      "n_overflow_words": 0,
+      "foreground_pixels": 236,
+      "font_size": 4
+    },
+    {
+      "index": 26,
+      "sample_key": "82d9cf9c816585a6|15|0",
+      "grid": [
+        21,
+        13
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 261,
+      "font_size": 12
+    },
+    {
+      "index": 27,
+      "sample_key": "4e3bf80906981ba8|15|0",
+      "grid": [
+        11,
+        25
+      ],
+      "n_supported_words": 24,
+      "n_rendered_words": 13,
+      "n_overflow_words": 11,
+      "foreground_pixels": 359,
+      "font_size": 4
+    },
+    {
+      "index": 28,
+      "sample_key": "05813399afa37f53|7|0",
+      "grid": [
+        8,
+        34
+      ],
+      "n_supported_words": 9,
+      "n_rendered_words": 9,
+      "n_overflow_words": 0,
+      "foreground_pixels": 386,
+      "font_size": 4
+    },
+    {
+      "index": 29,
+      "sample_key": "425bfe56e38164fb|9|0",
+      "grid": [
+        11,
+        26
+      ],
+      "n_supported_words": 34,
+      "n_rendered_words": 13,
+      "n_overflow_words": 21,
+      "foreground_pixels": 410,
+      "font_size": 4
+    },
+    {
+      "index": 30,
+      "sample_key": "6c67376411fa45c7|0|0",
+      "grid": [
+        17,
+        16
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 2,
+      "n_overflow_words": 1,
+      "foreground_pixels": 229,
+      "font_size": 11
+    },
+    {
+      "index": 31,
+      "sample_key": "2687d758cc1d6e2c|1|0",
+      "grid": [
+        9,
+        29
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 215,
+      "font_size": 12
+    },
+    {
+      "index": 32,
+      "sample_key": "acaa7c229860eb07|4|0",
+      "grid": [
+        18,
+        15
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 234,
+      "font_size": 12
+    },
+    {
+      "index": 33,
+      "sample_key": "ecf5a361d8aa85cc|3|0",
+      "grid": [
+        13,
+        21
+      ],
+      "n_supported_words": 7,
+      "n_rendered_words": 7,
+      "n_overflow_words": 0,
+      "foreground_pixels": 258,
+      "font_size": 4
+    },
+    {
+      "index": 34,
+      "sample_key": "d22c7e9afb7a8295|20|0",
+      "grid": [
+        19,
+        14
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 86,
+      "font_size": 12
+    },
+    {
+      "index": 35,
+      "sample_key": "0089a3be4691c3eb|52|0",
+      "grid": [
+        10,
+        28
+      ],
+      "n_supported_words": 9,
+      "n_rendered_words": 9,
+      "n_overflow_words": 0,
+      "foreground_pixels": 312,
+      "font_size": 4
+    },
+    {
+      "index": 36,
+      "sample_key": "3658ba6668c2255b|0|0",
+      "grid": [
+        20,
+        14
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 115,
+      "font_size": 12
+    },
+    {
+      "index": 37,
+      "sample_key": "0d8fb19757f8dfe7|48|0",
+      "grid": [
+        12,
+        23
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 193,
+      "font_size": 8
+    },
+    {
+      "index": 38,
+      "sample_key": "7af3dbf3c5b5e36e|35|0",
+      "grid": [
+        14,
+        20
+      ],
+      "n_supported_words": 10,
+      "n_rendered_words": 10,
+      "n_overflow_words": 0,
+      "foreground_pixels": 223,
+      "font_size": 4
+    },
+    {
+      "index": 39,
+      "sample_key": "a4a7d678e4d52171|1|0",
+      "grid": [
+        8,
+        33
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 81,
+      "font_size": 12
+    },
+    {
+      "index": 40,
+      "sample_key": "98a8eb534ae02967|17|0",
+      "grid": [
+        23,
+        12
+      ],
+      "n_supported_words": 9,
+      "n_rendered_words": 6,
+      "n_overflow_words": 3,
+      "foreground_pixels": 395,
+      "font_size": 5
+    },
+    {
+      "index": 41,
+      "sample_key": "a49aa3ecc369cfce|0|0",
+      "grid": [
+        10,
+        27
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 193,
+      "font_size": 6
+    },
+    {
+      "index": 42,
+      "sample_key": "1a361f71e4bb29c9|9|0",
+      "grid": [
+        14,
+        20
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 127,
+      "font_size": 12
+    },
+    {
+      "index": 43,
+      "sample_key": "4f0d3773f7edbe0e|9|0",
+      "grid": [
+        6,
+        51
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 233,
+      "font_size": 12
+    },
+    {
+      "index": 44,
+      "sample_key": "78f8c4fa8b73aa88|8|0",
+      "grid": [
+        19,
+        14
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 82,
+      "font_size": 12
+    },
+    {
+      "index": 45,
+      "sample_key": "43e9fbaeb62055ee|2|0",
+      "grid": [
+        10,
+        29
+      ],
+      "n_supported_words": 4,
+      "n_rendered_words": 4,
+      "n_overflow_words": 0,
+      "foreground_pixels": 276,
+      "font_size": 5
+    },
+    {
+      "index": 46,
+      "sample_key": "875ca2140322f3ef|36|0",
+      "grid": [
+        22,
+        12
+      ],
+      "n_supported_words": 6,
+      "n_rendered_words": 5,
+      "n_overflow_words": 1,
+      "foreground_pixels": 335,
+      "font_size": 7
+    },
+    {
+      "index": 47,
+      "sample_key": "e0778a9d15ffd514|18|0",
+      "grid": [
+        14,
+        19
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 1,
+      "n_overflow_words": 1,
+      "foreground_pixels": 172,
+      "font_size": 12
+    },
+    {
+      "index": 48,
+      "sample_key": "a4a5af67f9a807c0|1|0",
+      "grid": [
+        22,
+        13
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 281,
+      "font_size": 12
+    },
+    {
+      "index": 49,
+      "sample_key": "9d4ef50ca4808a80|0|0",
+      "grid": [
+        18,
+        15
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 243,
+      "font_size": 12
+    },
+    {
+      "index": 50,
+      "sample_key": "3cb0f47ebfe03637|1|0",
+      "grid": [
+        16,
+        17
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 224,
+      "font_size": 12
+    },
+    {
+      "index": 51,
+      "sample_key": "2a89a2256448b62e|2|0",
+      "grid": [
+        7,
+        38
+      ],
+      "n_supported_words": 5,
+      "n_rendered_words": 5,
+      "n_overflow_words": 0,
+      "foreground_pixels": 340,
+      "font_size": 4
+    },
+    {
+      "index": 52,
+      "sample_key": "2fa825765c35128d|2|0",
+      "grid": [
+        12,
+        24
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 222,
+      "font_size": 8
+    },
+    {
+      "index": 53,
+      "sample_key": "7bec7540f966e2ef|33|0",
+      "grid": [
+        11,
+        25
+      ],
+      "n_supported_words": 9,
+      "n_rendered_words": 9,
+      "n_overflow_words": 0,
+      "foreground_pixels": 338,
+      "font_size": 4
+    },
+    {
+      "index": 54,
+      "sample_key": "f58187ee441aa058|4|0",
+      "grid": [
+        18,
+        15
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 1,
+      "n_overflow_words": 1,
+      "foreground_pixels": 133,
+      "font_size": 12
+    },
+    {
+      "index": 55,
+      "sample_key": "59ee1c5e20867442|33|0",
+      "grid": [
+        15,
+        20
+      ],
+      "n_supported_words": 40,
+      "n_rendered_words": 13,
+      "n_overflow_words": 27,
+      "foreground_pixels": 456,
+      "font_size": 4
+    },
+    {
+      "index": 56,
+      "sample_key": "d9eb0b985e62ddce|61|0",
+      "grid": [
+        17,
+        16
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 228,
+      "font_size": 12
+    },
+    {
+      "index": 57,
+      "sample_key": "bbb9319e02ea8577|23|0",
+      "grid": [
+        13,
+        21
+      ],
+      "n_supported_words": 6,
+      "n_rendered_words": 6,
+      "n_overflow_words": 0,
+      "foreground_pixels": 155,
+      "font_size": 4
+    },
+    {
+      "index": 58,
+      "sample_key": "0c5962d4903a2faf|12|0",
+      "grid": [
+        10,
+        26
+      ],
+      "n_supported_words": 14,
+      "n_rendered_words": 14,
+      "n_overflow_words": 0,
+      "foreground_pixels": 425,
+      "font_size": 4
+    },
+    {
+      "index": 59,
+      "sample_key": "554b586879fe1a59|5|0",
+      "grid": [
+        16,
+        17
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 278,
+      "font_size": 12
+    },
+    {
+      "index": 60,
+      "sample_key": "5a9220c338950a99|19|0",
+      "grid": [
+        12,
+        22
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 166,
+      "font_size": 8
+    },
+    {
+      "index": 61,
+      "sample_key": "6598b3b3b68fe255|6|0",
+      "grid": [
+        14,
+        20
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 1,
+      "n_overflow_words": 1,
+      "foreground_pixels": 196,
+      "font_size": 12
+    },
+    {
+      "index": 62,
+      "sample_key": "435886291669c5c9|28|0",
+      "grid": [
+        21,
+        13
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 216,
+      "font_size": 12
+    },
+    {
+      "index": 63,
+      "sample_key": "ad432e7b1ba62833|0|0",
+      "grid": [
+        9,
+        30
+      ],
+      "n_supported_words": 4,
+      "n_rendered_words": 4,
+      "n_overflow_words": 0,
+      "foreground_pixels": 109,
+      "font_size": 4
+    },
+    {
+      "index": 64,
+      "sample_key": "752df9bf6937c60c|5|0",
+      "grid": [
+        20,
+        13
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 2,
+      "n_overflow_words": 1,
+      "foreground_pixels": 285,
+      "font_size": 12
+    },
+    {
+      "index": 65,
+      "sample_key": "e81c7c67a472ffd6|0|0",
+      "grid": [
+        18,
+        28
+      ],
+      "n_supported_words": 6,
+      "n_rendered_words": 6,
+      "n_overflow_words": 0,
+      "foreground_pixels": 238,
+      "font_size": 6
+    },
+    {
+      "index": 66,
+      "sample_key": "696c31a0eade6ddc|153|0",
+      "grid": [
+        9,
+        32
+      ],
+      "n_supported_words": 19,
+      "n_rendered_words": 16,
+      "n_overflow_words": 3,
+      "foreground_pixels": 417,
+      "font_size": 4
+    },
+    {
+      "index": 67,
+      "sample_key": "54542dbf61b58837|0|0",
+      "grid": [
+        10,
+        28
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 1,
+      "n_overflow_words": 1,
+      "foreground_pixels": 219,
+      "font_size": 10
+    },
+    {
+      "index": 68,
+      "sample_key": "1f8b514ae008ddcd|5|0",
+      "grid": [
+        10,
+        27
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 142,
+      "font_size": 12
+    },
+    {
+      "index": 69,
+      "sample_key": "5b1a6168ea986c55|6|0",
+      "grid": [
+        19,
+        20
+      ],
+      "n_supported_words": 9,
+      "n_rendered_words": 9,
+      "n_overflow_words": 0,
+      "foreground_pixels": 86,
+      "font_size": 4
+    },
+    {
+      "index": 70,
+      "sample_key": "0bd5c229a64baea8|25|0",
+      "grid": [
+        9,
+        32
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 110,
+      "font_size": 12
+    },
+    {
+      "index": 71,
+      "sample_key": "fb68ed43ad35da94|64|0",
+      "grid": [
+        11,
+        24
+      ],
+      "n_supported_words": 11,
+      "n_rendered_words": 11,
+      "n_overflow_words": 0,
+      "foreground_pixels": 289,
+      "font_size": 4
+    },
+    {
+      "index": 72,
+      "sample_key": "eeb21b5edaee7d34|2|0",
+      "grid": [
+        21,
+        13
+      ],
+      "n_supported_words": 7,
+      "n_rendered_words": 7,
+      "n_overflow_words": 0,
+      "foreground_pixels": 266,
+      "font_size": 6
+    },
+    {
+      "index": 73,
+      "sample_key": "4f6dd92434b041b0|3|0",
+      "grid": [
+        26,
+        11
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 2,
+      "n_overflow_words": 0,
+      "foreground_pixels": 142,
+      "font_size": 12
+    },
+    {
+      "index": 74,
+      "sample_key": "5ddd2a8a3c2328d6|1|0",
+      "grid": [
+        12,
+        22
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 0,
+      "n_overflow_words": 1,
+      "foreground_pixels": 0,
+      "font_size": 12
+    },
+    {
+      "index": 75,
+      "sample_key": "3b436b3de9fbc7b1|0|0",
+      "grid": [
+        14,
+        20
+      ],
+      "n_supported_words": 2,
+      "n_rendered_words": 1,
+      "n_overflow_words": 1,
+      "foreground_pixels": 202,
+      "font_size": 12
+    },
+    {
+      "index": 76,
+      "sample_key": "4d8a6f7a7a4d0d49|6|0",
+      "grid": [
+        6,
+        47
+      ],
+      "n_supported_words": 8,
+      "n_rendered_words": 8,
+      "n_overflow_words": 0,
+      "foreground_pixels": 213,
+      "font_size": 4
+    },
+    {
+      "index": 77,
+      "sample_key": "0feec0ac441f639b|2|0",
+      "grid": [
+        15,
+        19
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 155,
+      "font_size": 12
+    },
+    {
+      "index": 78,
+      "sample_key": "e8152d41bbea1330|1|0",
+      "grid": [
+        16,
+        17
+      ],
+      "n_supported_words": 1,
+      "n_rendered_words": 1,
+      "n_overflow_words": 0,
+      "foreground_pixels": 145,
+      "font_size": 12
+    },
+    {
+      "index": 79,
+      "sample_key": "9b231d782b76cb42|1|0",
+      "grid": [
+        7,
+        40
+      ],
+      "n_supported_words": 3,
+      "n_rendered_words": 3,
+      "n_overflow_words": 0,
+      "foreground_pixels": 45,
+      "font_size": 4
+    }
+  ],
+  "main_training_decision": "G1 retained for spatial F/G/H comparison; G2 is technically renderable but not position aligned and receives no fused downstream branch in this matrix"
+}

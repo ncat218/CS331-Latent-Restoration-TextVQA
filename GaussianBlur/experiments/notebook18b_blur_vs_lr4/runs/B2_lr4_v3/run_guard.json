@@ -1,0 +1,25 @@
+{
+  "arm": "B2_lr4",
+  "source_train_llm_sha256": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+  "source_train_data_sha256": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+  "source_trainer_sha256": "7216d71ade0be3420e736735a4c24ede5e693d2740f5e04f86b5857428fb9e54",
+  "tuan_lr4_source_sha256": "7948f7c5ea344f893b3f762fd033966f6b6d306bb8a77857159f1adba511e4d8",
+  "train_manifest_sha256": "04f5c9222d1c80007e74aacf6df074dcec09f7b5d10951dcea5384d7eee11929",
+  "dev_manifest_sha256": "c1cf0e65e2299fd2e7e829af020f589c93fac4e3bbdc6b864626eb4949e9fb03",
+  "nb06_checkpoint_reference_sha256": "57bdfe8c632ba5d86f7239986a56586e83a970b7b5959cc033f044c4207a1e54",
+  "optimizer_updates": 800,
+  "effective_batch": 8,
+  "degradation": "Tuan LR4 bicubic floor-div4 up-original",
+  "source_hashes": {
+    "src/config.py": "d3e622a97ee3423466ea9dd0fcc3b9a887ddca2a597afd7d9bcdfbe22f603036",
+    "src/enhancer.py": "dcde796d0cec36785d660122fdf17a9aa310e180c138775e3c4c1fdbb2b24885",
+    "src/qwen_wrap.py": "f771974c145347512115390e2e58fb8601199ded152db3340d8bfdc015845348",
+    "src/train_llm.py": "78aadc4f465ce8c4c9e42564ab451d44c3f25da41cb83ca575bd93da9bf1d8ad",
+    "src/train_data.py": "62b29ac3c512a085292b897938e4fa97db98e6ff8c5200ce95c3dd7ff27a7d1f",
+    "src/data_textocr.py": "9ecd9f6c78ee76acf826f075b54a7d3dcd13b031f9b9f3b4d2ecebf40eb05195",
+    "src/checkpoint.py": "2f266866dcf8fdf91fccb4323a1961390dda5735819b53ed786d9d0efed6df0a",
+    "src/trainer_nb06.py": "7216d71ade0be3420e736735a4c24ede5e693d2740f5e04f86b5857428fb9e54",
+    "src/trainer18b.py": "f75e069cfe36614b12985b88d699f1753c421b7b9736be30c6a9f631491b34f9",
+    "src/train_pair.py": "b1957b628cd286136de090e002a60da07178c2828d44de27285b61121dfff377"
+  }
+}

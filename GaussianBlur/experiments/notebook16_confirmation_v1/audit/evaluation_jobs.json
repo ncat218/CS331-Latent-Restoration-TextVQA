@@ -1,0 +1,35 @@
+{
+  "frozen": {
+    "job_id": 235166,
+    "command": [
+      "/cm/local/apps/slurm/current/bin/sbatch",
+      "--parsable",
+      "--nice=1000",
+      "--export=ALL,GROUP=frozen",
+      "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook16_confirmation_v1/confirm_eval.slurm"
+    ],
+    "depends_on": null
+  },
+  "raw": {
+    "job_id": 235167,
+    "command": [
+      "/cm/local/apps/slurm/current/bin/sbatch",
+      "--parsable",
+      "--nice=1000",
+      "--export=ALL,GROUP=raw",
+      "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook16_confirmation_v1/confirm_eval.slurm"
+    ],
+    "depends_on": null
+  },
+  "enhanced": {
+    "job_id": 235168,
+    "command": [
+      "/cm/local/apps/slurm/current/bin/sbatch",
+      "--parsable",
+      "--nice=1000",
+      "--export=ALL,GROUP=enhanced",
+      "/datastore/dungmt/textvqa/Danh/projects/nckh_restart_v1/notebook16_confirmation_v1/confirm_eval.slurm"
+    ],
+    "depends_on": null
+  }
+}

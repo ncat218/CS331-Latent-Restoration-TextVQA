@@ -1,0 +1,59 @@
+{
+  "captured_utc": "2026-11-30T13:24:03.306117+00:00",
+  "run": "/home/dungmt/qlrg-runs/ocr-supervision-o0oduvym",
+  "sacct": {
+    "exit": 0,
+    "stdout": "218046           qlrg-ocr-supervision    RUNNING      0:0   09:13:43 \n218046.batch                    batch    RUNNING      0:0   09:13:43 \n",
+    "stderr": ""
+  },
+  "squeue": {
+    "exit": 0,
+    "stdout": "218046 qlrg-ocr-supervision RUNNING 9:13:43 3-00:00:00 h200node01\n",
+    "stderr": ""
+  },
+  "slurm_version": {
+    "exit": 0,
+    "stdout": "slurm 25.05.8\n",
+    "stderr": ""
+  },
+  "partition": {
+    "exit": 0,
+    "stdout": "PartitionName=normal AllowGroups=ALL AllowAccounts=uit AllowQos=mig1-18,mig2-35,mig3-71,mig7-141,mig1-18-unlimited,mig2-35-unlimited,mig3-71-unlimited,mig7-141-unlimited AllocNodes=ALL Default=NO QoS=N/A DefaultTime=UNLIMITED DisableRootJobs=NO ExclusiveUser=NO ExclusiveTopo=NO GraceTime=0 Hidden=NO MaxNodes=UNLIMITED MaxTime=UNLIMITED MinNodes=1 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED Nodes=h200node[01-02] PriorityJobFactor=1 PriorityTier=1 RootOnly=NO ReqResv=NO OverSubscribe=NO OverTimeLimit=NONE PreemptMode=OFF State=UP TotalCPUs=448 TotalNodes=2 SelectTypeParameters=NONE JobDefaults=(null) DefMemPerNode=16384 MaxMemPerNode=UNLIMITED TRES=cpu=448,mem=3715056M,node=2,billing=102,gres/gpu=49,gres/gpu:1g.18gb=7,gres/gpu:2g.35gb=39,gres/gpu:3g.71gb=2,gres/gpu:7g.141gb=1 TRESBillingWeights=CPU=0,Mem=0,GRES/gpu=0,GRES/gpu:1g.18gb=1,GRES/gpu:2g.35gb=2,GRES/gpu:3g.71gb=4,GRES/gpu:7g.141gb=9\n",
+    "stderr": ""
+  },
+  "filesystems": {
+    "exit": 0,
+    "stdout": "Filesystem          Type  Size  Used Avail Use% Mounted on\n10.206.3.12:/nfs-ai nfs4  170T   97T   74T  57% /datastore\nmaster:/home        nfs4  2.6T  318G  2.3T  12% /home\n",
+    "stderr": ""
+  },
+  "quota_command": null,
+  "progress": {
+    "method": "ocr",
+    "phase": "train",
+    "view": "full"
+  },
+  "final_summary_exists": false,
+  "complete_exists": false,
+  "logs": {
+    "out": {
+      "bytes": 26170,
+      "tail": [
+        "full ocr 7200 / 62258 {'base_loss': 2.0795847925613633, 'weighted_ocr_loss': 0.17557472912183583, 'reg': 0.06003242619801313, 'peak_cuda_bytes': 8110575104.0, 'ocr_loss': 1.75574725911516, 'vqa': 0.9082750056157965, 'feature': 1.1693881396437065, 'grad_norm': 1.6059493836760521, 'ocr_eligible_fraction': 0.98375}",
+        "full ocr 8000 / 62258 {'base_loss': 2.0955882227700204, 'weighted_ocr_loss': 0.17586765570227725, 'reg': 0.06291237341007218, 'peak_cuda_bytes': 8110575104.0, 'ocr_loss': 1.7586765275614744, 'vqa': 0.9030972364539047, 'feature': 1.1905474082310683, 'grad_norm': 1.6175132821500302, 'ocr_eligible_fraction': 0.98}",
+        "full ocr 8800 / 62258 {'base_loss': 2.117524395692162, 'weighted_ocr_loss': 0.15913570998076465, 'reg': 0.06327971286140383, 'peak_cuda_bytes': 8110575104.0, 'ocr_loss': 1.5913570718596748, 'vqa': 0.9333536774439563, 'feature': 1.1823500366136432, 'grad_norm': 1.7308413178473712, 'ocr_eligible_fraction': 0.9825}",
+        "full ocr 9600 / 62258 {'base_loss': 1.9762953666853718, 'weighted_ocr_loss': 0.16860136322151448, 'reg': 0.05901045837439597, 'peak_cuda_bytes': 8110575104.0, 'ocr_loss': 1.6860135979755433, 'vqa': 0.9326431835359108, 'feature': 1.0417173834424467, 'grad_norm': 1.5496398627758026, 'ocr_eligible_fraction': 0.97625}",
+        "full ocr 10400 / 62258 {'base_loss': 1.937582791610621, 'weighted_ocr_loss': 0.16123789082908843, 'reg': 0.06073505515931174, 'peak_cuda_bytes': 8110575104.0, 'ocr_loss': 1.612378881007753, 'vqa': 0.8774991680146923, 'feature': 1.0581674757017754, 'grad_norm': 1.5989395187050104, 'ocr_eligible_fraction': 0.9675}"
+      ]
+    },
+    "err": {
+      "bytes": 611,
+      "tail": [
+        "Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]",
+        "Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 34.51it/s]",
+        "",
+        "Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]",
+        "Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 32.36it/s]"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "loss_weighting": true,
+  "ocr_gradient_norm": 500.9259397564456,
+  "vqa_gradient_norm": 612.797955983784,
+  "ocr_vqa_gradient_cosine": 0.05035073999328294,
+  "qwen_frozen": true,
+  "common_reference_hash": "4f3f60efe5e4426cd04cac12a05cbf1cfb8543b1f54cdbecbbf2e340c4a18952",
+  "vqa_roi_aligned": true,
+  "global_features_unchanged": true,
+  "roi_tokens_changed": true,
+  "reference_step": 300
+}

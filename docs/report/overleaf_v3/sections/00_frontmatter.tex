@@ -1,0 +1,17 @@
+\section*{Thông tin thành viên và đánh giá mức độ hoàn thành}
+\addcontentsline{toc}{section}{Thông tin thành viên và đánh giá mức độ hoàn thành}
+\begin{table}[H]\centering\caption{Phân công công việc theo hai nhánh nghiên cứu}
+\begin{tabularx}{\linewidth}{@{}p{2.6cm}p{1.7cm}Y p{2cm}@{}}\toprule
+Thành viên & MSSV & Công việc thực hiện & Mức độ hoàn thành\\\midrule
+Nguyễn Châu Anh Tuấn & 24521932 & Thực hiện toàn bộ nhánh Low Resolution (LR4), xây dựng slide trình bày, xây dựng báo cáo tổng kết môn học và thuyết trình. & \textbf{100\%}\\
+Nguyễn Đức Danh & 24520261 & Thực hiện toàn bộ nhánh Blur ($r=2$), xây dựng Demo, xây dựng báo cáo tổng kết môn học và thuyết trình. & \textbf{100\%}\\\bottomrule
+\end{tabularx}\end{table}
+Công việc chung gồm xác định bài toán, khảo sát tài liệu, thiết kế quy trình đánh giá, phân tích kết quả và tổng hợp báo cáo. Mức độ hoàn thành là đánh giá của nhóm đối với công việc được phân công, không phải tỷ lệ đóng góp trong tổng khối lượng công việc.
+\section*{Tóm tắt}
+\addcontentsline{toc}{section}{Tóm tắt}
+Các mô hình ngôn ngữ--thị giác có thể đọc chữ trong ảnh tự nhiên, nhưng độ chính xác giảm đáng kể khi ảnh bị mờ hoặc mất chi tiết do độ phân giải thấp. Trong các ứng dụng mà việc thu lại ảnh chất lượng cao không khả thi, nhóm nghiên cứu hiệu chỉnh trực tiếp đặc trưng thị giác phục vụ Scene Text Visual Question Answering (TextVQA), thay vì bắt buộc tái tạo ảnh RGB. Hai workflow độc lập trên Qwen2.5-VL-3B-Instruct đóng băng được triển khai: ROI Enhancer khai thác đặc trưng nhiều tầng với giám sát OCR, và S1b hiệu chỉnh toàn bộ token hậu Merger bằng residual learning với giám sát VQA và feature CLEAN.
+
+Trên các protocol riêng, ROI Enhancer tăng 1,18 điểm phần trăm trên 1.000 câu hỏi Blur; S1b tăng 1,266 điểm trên 5.000 câu hỏi LR4. Benchmark chung pixel--latent trên 3.473 câu hỏi val\_inner ghi nhận S1b đạt 67,285\%, SwinIR đạt 70,849\%, so với 65,482\% của Qwen gốc. S1b có 1,029 triệu tham số bổ sung và giảm 45,42\% latency p50 so với SwinIR trong thiết lập đo. Oracle vùng chữ vượt mask ngẫu nhiên cùng ngân sách 10,757 điểm. Ablation cho thấy bỏ MSE toàn ảnh hệ số 1 cải thiện LR4 trong recipe khảo sát, trong khi bỏ VQA CE gây suy giảm. Các kết quả gợi ý hiệu chỉnh latent định hướng tác vụ và phục hồi chọn lọc là hướng nghiên cứu khả thi; chúng chưa chứng minh khả năng tái tạo ký tự hay tính tổng quát trên ảnh thực.
+
+\noindent\textbf{Từ khóa:} Scene TextVQA, latent restoration, Qwen2.5-VL, Gaussian Blur,\\
+low resolution, ROI, residual learning.
